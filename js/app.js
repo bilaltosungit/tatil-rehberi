@@ -423,7 +423,7 @@ function renderList() {
   const opt = (v, t, cur) => `<option value="${v}" ${cur === v ? 'selected' : ''}>${t}</option>`;
   app.innerHTML = `
   <section class="hero">
-    <h1>Ankara'dan nereye, kaça gidilir?</h1>
+    <h1>Ankara'dan nereye, <em>kaça</em> gidilir?</h1>
     <p>Ulaşım ve konaklama dahil tahmini maliyet. Kişi, gece ve ayı seçin; liste ucuzdan pahalıya sıralanır.</p>
   </section>
 
@@ -502,6 +502,7 @@ function card({ d, c }) {
   }
   const cats = (d.categories || []).map((x) => `<span class="tag">${CATEGORIES[x] || esc(x)}</span>`).join('');
   return `<a class="card" href="#/d/${encodeURIComponent(d.id)}">
+    ${routeLine(d, c.transport.opt)}
     <div class="card-head">
       <div>
         <h2>${esc(d.name)}</h2>
@@ -513,8 +514,8 @@ function card({ d, c }) {
       </div>
     </div>
     <p class="summary">${esc(d.summary)}</p>
-    <p class="how">${MODES[c.transport.opt.mode]}${c.transport.opt.durationHours ? ' (' + hours(c.transport.opt.durationHours) + ')' : ''} · ${BOARDS[c.lodging.board]} · ${SEASON[c.season]}</p>
-    ${range ? `<p class="range">${range}</p>` : ''}
+    ${monthStrip(d)}
+    <p class="how">${BOARDS[c.lodging.board]} · ${SEASON[c.season]}${range ? ' · ' + range.charAt(0).toLocaleLowerCase('tr-TR') + range.slice(1) : ''}</p>
     <div class="badges">
       ${cats}
       <span class="badge ${visaClass(d)}">${visaLabel(d)}</span>
@@ -523,6 +524,28 @@ function card({ d, c }) {
       ${m ? `<span class="badge r-${m.rating}">${MONTHS[st.month - 1]}: ${RATING[m.rating]}</span>` : ''}
     </div>
   </a>`;
+}
+
+// Kartın üstündeki rota satırı: uçuşta havalimanı kodları, karada mesafe.
+function routeLine(d, opt) {
+  const flight = opt.mode === 'direkt' || opt.mode === 'aktarmali' || opt.mode === 'istanbul-cikisli';
+  let from = cfg.origin.name;
+  let to = d.name.split(/[ (,+]/)[0];
+  if (flight && d.airport) {
+    from = opt.mode === 'istanbul-cikisli' ? 'IST' : cfg.origin.airport;
+    to = d.airport;
+  }
+  const km = opt.mode === 'araba' && opt.distanceKmOneWay ? `, ${opt.distanceKmOneWay.toLocaleString('tr-TR')} km` : '';
+  return `<p class="route"><span class="code">${esc(from)}</span><span class="leg" aria-hidden="true"></span><span class="code">${esc(to)}</span>
+    <span class="dur">${MODES[opt.mode]}${km}${opt.durationHours ? ' · ' + hours(opt.durationHours) : ''}</span></p>`;
+}
+
+// 12 aylık uygunluk şeridi: yeşil uygun, sarı idare eder, kırmızı önerilmez.
+function monthStrip(d) {
+  const good = d.months.map((x, i) => (x.rating === 'iyi' ? MONTHS[i] : null)).filter(Boolean);
+  return `<div class="mstrip" role="img" aria-label="Uygun aylar: ${esc(good.join(', ') || 'yok')}">${d.months
+    .map((x, i) => `<span class="r-${x.rating}${st.month === i + 1 ? ' cur' : ''}" title="${MONTHS[i]}: ${RATING[x.rating]}">${MONTHS[i][0]}</span>`)
+    .join('')}</div>`;
 }
 
 function hours(h) {
@@ -674,25 +697,32 @@ function renderDetail(id) {
   app.innerHTML = `
   <p class="back"><a href="#/">← Listeye dön</a></p>
   <article class="detail">
-    <header class="d-head">
+    <header class="ticket">
+      ${routeLine(d, c.transport.opt)}
       <div>
         <h1>${esc(d.name)}</h1>
         <p class="country">${flag(d.countryCode)} ${esc(d.country)} · ${(d.categories || []).map((x) => CATEGORIES[x] || x).join(', ')}</p>
       </div>
-      <div class="price big">
+      <p class="lead">${esc(d.summary)}</p>
+      ${(d.highlights || []).length ? `<ul class="highlights">${d.highlights.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+      <div class="total">
         <strong>${fmt(c.total)}</strong>
-        <span>kişi başı ${fmt(c.perPerson)} · ${fmtEur(c.total)}</span>
+        <span>${esc(partyText())} · kişi başı ${fmt(c.perPerson)} · ${fmtEur(c.total)}</span>
       </div>
     </header>
-    <p class="lead">${esc(d.summary)}</p>
-    ${(d.highlights || []).length ? `<ul class="highlights">${d.highlights.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+
+    <nav class="dnav" aria-label="Bölümler">
+      ${[['maliyet', 'Maliyet'], ['ulasim', 'Ulaşım'], ['konaklama', 'Konaklama'], ['takvim', 'Ne zaman'], ['vize', 'Vize ve güvenlik']]
+        .map(([id, t]) => `<button type="button" data-jump="b-${id}">${t}</button>`)
+        .join('')}
+    </nav>
 
     <section class="panel">
       ${tripControls()}
       ${m ? `<p class="month-note r-${m.rating}"><strong>${MONTHS[st.month - 1]}: ${RATING[m.rating]}.</strong> ${esc(m.note || '')}</p>` : `<p class="muted small">Ay seçilmedi, orta sezon fiyatı gösteriliyor. Aşağıdaki takvimden bir aya dokunarak o ayın fiyatını görebilirsiniz.</p>`}
     </section>
 
-    <section>
+    <section id="b-maliyet">
       <h2>Maliyet dökümü</h2>
       <table class="cost">
         <tbody>${lines.map(([k, val]) => `<tr><th scope="row">${esc(k)}</th><td class="num">${fmt(val)}</td></tr>`).join('')}</tbody>
@@ -702,12 +732,12 @@ function renderDetail(id) {
       <p class="muted small">Fiyat güveni: ${esc({ yuksek: 'yüksek', orta: 'orta', dusuk: 'düşük' }[d.confidence] || 'orta')} · ${SEASON[c.season]} · son güncelleme ${esc(d.updatedOn || '')}</p>
     </section>
 
-    <section>
+    <section id="b-ulasim">
       <h2>Ulaşım</h2>
       <div class="opts" data-group="t">${tRows}</div>
     </section>
 
-    <section>
+    <section id="b-konaklama">
       <h2>Konaklama</h2>
       <div class="opts" data-group="b">${bRows}</div>
       ${d.lodging?.note ? `<p class="muted small">${esc(d.lodging.note)}</p>` : ''}
@@ -721,7 +751,7 @@ function renderDetail(id) {
         .join('')}</p>
     </section>
 
-    <section>
+    <section id="b-takvim">
       <h2>Ne zaman gidilir?</h2>
       <div class="mgrid">${monthCells}</div>
       <div class="table-wrap">
@@ -734,7 +764,7 @@ function renderDetail(id) {
       <div id="forecast"></div>
     </section>
 
-    <section class="two">
+    <section class="two" id="b-vize">
       <div>
         <h2>Vize</h2>
         <p>${esc(visaText)}</p>
@@ -838,6 +868,11 @@ function bindEvents() {
       const out = step.parentElement.querySelector('output');
       if (out) out.textContent = st[k];
       refresh();
+      return;
+    }
+    const jump = e.target.closest('[data-jump]');
+    if (jump) {
+      document.getElementById(jump.dataset.jump)?.scrollIntoView();
       return;
     }
     const mc = e.target.closest('[data-month]');
