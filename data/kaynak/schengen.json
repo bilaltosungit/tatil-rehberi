@@ -1,0 +1,2581 @@
+{
+ "destinations": [
+  {
+   "id": "budapeste",
+   "name": "Budapeşte",
+   "country": "Macaristan",
+   "countryCode": "HU",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Tuna kıyısında görkemli mimari, termal hamamlar ve Avrupa ortalamasının altında fiyatlar. Wizz Air'in Ankara direkt uçuşu sayesinde ulaşım ucuz.",
+   "highlights": [
+    "Parlamento binası ve Tuna kıyısı",
+    "Széchenyi ve Gellért termal hamamları",
+    "Buda Kalesi ve Balıkçı Tabyası",
+    "Harabe barlar ve uygun fiyatlı yeme içme",
+    "Aralıkta Noel pazarları"
+   ],
+   "lat": 47.4979,
+   "lon": 19.0402,
+   "airport": "BUD",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "Wizz Air, haftada 3 sefer (Pzt-Çar-Cum), yaklaşık 2 sa 30 dk. Ücretsiz bagaj sadece küçük el çantası, kabin/bagaj ekstra.",
+     "durationHours": 2.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 100,
+      "mid": 170,
+      "high": 280
+     }
+    },
+    {
+     "mode": "aktarmali",
+     "note": "İstanbul aktarmalı THY veya Pegasus/AJet (SAW), bagaj dahil seçenekler",
+     "durationHours": 5.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 190,
+      "mid": 270,
+      "high": 380
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 70,
+      "mid": 100,
+      "high": 140
+     },
+     "sadeceOda": {
+      "low": 55,
+      "mid": 85,
+      "high": 120
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Three Corners Hotel Art",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 105,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "ibis Styles Budapest Center",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 95,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Memories OldTown",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 115,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 28,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Macaristan başvuruları AS Visa üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, termal hamam mevsimi, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ama ucuz ve sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Hava ısınmaya başlar, fiyatlar düşük."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, yürüyüş için ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel aylardan, fiyatlar yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve uzun günler, yağış olabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Sıcak ve kalabalık."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Sıcak, Sziget festivali ve F1 haftalarında fiyat artar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık ve keyifli."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri, serin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gri ve soğuk, ay sonu Noel pazarları açılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Noel pazarları, soğuk; yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     3,
+     6,
+     11,
+     17,
+     22,
+     26,
+     28,
+     28,
+     22,
+     16,
+     9,
+     4
+    ],
+    "avgLowC": [
+     -2,
+     -1,
+     3,
+     7,
+     12,
+     15,
+     17,
+     17,
+     13,
+     8,
+     3,
+     -1
+    ],
+    "rainyDays": [
+     7,
+     6,
+     6,
+     7,
+     9,
+     9,
+     7,
+     6,
+     6,
+     6,
+     8,
+     8
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Genel olarak güvenli; ABD Dışişleri seviye 1. Turistik bölgelerde yankesicilik, taksi ve bar hesabı dolandırıcılığına dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Wizz Air'de bagaj ücretini bilete ekleyerek karşılaştır; sadece sırt çantasıyla gidilirse en ucuz Avrupa seçeneği.",
+    "Konaklamaya oda bedelinin %4'ü turist vergisi eklenir.",
+    "Taksi yerine Bolt veya toplu taşıma kullan; havalimanından 100E otobüsü merkeze gider."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://ftnnews.com/travel-news/news-from-turkey/wizz-air-launches-direct-ankara-to-budapest-flights-from-esenboga-airport/",
+    "https://www.enuygun.com/ucak-bileti/budapeste-ankara-buda-anka/",
+    "https://www.ucuzabilet.com/ankara-budapeste-ucak-bileti",
+    "https://www.skyscanner.de/hotels/hungary/budapest-hotels/ci-27539604",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "viyana",
+   "name": "Viyana",
+   "country": "Avusturya",
+   "countryCode": "AT",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Saraylar, müzeler ve kahvehane kültürüyle imparatorluk başkenti. Ankara'dan üç havayolu direkt uçtuğu için bilet rekabetçi, ancak konaklama pahalı.",
+   "highlights": [
+    "Schönbrunn ve Belvedere sarayları",
+    "Stephansdom ve tarihi merkez",
+    "Müzeler Bölgesi ve opera",
+    "Prater lunaparkı",
+    "Kasım-Aralık Noel pazarları"
+   ],
+   "lat": 48.2082,
+   "lon": 16.3738,
+   "airport": "VIE",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet (her gün), Pegasus ve SunExpress (sezona göre haftada 2-3) direkt, yaklaşık 2 sa 45 dk",
+     "durationHours": 2.75,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 130,
+      "mid": 200,
+      "high": 320
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 100,
+      "mid": 140,
+      "high": 190
+     },
+     "sadeceOda": {
+      "low": 85,
+      "mid": 120,
+      "high": 165
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Motel One Wien-Staatsoper",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 125,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Kaiserhof Wien",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 175,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     },
+     {
+      "name": "ibis Wien Mariahilf",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 105,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mart, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 40,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Avusturya başvuruları VFS Global üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, balo sezonu; fiyatlar düşük."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Bahar başlangıcı, ucuz dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilıman, Paskalya pazarları."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Parklar ve saraylar için ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, açık hava etkinlikleri."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak; bazı kültür kurumları yaz tatilinde."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, en keyifli dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Serin sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk; ay ortasından itibaren Noel pazarları."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Noel pazarları ve yılbaşı, fiyatlar yüksek."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     3,
+     6,
+     11,
+     16,
+     21,
+     25,
+     27,
+     27,
+     21,
+     15,
+     8,
+     4
+    ],
+    "avgLowC": [
+     -1,
+     0,
+     3,
+     7,
+     12,
+     15,
+     17,
+     17,
+     13,
+     8,
+     3,
+     0
+    ],
+    "rainyDays": [
+     8,
+     7,
+     8,
+     7,
+     9,
+     9,
+     9,
+     8,
+     7,
+     6,
+     8,
+     8
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Avrupa'nın en güvenli başkentlerinden; ABD Dışişleri seviye 1. Kalabalık turistik noktalarda ve toplu taşımada yankesicilik olabilir.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Konaklama vergisi Temmuz 2026'dan beri oda bedelinin %5'i; 2027'de %8'e çıkması planlanıyor.",
+    "Havalimanından merkeze CAT yerine S7 banliyö treni çok daha ucuz.",
+    "Bratislava trenle 1 saat; günübirlik eklenebilir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ankara_Esenbo%C4%9Fa_Airport",
+    "https://www.enuygun.com/ucak-bileti/viyana-ankara-viea-anka/",
+    "https://www.ucuzabilet.com/ankara-viyana-ucak-bileti",
+    "https://www.thetraveler.org/austria-travel-costs-hotels-food-and-transportation.md",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "bukres",
+   "name": "Bükreş",
+   "country": "Romanya",
+   "countryCode": "RO",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Ankara'ya en yakın ve en ucuz Schengen başkenti: 1 sa 40 dk direkt uçuş, düşük otel ve yemek fiyatları. Günübirlik Transilvanya (Braşov, Peleş, Bran) turlarıyla zenginleşir.",
+   "highlights": [
+    "Parlamento Sarayı",
+    "Eski Şehir (Lipscani)",
+    "Günübirlik Peleş Şatosu, Bran Kalesi ve Braşov",
+    "Therme Bükreş termal kompleksi",
+    "Geniş parklar ve köy müzesi"
+   ],
+   "lat": 44.4268,
+   "lon": 26.1025,
+   "airport": "OTP",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet haftada 3 sefer direkt (Nisan 2026'da başladı), 1 sa 40 dk; Pegasus da hatta yer alıyor",
+     "durationHours": 1.7,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 110,
+      "mid": 140,
+      "high": 210
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 60,
+      "mid": 75,
+      "high": 95
+     },
+     "sadeceOda": {
+      "low": 50,
+      "mid": 65,
+      "high": 85
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Capitol",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 80,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Mercure Bucharest City Center",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 90,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "ibis Styles Bucharest Erbas",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Ekim, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 25,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Romanya 2025'ten itibaren tam Schengen üyesi; Romanya Schengen vizesi veya geçerli herhangi bir Schengen vizesi ile girilir."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve karlı olabilir, çok ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Değişken hava."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, parklar yeşillenir."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilıman, en iyi dönemlerden."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak olabilir (35 derece üstü)."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Sıcak; şehir sakinleşir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık ve keyifli."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar, Transilvanya turu için güzel."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gri ve soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Noel pazarı var, soğuk."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     3,
+     6,
+     12,
+     18,
+     24,
+     28,
+     30,
+     30,
+     25,
+     18,
+     10,
+     4
+    ],
+    "avgLowC": [
+     -4,
+     -3,
+     1,
+     6,
+     11,
+     15,
+     17,
+     16,
+     12,
+     6,
+     2,
+     -2
+    ],
+    "rainyDays": [
+     6,
+     6,
+     6,
+     7,
+     8,
+     9,
+     7,
+     5,
+     5,
+     5,
+     6,
+     7
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Genel olarak güvenli. Yankesicilik, taksi fazla ücreti ve sokak köpeklerine dikkat; Bolt/Uber kullanmak yeterli.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Konaklamaya gecelik 10 RON (yaklaşık 2 EUR) turist vergisi eklenir.",
+    "Para birimi Rumen leyi (RON); kart her yerde geçer.",
+    "Braşov ve Sinaia'ya tren ucuz; 2 gece Transilvanya eklemek tatili zenginleştirir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.haberler.com/ekonomi/ankara-dan-bukres-e-direkt-ucuslar-basladi-19710791-haberi/",
+    "https://www.enuygun.com/ucak-bileti/ankara-bukres-anka-buha/",
+    "https://www.ucuzabilet.com/ankara-bukres-ucak-bileti",
+    "https://www.wanderlustmagazine.com/inspiration/european-cities-will-they-break-the-bank/",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "krakov",
+   "name": "Krakov",
+   "country": "Polonya",
+   "countryCode": "PL",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Orta Çağ'dan kalma meydanı, Wawel Kalesi ve çok uygun yeme içme fiyatlarıyla Avrupa'nın en hesaplı kültür şehirlerinden. Pegasus Ankara'dan direkt uçuyor.",
+   "highlights": [
+    "Rynek Główny meydanı ve Kumaş Hali",
+    "Wawel Kalesi",
+    "Kazimierz Yahudi mahallesi",
+    "Wieliczka Tuz Madeni",
+    "Auschwitz-Birkenau anıt müzesi (günübirlik)"
+   ],
+   "lat": 50.0647,
+   "lon": 19.945,
+   "airport": "KRK",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "Pegasus haftada 2 sefer direkt, 2 sa 20 dk. Sefer günleri sınırlı olduğu için tatil süresi buna göre ayarlanmalı.",
+     "durationHours": 2.35,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 160,
+      "mid": 250,
+      "high": 380
+     }
+    },
+    {
+     "mode": "aktarmali",
+     "note": "İstanbul aktarmalı (Pegasus SAW veya THY)",
+     "durationHours": 6,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 200,
+      "mid": 290,
+      "high": 400
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 60,
+      "mid": 85,
+      "high": 120
+     },
+     "sadeceOda": {
+      "low": 50,
+      "mid": 70,
+      "high": 100
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Wyspiański",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 80,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "PURO Kraków Stare Miasto",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 120,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Kossak",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 105,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 25,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Polonya başvuruları VFS Global üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve karlı, ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Hala serin, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, Paskalya dönemi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilıman ve güzel."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, en iyi dönemlerden."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve gri."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Noel pazarı meşhur; soğuk."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     1,
+     3,
+     8,
+     15,
+     20,
+     23,
+     25,
+     25,
+     19,
+     14,
+     7,
+     2
+    ],
+    "avgLowC": [
+     -4,
+     -3,
+     0,
+     4,
+     9,
+     12,
+     14,
+     14,
+     10,
+     5,
+     1,
+     -3
+    ],
+    "rainyDays": [
+     9,
+     8,
+     8,
+     8,
+     10,
+     11,
+     11,
+     9,
+     8,
+     7,
+     8,
+     9
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Genel olarak güvenli. Eski şehirde gece hayatı çevresinde yankesicilik ve fahiş hesap çıkaran bar/kulüplere dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Para birimi zloti (PLN); euro bozdurmak yerine kartla ödeme daha avantajlı.",
+    "Yerel konaklama harcı semboliktir (kişi başı gecelik 1 EUR'nun altında).",
+    "Auschwitz ve tuz madeni biletlerini haftalar öncesinden resmi siteden al."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.aeroroutes.com/eng/230711-pcjul23krk",
+    "https://www.enuygun.com/ucak-bileti/krakov-ankara-krka-anka/",
+    "https://www.ucuzabilet.com/ankara-krakow-ucak-bileti",
+    "https://www.wanderlustmagazine.com/inspiration/european-cities-will-they-break-the-bank/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "prag",
+   "name": "Prag",
+   "country": "Çekya",
+   "countryCode": "CZ",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Masalsı eski şehir, kale ve köprüleriyle Orta Avrupa'nın en fotojenik başkenti. Ankara'dan direkt uçuş yok ama İstanbul aktarmalı biletler uygun.",
+   "highlights": [
+    "Karl Köprüsü ve Eski Şehir Meydanı",
+    "Prag Kalesi ve Aziz Vitus Katedrali",
+    "Astronomik saat",
+    "Vltava kıyısı ve Mala Strana",
+    "Günübirlik Český Krumlov veya Kutná Hora"
+   ],
+   "lat": 50.0755,
+   "lon": 14.4378,
+   "airport": "PRG",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Direkt uçuş yok. AJet veya Pegasus ile Sabiha Gökçen aktarmalı, THY ile İstanbul Havalimanı aktarmalı",
+     "durationHours": 5.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 120,
+      "mid": 200,
+      "high": 300
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 70,
+      "mid": 105,
+      "high": 150
+     },
+     "sadeceOda": {
+      "low": 60,
+      "mid": 90,
+      "high": 130
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Motel One Prague",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 95,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Leon D'Oro",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 120,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Hermitage Hotel Prague",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 30,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Çekya başvuruları VFS Global üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Bahar başlangıcı, uygun fiyat."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Paskalya pazarları, ılıman."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel aylardan."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, çok kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, çok kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık ve keyifli."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve gri."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Noel pazarları, yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     2,
+     4,
+     9,
+     15,
+     20,
+     23,
+     25,
+     25,
+     20,
+     14,
+     7,
+     3
+    ],
+    "avgLowC": [
+     -3,
+     -2,
+     1,
+     4,
+     9,
+     12,
+     14,
+     14,
+     10,
+     5,
+     1,
+     -2
+    ],
+    "rainyDays": [
+     7,
+     6,
+     7,
+     7,
+     9,
+     10,
+     10,
+     9,
+     7,
+     6,
+     7,
+     7
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli; ABD Dışişleri seviye 1. Eski şehir, tramvay 22 ve Karl Köprüsü'nde yankesicilik; döviz bürosu ve taksi dolandırıcılığı yaygın.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Sokak döviz bürolarında bozdurma; kart kullan veya banka ATM'sinden kron (CZK) çek.",
+    "Turist vergisi kişi başı gecelik 50 CZK (yaklaşık 2 EUR).",
+    "Viyana (4 sa tren) veya Budapeşte ile birleştirilerek tek vizeyle çok şehirli tur yapılabilir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/ankara-prag-anka-prga/",
+    "https://tr.trip.com/flights/prague-to-ankara/airfares-prg-ank/",
+    "https://www.planes.cz/en/article/210341/turkish-ajet-to-serve-two-destinations-from-prague",
+    "https://www.civitatis.com/blog/en/prague-vienna-budapest-budget-guide/",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "country": "Almanya",
+   "countryCode": "DE",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Tarih, müze ve sokak kültürünün başkenti; Batı Avrupa başkentlerine göre yeme içme ucuz. Ankara'dan her gün direkt uçuş var ve bilet fiyatları düşük.",
+   "highlights": [
+    "Brandenburg Kapısı ve Reichstag",
+    "Müzeler Adası",
+    "Berlin Duvarı ve East Side Gallery",
+    "Döner ve sokak lezzetleri, uygun fiyat",
+    "Günübirlik Potsdam sarayları"
+   ],
+   "lat": 52.52,
+   "lon": 13.405,
+   "airport": "BER",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet her gün direkt; Pegasus ve SunExpress sezonluk. Yaklaşık 3 sa 15 dk",
+     "durationHours": 3.25,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 135,
+      "mid": 180,
+      "high": 290
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 95,
+      "mid": 125,
+      "high": 170
+     },
+     "sadeceOda": {
+      "low": 80,
+      "mid": 105,
+      "high": 145
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Motel One Berlin-Alexanderplatz",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "H4 Hotel Berlin Alexanderplatz",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 135,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Indigo Berlin Alexanderplatz",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 145,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 35,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Almanya başvuruları iDATA üzerinden alınır; randevu bulmak zor olabilir, erken başvur."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve karanlık, ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk; Berlinale haftasında oteller pahalı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, ılıman."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel dönemlerden."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, açık hava etkinlikleri."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık; fuar ve maraton haftalarında fiyat artar."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Serin ve yağışlı olabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, gri."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Noel pazarları, soğuk."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     3,
+     5,
+     9,
+     15,
+     19,
+     22,
+     25,
+     25,
+     20,
+     14,
+     8,
+     4
+    ],
+    "avgLowC": [
+     -1,
+     -1,
+     2,
+     5,
+     9,
+     12,
+     15,
+     14,
+     11,
+     7,
+     3,
+     0
+    ],
+    "rainyDays": [
+     10,
+     8,
+     9,
+     8,
+     9,
+     9,
+     9,
+     8,
+     8,
+     8,
+     9,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Gidilebilir ve genel olarak güvenli. ABD Dışişleri terör riski nedeniyle Almanya'yı seviye 2 (artırılmış dikkat) tutuyor. Alexanderplatz, Kottbusser Tor ve metroda yankesiciliğe dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html",
+     "https://tr.euronews.com/my-europe/2026/08/14/abdden-almanyaya-seyahatlere-yonelik-uyari-daha-dikkatli-olun"
+    ]
+   },
+   "tips": [
+    "Konaklamaya oda bedelinin %7,5'i şehir vergisi eklenir.",
+    "Haftalık toplu taşıma bileti aile için tek tek biletten çok daha ucuz.",
+    "Büyük fuar haftalarında (ITB, IFA) otel fiyatları ikiye katlanır, tarih seçerken kontrol et."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ankara_Esenbo%C4%9Fa_Airport",
+    "https://www.enuygun.com/ucak-bileti/berlin-ankara-bera-anka/",
+    "https://www.obilet.com/ucak-bileti/ankara-berlin",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "barselona",
+   "name": "Barselona",
+   "country": "İspanya",
+   "countryCode": "ES",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Gaudí mimarisi, şehir plajları ve mutfağıyla şehir ve deniz tatilini birleştirir. AJet'in Ankara direkt uçuşu ulaşımı kolaylaştırıyor; konaklama ve turist vergisi ise yüksek.",
+   "highlights": [
+    "Sagrada Família ve Park Güell",
+    "Gotik Mahalle ve La Rambla",
+    "Barceloneta plajı",
+    "Tapas ve pazar kültürü (La Boqueria)",
+    "Günübirlik Montserrat veya Sitges"
+   ],
+   "lat": 41.3851,
+   "lon": 2.1734,
+   "airport": "BCN",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet haftada 4 sefer direkt (Pzt-Çar-Cum-Cmt), yaklaşık 4 sa",
+     "durationHours": 4,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 140,
+      "mid": 250,
+      "high": 380
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 110,
+      "mid": 160,
+      "high": 230
+     },
+     "sadeceOda": {
+      "low": 95,
+      "mid": 140,
+      "high": 200
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Catalonia Born",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "H10 Itaca",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 165,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Ekim, tahmini"
+     },
+     {
+      "name": "Hotel Jazz",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 170,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 40,
+    "note": "Orta düzey, günde 2 öğün dışarıda; öğle 'menú del día' ile ucuzlar"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. İspanya başvuruları BLS International üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ama güneşli, deniz yok, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin; MWC fuar haftasında oteller çok pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ilıman, şehir gezisi için iyi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, kalabalık artar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, deniz hala serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, deniz mevsimi başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Sıcak ve nemli, çok kalabalık ve pahalı."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Sıcak ve nemli, en kalabalık dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Deniz sıcak, hava ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, deniz hala girilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, yağışlı günler olabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Serin, Noel ışıkları; deniz yok."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     14,
+     15,
+     17,
+     19,
+     22,
+     26,
+     29,
+     29,
+     26,
+     22,
+     17,
+     14
+    ],
+    "avgLowC": [
+     5,
+     6,
+     8,
+     10,
+     14,
+     18,
+     21,
+     21,
+     18,
+     14,
+     9,
+     6
+    ],
+    "rainyDays": [
+     5,
+     5,
+     5,
+     6,
+     6,
+     4,
+     2,
+     5,
+     6,
+     7,
+     6,
+     5
+    ],
+    "seaTempC": [
+     13,
+     13,
+     14,
+     15,
+     18,
+     21,
+     24,
+     25,
+     24,
+     21,
+     17,
+     15
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Şiddet suçu düşük ama Avrupa'nın yankesicilik başkentlerinden: La Rambla, metro ve plajda çanta ve telefona çok dikkat. İspanya için ABD seviye 2 (terör ve gösteri riski, genel uyarı).",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html",
+     "https://www.gov.uk/foreign-travel-advice/spain"
+    ]
+   },
+   "tips": [
+    "Turist vergisi Nisan 2026'dan itibaren arttı: 4 yıldızlı otelde kişi başı gecelik yaklaşık 8,40 EUR; 7 gecede iki kişi için 115 EUR'yu bulur, bütçeye ekle.",
+    "Sagrada Família ve Park Güell biletlerini önceden internetten al.",
+    "Şehir dışı (Badalona, Castelldefels) oteller belirgin ucuz ve trenle 20-30 dk."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.dailysabah.com/business/transportation/ajet-connects-ankara-to-madrid-barcelona-with-new-direct-flights",
+    "https://www.enuygun.com/ucak-bileti/barselona-ankara-bcna-anka/",
+    "https://www.ucuzabilet.com/ankara-barselona-ucak-bileti",
+    "https://www.which.co.uk/news/article/tourist-tax-pay-enter-spain-portugal-greece-aesjR8e5mNUq",
+    "https://greekreporter.com/2026/11/18/greek-hotels-europe-highest-average-room-rate/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "roma",
+   "name": "Roma",
+   "country": "İtalya",
+   "countryCode": "IT",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Kolezyum, Vatikan ve açık hava müzesi gibi sokaklarıyla Avrupa'nın en zengin kültür şehri. Ankara'dan direkt uçuş yok; İstanbul üzerinden gidilir.",
+   "highlights": [
+    "Kolezyum ve Roma Forumu",
+    "Vatikan Müzeleri ve Aziz Petrus",
+    "Trevi Çeşmesi, Pantheon, Navona",
+    "Trastevere'de yemek",
+    "Günübirlik Floransa veya Napoli/Pompei (hızlı tren)"
+   ],
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "airport": "FCO",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Direkt uçuş yok. Pegasus/AJet ile Sabiha Gökçen veya THY ile İstanbul Havalimanı aktarmalı",
+     "durationHours": 6,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 190,
+      "mid": 270,
+      "high": 380
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Ankara-İstanbul YHT/otobüs (gidiş-dönüş yaklaşık 40 EUR fiyata dahil) + Sabiha Gökçen'den Pegasus/AJet direkt Roma (2 sa 40 dk). Tahmini.",
+     "durationHours": 8,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 220,
+      "high": 320
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 100,
+      "mid": 150,
+      "high": 210
+     },
+     "sadeceOda": {
+      "low": 85,
+      "mid": 130,
+      "high": 185
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Nord Nuova Roma",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 140,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Diana Roof Garden",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 165,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     },
+     {
+      "name": "Hotel Mariano",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 105,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Şubat, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 40,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. İtalya başvuruları iDATA üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, kuyruk yok, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilıman, kalabalık başlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Bahar ve Paskalya, pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal hava, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak (35 derece), kalabalık."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak; yerel esnafın bir kısmı tatilde."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, en iyi dönemlerden."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağışlı günler, ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Serin; Noel ve yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     12,
+     13,
+     16,
+     19,
+     23,
+     28,
+     31,
+     31,
+     27,
+     22,
+     17,
+     13
+    ],
+    "avgLowC": [
+     3,
+     4,
+     6,
+     9,
+     13,
+     17,
+     20,
+     20,
+     17,
+     13,
+     8,
+     5
+    ],
+    "rainyDays": [
+     7,
+     7,
+     7,
+     7,
+     5,
+     3,
+     2,
+     2,
+     5,
+     7,
+     9,
+     8
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Genel olarak güvenli; İtalya için ABD seviye 2 (terör riski, genel uyarı). Termini Garı, metro A hattı ve 64 numaralı otobüste yankesicilik çok yaygın; sahte bilet/bileklik satıcılarına dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html",
+     "https://tr.euronews.com/my-europe/2026/08/14/abdden-almanyaya-seyahatlere-yonelik-uyari-daha-dikkatli-olun"
+    ]
+   },
+   "tips": [
+    "Şehir vergisi yüksek: 3 yıldızda kişi başı gecelik 6 EUR, 4 yıldızda 7,50 EUR.",
+    "Vatikan Müzeleri ve Kolezyum biletlerini resmi siteden önceden al; kapıda saatlerce kuyruk olur.",
+    "Ankara aktarmalı bilet pahalıysa Sabiha Gökçen çıkışlı direkt biletlerle karşılaştır."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.turna.com/ucak-bileti/ankara-rome",
+    "https://www.obilet.com/ucak-bileti/ankara-roma",
+    "https://www.obilet.com/ucak-bileti/istanbul-roma",
+    "https://greekreporter.com/2026/11/18/greek-hotels-europe-highest-average-room-rate/",
+    "https://www.mappr.co/europe-tourist-taxes/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "country": "Fransa",
+   "countryCode": "FR",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Eyfel, Louvre ve Disneyland ile ailelerin hayal listesinin başındaki şehir. Ankara'dan AJet ve Transavia direkt uçuyor; grubun en pahalı konaklaması burada.",
+   "highlights": [
+    "Eyfel Kulesi ve Seine tekne turu",
+    "Louvre ve Orsay müzeleri",
+    "Montmartre ve Sacré-Cœur",
+    "Disneyland Paris (çocuklu aileler)",
+    "Günübirlik Versailles"
+   ],
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "airport": "CDG",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet (CDG) ve Transavia (Orly) direkt, yaklaşık 4 sa. Transavia'da bagaj ekstra.",
+     "durationHours": 4,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 170,
+      "mid": 290,
+      "high": 430
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç. Paris'te 3 yıldız odalar küçüktür.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 130,
+      "mid": 180,
+      "high": 240
+     },
+     "sadeceOda": {
+      "low": 115,
+      "mid": 160,
+      "high": 215
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "ibis Paris Gare de Lyon Ledru Rollin",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Mercure Paris Bastille Marais",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 200,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     },
+     {
+      "name": "Hôtel Astoria Opéra - Astotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 185,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 45,
+    "note": "Orta düzey, günde 2 öğün dışarıda; fırın ve market ile düşürülebilir"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 125,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Fransa başvuruları VFS Global üzerinden alınır."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve gri, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar başlangıcı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, parklar çiçekli."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal hava, pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler, çok pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kalabalık."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak; yerel esnafın bir kısmı tatilde, oteller biraz ucuzlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık; fuar ve moda haftalarında pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Serin sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve yağışlı, ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Noel ışıkları; yılbaşı haftası çok pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     7,
+     8,
+     12,
+     16,
+     20,
+     23,
+     25,
+     25,
+     21,
+     16,
+     11,
+     8
+    ],
+    "avgLowC": [
+     3,
+     3,
+     5,
+     7,
+     11,
+     14,
+     16,
+     16,
+     13,
+     10,
+     6,
+     3
+    ],
+    "rainyDays": [
+     10,
+     9,
+     10,
+     9,
+     10,
+     8,
+     8,
+     7,
+     8,
+     10,
+     10,
+     11
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Gidilebilir. Fransa için ABD seviye 2 (terör ve toplumsal gösteri riski); grev ve gösteriler ulaşımı aksatabilir. Metro, Eyfel, Louvre ve Montmartre çevresinde yankesicilik ve imza/bileklik dolandırıcılığı çok yaygın.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html"
+    ]
+   },
+   "tips": [
+    "Turist vergisi 2026'da arttı; yıldıza göre kişi başı gecelik yaklaşık 3-12 EUR.",
+    "Konaklamayı merkez dışı (La Défense, Montreuil, Saint-Denis hattı dışı) metro yakınında tutmak bütçeyi ciddi düşürür.",
+    "Grev takvimini gitmeden önce kontrol et; havalimanı transferini buna göre planla."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ankara_Esenbo%C4%9Fa_Airport",
+    "https://www.enuygun.com/ucak-bileti/paris-ankara-para-anka/",
+    "https://tr.trip.com/flights/paris-to-ankara/airfares-par-ank/",
+    "https://greekreporter.com/2026/11/18/greek-hotels-europe-highest-average-room-rate/",
+    "https://www.which.co.uk/news/article/tourist-tax-pay-enter-spain-portugal-greece-aesjR8e5mNUq",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "atina",
+   "name": "Atina",
+   "country": "Yunanistan",
+   "countryCode": "GR",
+   "domestic": false,
+   "categories": [
+    "sehir",
+    "kultur",
+    "deniz"
+   ],
+   "summary": "Akropolis, canlı sokak hayatı ve tanıdık mutfak; Atina Rivierası ve yakın adalarla deniz de eklenebilir. Uçuş süresi kısa ama Ankara'dan direkt yok, İstanbul üzerinden gidilir.",
+   "highlights": [
+    "Akropolis ve Akropolis Müzesi",
+    "Plaka ve Monastiraki",
+    "Atina Rivierası plajları (Glyfada, Vouliagmeni)",
+    "Günübirlik Hydra, Aegina veya Sounion",
+    "Uygun fiyatlı taverna mutfağı"
+   ],
+   "lat": 37.9838,
+   "lon": 23.7275,
+   "airport": "ATH",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Direkt uçuş yok. Pegasus/AJet (SAW) veya THY (IST) aktarmalı",
+     "durationHours": 5.25,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 200,
+      "mid": 270,
+      "high": 360
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Ankara-İstanbul YHT/otobüs (gidiş-dönüş yaklaşık 40 EUR fiyata dahil) + İstanbul'dan direkt Atina (Pegasus, AJet, THY, Aegean; 1 sa 30 dk)",
+     "durationHours": 7,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 220,
+      "high": 310
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, merkezi konum, çift kişilik oda, gecelik. Turist vergisi hariç.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 75,
+      "mid": 110,
+      "high": 160
+     },
+     "sadeceOda": {
+      "low": 65,
+      "mid": 95,
+      "high": 140
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Athens Center Square Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 105,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Athens Cypria Hotel",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Plaka",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 140,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 32,
+    "note": "Orta düzey, günde 2 öğün tavernada"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 120,
+    "currency": "EUR",
+    "note": "Schengen vizesi gerekli. Yetişkin harcı 90 EUR + aracı kurum hizmet bedeli yaklaşık 30-40 EUR (TL olarak ödenir). 6-12 yaş harcı 45 EUR, 0-6 yaş harçsız ama hizmet bedeli alınır. Yunanistan başvuruları Kosmos üzerinden alınır (hizmet bedeli yaklaşık 1.600 TL). Adalardaki kapıda vize Atina için GEÇERLİ DEĞİL."
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve yağışlı günler, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ilıman, ören yerleri için ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, Paskalya dönemi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak değil, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, deniz mevsimi."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak (35-40 derece); Akropolis öğlen kapatılabiliyor."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak, orman yangını riski."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Deniz sıcak, hava ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, deniz hala girilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, yağış artar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin; ören yerleri sakin."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     13,
+     14,
+     16,
+     20,
+     25,
+     30,
+     33,
+     33,
+     29,
+     23,
+     18,
+     15
+    ],
+    "avgLowC": [
+     7,
+     7,
+     9,
+     12,
+     16,
+     21,
+     24,
+     24,
+     20,
+     16,
+     12,
+     9
+    ],
+    "rainyDays": [
+     9,
+     8,
+     7,
+     5,
+     3,
+     1,
+     1,
+     1,
+     2,
+     5,
+     7,
+     9
+    ],
+    "seaTempC": [
+     15,
+     15,
+     15,
+     16,
+     19,
+     23,
+     25,
+     26,
+     24,
+     22,
+     19,
+     17
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli; Yunanistan ABD seviye 1. Metro (özellikle havalimanı hattı), Monastiraki ve Omonia'da yankesicilik; grev ve gösteriler ulaşımı aksatabilir. Yazın aşırı sıcak ve orman yangınlarına dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html",
+     "https://www.gov.uk/foreign-travel-advice/greece"
+    ]
+   },
+   "tips": [
+    "İklim vergisi oda başına geceliktir: Nisan-Ekim 3 yıldız 5 EUR, 4 yıldız 10 EUR; Kasım-Mart 1,50-3 EUR.",
+    "Ankara aktarmalı bilet pahalıysa İstanbul çıkışlı direkt biletlerle karşılaştır.",
+    "Temmuz-Ağustos yerine Mayıs-Haziran veya Eylül-Ekim hem ucuz hem daha rahat."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.obilet.com/ucak-bileti/atina-ankara",
+    "https://www.enuygun.com/ucak-bileti/istanbul-atina-ista-atha/",
+    "https://www.turkgun.com/ekonomi/yunanistan-vize-ucreti-2026-schengen-harci-ve-kosmos-hizmet-bedeli/383213",
+    "https://greekreporter.com/2026/11/18/greek-hotels-europe-highest-average-room-rate/",
+    "https://www.mappr.co/europe-tourist-taxes/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "rodos-kos",
+   "name": "Yunan Adaları (Rodos ve Kos)",
+   "country": "Yunanistan",
+   "countryCode": "GR",
+   "domestic": false,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Bodrum'dan 30 dakikada Kos'a, Marmaris'ten 1 saatte Rodos'a feribotla geçilir. Tam Schengen vizesi gerekmeden 7 günlük kapıda (ekspres) vize ile gidilebildiği için en zahmetsiz Avrupa deniz tatili.",
+   "highlights": [
+    "Rodos Orta Çağ şehri (UNESCO) ve Lindos",
+    "Kos'ta bisikletle gezilen şehir ve kumsallar",
+    "Türkiye'ye göre uygun deniz ürünleri ve tavernalar",
+    "Sakız ve Midilli de Çeşme ve Ayvalık'tan aynı vizeyle",
+    "Her şey dahil otel seçeneği bol"
+   ],
+   "lat": 36.4349,
+   "lon": 28.2176,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-Bodrum (BJV) direkt uçuş (AJet/Pegasus, 1 sa 20 dk) + limana transfer + Bodrum-Kos feribotu (30 dk). Fiyata feribot gidiş-dönüş dahil. Rodos için Dalaman uçuşu + Marmaris feribotu (1 sa) benzer fiyat.",
+     "durationHours": 4,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 110,
+      "mid": 160,
+      "high": 230
+     }
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Bodrum otobüs (12 sa, tek yön 1.100-2.600 TL) + Bodrum-Kos feribotu. Fiyata feribot gidiş-dönüş dahil.",
+     "durationHours": 13,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 95,
+      "mid": 125,
+      "high": 170
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Bodrum (Kos için) veya Ankara-Marmaris (Rodos için) arabayla; araç Türkiye'de limanda bırakılır, adaya yaya yolcu olarak geçilir.",
+     "durationHours": 9,
+     "distanceKmOneWay": 700,
+     "currency": "TRY",
+     "extraCostsPerCar": 3000,
+     "extraCostsNote": "7 günlük liman otoparkı + otoyol. Feribot KİŞİ BAŞI ayrıca ödenir: Bodrum-Kos gidiş-dönüş 40-60 EUR, Marmaris-Rodos 80-90 EUR.",
+     "ferryPerAdultRoundTrip": {
+      "currency": "EUR",
+      "low": 40,
+      "mid": 55,
+      "high": 85
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Fiyatlar 3-4 yıldız, çift kişilik oda, gecelik. Tesislerin çoğu Kasım-Mart kapalı; low = Nisan/Ekim, high = Temmuz-Ağustos.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 110,
+      "mid": 170,
+      "high": 260
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 85,
+      "mid": 130,
+      "high": 200
+     },
+     "kahvalti": {
+      "low": 60,
+      "mid": 95,
+      "high": 150
+     },
+     "sadeceOda": {
+      "low": 45,
+      "mid": 75,
+      "high": 120
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Oceanis Beach Hotel (Rodos, Ixia)",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 170,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Belair Beach Hotel (Rodos, Ixia)",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Mayıs, tahmini"
+     },
+     {
+      "name": "Kipriotis Village Resort (Kos, Psalidi)",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 180,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Haziran, tahmini"
+     },
+     {
+      "name": "Mitsis Ramira (Kos, Psalidi)",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 240,
+      "currency": "EUR",
+      "note": "çift kişilik oda, Eylül, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 30,
+    "note": "Orta düzey, günde 2 öğün tavernada"
+   },
+   "visa": {
+    "type": "kapida-vize",
+    "costPerPerson": 85,
+    "currency": "EUR",
+    "note": "Ekspres (kapıda) vize Mart 2026'da 1 yıl daha uzatıldı (Nisan 2027'ye kadar; sonrası için yeni karar beklenmeli). 12 adada geçerli: Rodos, Kos, Sakız, Midilli, Sisam, Leros, Limni, Kalimnos, Meis, Symi, Patmos, Semadirek. Ücret yaklaşık 85 EUR (çocuk ücreti kaynaklarda net değil, resmi teyit gerekir), tek giriş, en fazla 7 gün, sadece o adada geçerli; anakaraya ve başka adaya geçilemez. Başvuru feribot acentesi üzerinden birkaç gün önceden yapılmalı. Geçerli Schengen vizesi olanların ödemesi gerekmez.",
+    "waivedWithSchengen": true
+   },
+   "exitFeeApplies": true,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesislerin çoğu kapalı, feribot seferleri seyrek, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesislerin çoğu kapalı, feribot seferleri seyrek."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı, hava serin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sezon yeni açılır, deniz soğuk; gezi için uygun ve ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, deniz serin ama girilir; fiyat iyi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, deniz güzel."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak, en kalabalık ve pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak, en pahalı dönem; meltem rüzgarı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak, kalabalık azalır; en iyi ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz girilir, ucuz; ay sonu tesisler kapanır."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı, seferler seyrek."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı, seferler seyrek."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     15,
+     17,
+     20,
+     25,
+     29,
+     31,
+     32,
+     28,
+     24,
+     20,
+     16
+    ],
+    "avgLowC": [
+     9,
+     9,
+     11,
+     13,
+     17,
+     21,
+     23,
+     24,
+     21,
+     18,
+     14,
+     11
+    ],
+    "rainyDays": [
+     11,
+     8,
+     6,
+     3,
+     2,
+     0,
+     0,
+     0,
+     1,
+     4,
+     7,
+     11
+    ],
+    "seaTempC": [
+     17,
+     16,
+     16,
+     17,
+     20,
+     23,
+     25,
+     26,
+     25,
+     23,
+     20,
+     18
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli; Yunanistan ABD seviye 1. Suç oranı düşük. Temmuz-Ağustos'ta aşırı sıcak ve orman yangını riski (Rodos 2023'te büyük yangın yaşadı); kiralık ATV/motosiklet kazalarına dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories.html",
+     "https://www.gov.uk/foreign-travel-advice/greece",
+     "https://tr.euronews.com/2026/03/31/yunanistan-turklere-yonelik-kapida-vize-programini-1-yil-daha-uzatti"
+    ]
+   },
+   "tips": [
+    "Kapıda vize 7 gün ve tek ada ile sınırlı: 7 geceden uzun tatil veya ada atlama için normal Schengen vizesi gerekir.",
+    "Otellerde oda başına gecelik iklim vergisi var (Nisan-Ekim 3 yıldız 5 EUR, 4 yıldız 10 EUR).",
+    "Sakız (Çeşme'den) ve Midilli (Ayvalık'tan) daha sakin ve ucuz alternatif; feribot gidiş-dönüş 40-60 EUR."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://tr.euronews.com/2026/03/31/yunanistan-turklere-yonelik-kapida-vize-programini-1-yil-daha-uzatti",
+    "https://www.enuygun.com/bilgi/kapida-vizeyle-yunan-adalari/",
+    "https://www.feribotseferleri.com.tr/rehber/marmaris-rodos-feribot-rehberi-2026",
+    "https://www.ferryhopper.com/tr/ferry-routes/direct/bodrum-kos",
+    "https://www.obilet.com/ucak-bileti/ankara-bodrum",
+    "https://www.enuygun.com/otobus-bileti/ankara-bodrum/",
+    "https://www.travelmyth.co.uk/Dodecanese/Hotels/four_star-all_inclusive?page=2"
+   ],
+   "updatedOn": "2026-12-19"
+  }
+ ],
+ "excluded": []
+}

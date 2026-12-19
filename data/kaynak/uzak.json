@@ -1,0 +1,2781 @@
+{
+ "destinations": [
+  {
+   "id": "sarm-el-seyh",
+   "name": "Şarm El-Şeyh",
+   "country": "Mısır",
+   "countryCode": "EG",
+   "categories": [
+    "deniz"
+   ],
+   "summary": "Kızıldeniz'de kışın bile denize girilen, her şey dahil otellerin çok ucuz olduğu tatil beldesi. Ankara çıkışlı paket turlar çoğu zaman tek tek almaktan ucuz.",
+   "highlights": [
+    "Ras Muhammed ve Tiran mercan resifleri, şnorkel ve dalış",
+    "Kışın 22-25 derece hava, yıl boyu deniz",
+    "Ucuz her şey dahil oteller",
+    "Naama Bay ve Soho Square gece hayatı"
+   ],
+   "lat": 27.92,
+   "lon": 34.33,
+   "airport": "SSH",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "Pegasus/AJet Ankara-Şarm direkt seferleri (ağırlıklı sezonluk, haftada birkaç gün, yaklaşık 2 sa 20 dk). Sefer günlerini teyit edin.",
+     "durationHours": 2.3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 210,
+      "high": 320
+     }
+    },
+    {
+     "mode": "aktarmali",
+     "note": "Pegasus veya AJet ile Sabiha Gökçen aktarmalı, tek bilet",
+     "durationHours": 6,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 170,
+      "mid": 240,
+      "high": 350
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "İstanbul'dan Pegasus (SAW), THY (IST), Air Cairo direkt, 2 sa 30 dk. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 2.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 120,
+      "mid": 180,
+      "high": 300
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Bölgede asıl yaygın tür her şey dahil.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 60,
+      "mid": 85,
+      "high": 130
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 45,
+      "mid": 65,
+      "high": 95
+     },
+     "kahvalti": {
+      "low": 35,
+      "mid": 50,
+      "high": 75
+     },
+     "sadeceOda": {
+      "low": 28,
+      "mid": 40,
+      "high": 60
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Pickalbatros Laguna Vista Beach Resort",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 62,
+      "currency": "EUR",
+      "note": "Booking.com, standart çift kişilik oda, kış fiyatı (69 USD)"
+     },
+     {
+      "name": "Ghazala Gardens Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "Naama Bay, tahmini orta sezon fiyatı"
+     },
+     {
+      "name": "Sharm Holiday Resort",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "tahmini düşük sezon fiyatı"
+     },
+     {
+      "name": "Reef Oasis Blue Bay Resort",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 165,
+      "currency": "EUR",
+      "note": "Booking.com, 184 USD, üst sınıf örnek"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 8,
+    "note": "Her şey dahil otelde ek harcama az; dışarıda öğün 8-15 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Şarm havalimanından girip 15 günden kısa ve yalnız Şarm, Dahab, Nuveyba, Taba bölgesinde kalanlara ücretsiz Sina damgası basılıyor. Kahire, Luksor veya Ras Muhammed tekne turu için tam vize gerekir: kapıda 25-30 USD, 1 Ocak 2027'den itibaren zamlı (e-vize 33 USD). Gitmeden teyit edin."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava 22 derece, deniz 22; güneşli ama akşam serin ve rüzgarlı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık ve güneşli, deniz serin sayılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "26 derece, ideal dönem başlıyor."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "30 derece, deniz 23; en iyi aylardan."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak (34) ama çekilir, deniz harika."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "37 derece, öğlen dışarıda durmak zor."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (38-42 derece), gölge dışında durulmaz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (38-42 derece); yalnız otel ve deniz."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Hala çok sıcak (36), ay sonuna doğru rahatlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "32 derece, deniz 27; en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "27 derece, deniz 25; en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "23 derece, güneşli. Yılbaşı haftası fiyatlar yüksek."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     22,
+     23,
+     26,
+     30,
+     34,
+     37,
+     38,
+     38,
+     36,
+     32,
+     27,
+     23
+    ],
+    "avgLowC": [
+     13,
+     14,
+     17,
+     20,
+     24,
+     27,
+     28,
+     29,
+     27,
+     23,
+     19,
+     15
+    ],
+    "rainyDays": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "seaTempC": [
+     22,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     28,
+     27,
+     25,
+     23
+    ]
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "FCDO Güney Sina'daki Kızıldeniz tatil bölgelerini düşük riskli sayıyor ve seyahat kısıtlaması koymuyor; ABD Mısır geneli için Seviye 2. Kuzey ve Orta Sina ise 'gitmeyin' bölgesi, karayoluyla Sina içine çıkmayın. 2026 bölgesel İran-İsrail gerilimi nedeniyle uçuş aksaması olabilir; Aralık 2026'da FCDO Mısır dönüşü E. coli vakaları için sağlık uyarısı ekledi (hijyene dikkat).",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/egypt",
+     "https://osac.gov/Content/Report/f9535564-b44b-40f6-971b-1c31033d9a55",
+     "https://www.rustourismnews.com/2026/12/04/uk-foreign-office-updates-egypt-travel-warning-after-71-e-coli-cases-linked-to-holidays/"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur çoğu zaman en ucuzu: Ankara çıkışlı Pegasus, 4 gece her şey dahil, transfer dahil kişi başı 449 EUR'dan (Ocak-Şubat 2027); yaz ve bayramda 5 gece 649 EUR'dan.",
+    "Temmuz-Ağustos çok ucuz ama 40 derece; en iyi fiyat/hava dengesi Kasım ve Mart-Nisan.",
+    "Şişe suyu için, buz ve çiğ salatada dikkatli olun."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.tatilsepeti.com/ankara-cikisli-kizildeniz-ruyasi-prestij-sharm-el-sheikh-turu-tr-181377",
+    "https://www.tatilbudur.com/sharm-el-sheikh-tatili-pegasus-hava-yollari-ile-ankara-hareketli-4-gece-5-gun",
+    "https://www.enuygun.com/ucak-bileti/sharm-el-sheikh-intl-havalimani/",
+    "https://www.booking.com/fourstars/city/eg/sherm-el-sheikh.html",
+    "https://blog.wego.com/egypt-visa-fee/"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "hurghada",
+   "name": "Hurghada",
+   "country": "Mısır",
+   "countryCode": "EG",
+   "categories": [
+    "deniz"
+   ],
+   "summary": "Kızıldeniz'in Afrika yakasında, uzun kumsallı ve her şey dahil otelleri Şarm'dan da ucuz olabilen tatil kenti. İstanbul'dan direkt uçuş ve ucuz paket turlar var.",
+   "highlights": [
+    "Giftun ve Orange Bay tekne turları",
+    "Mercan resifleri, dalış okulları",
+    "Günübirlik Luksor turu imkanı",
+    "Aquaparklı aile otelleri"
+   ],
+   "lat": 27.26,
+   "lon": 33.81,
+   "airport": "HRG",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "AJet veya Pegasus ile Sabiha Gökçen aktarmalı, tek bilet. Ankara'dan direkt tarifeli sefer bulunamadı.",
+     "durationHours": 6.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 170,
+      "mid": 250,
+      "high": 380
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "AJet ve Pegasus (SAW), THY (IST) direkt, 2 sa 30 dk. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 2.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 110,
+      "mid": 180,
+      "high": 320
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Yaygın tür her şey dahil.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 55,
+      "mid": 85,
+      "high": 130
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 40,
+      "mid": 60,
+      "high": 90
+     },
+     "kahvalti": {
+      "low": 30,
+      "mid": 45,
+      "high": 70
+     },
+     "sadeceOda": {
+      "low": 25,
+      "mid": 38,
+      "high": 55
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Arabia Azur Resort",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 130,
+      "currency": "EUR",
+      "note": "Hotels.com, 113 GBP, yüksek sezon"
+     },
+     {
+      "name": "Mercure Hurghada Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 85,
+      "currency": "EUR",
+      "note": "tahmini orta sezon fiyatı"
+     },
+     {
+      "name": "Royal Star Beach Resort",
+      "stars": 4,
+      "board": "sadeceOda",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "Priceline, 62 USD, deniz manzaralı oda"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 8,
+    "note": "Her şey dahil otelde ek harcama az; dışarıda öğün 6-12 EUR"
+   },
+   "visa": {
+    "type": "kapida-vize",
+    "costPerPerson": 27,
+    "currency": "EUR",
+    "note": "Bordo pasaporta havalimanında kapıda vize, 25-30 USD (nakit dolar bulundurun). 1 Ocak 2027'den itibaren vize ücreti artıyor: e-vize 33 USD, kapıda vize için yeni tutar netleşmedi (45 USD'ye kadar çıkabilir). Paket turlarda çoğunlukla ayrıca tahsil edilir."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "22 derece, güneşli; deniz 22, rüzgarlı günler olur."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, güneşli."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "26 derece, ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "30 derece, en iyi aylardan."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak (34), deniz çok iyi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "36 derece, öğlen bunaltıcı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (37-42 derece)."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (37-42 derece)."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Hala çok sıcak (35)."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "31 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "27 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "23 derece; yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     22,
+     23,
+     26,
+     30,
+     34,
+     36,
+     37,
+     37,
+     35,
+     31,
+     27,
+     23
+    ],
+    "avgLowC": [
+     11,
+     12,
+     15,
+     19,
+     23,
+     26,
+     27,
+     27,
+     25,
+     22,
+     17,
+     13
+    ],
+    "rainyDays": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "seaTempC": [
+     22,
+     21,
+     21,
+     23,
+     25,
+     27,
+     28,
+     29,
+     28,
+     27,
+     25,
+     23
+    ]
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "FCDO Hurghada için seyahat kısıtlaması koymuyor, Kızıldeniz tatil bölgelerinde güvenlik kontrolleri yoğun; ABD Mısır geneli Seviye 2. Aralık 2026'da FCDO, çoğu Hurghada dönüşü görülen ciddi E. coli vakaları için sağlık uyarısı ekledi: otel seçiminde hijyen puanına bakın, şişe suyu için. Bölgesel gerilim nedeniyle uçuş aksaması olabilir.",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/egypt",
+     "https://www.rustourismnews.com/2026/12/04/uk-foreign-office-updates-egypt-travel-warning-after-71-e-coli-cases-linked-to-holidays/",
+     "https://travel.gc.ca/destinations/egypt"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur: AJet ile İstanbul (SAW) çıkışlı 3 gece her şey dahil kişi başı 399 EUR, 4 gece 449 EUR (Ocak-Şubat 2027); Mart'ta 599 EUR.",
+    "Ankara'dan gidecekseniz SAW bağlantısını aynı bilette alın; gece 23:55 kalkışlı AJet seferine ayrı biletle yetişmek riskli."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.tatilbudur.com/kizildenizin-altin-sahilleri-prestij-hurghada-turu-ajet-hava-yollari-ile-3-gece-5-gun",
+    "https://www.tatilbudur.com/kizildenizin-altin-sahilleri-prestij-hurghada-turu-ajet-hava-yollari-ile-4-gece-6-gun",
+    "https://www.ucuzabilet.com/hurghada-istanbul-ucak-bileti",
+    "https://www.expedia.com/es/lp/flights/saw/hrg/istanbul-to-hurghada",
+    "https://uk.hotels.com/ho120352/mercure-hurghada-hotel-hurghada-egypt"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kahire",
+   "name": "Kahire",
+   "country": "Mısır",
+   "countryCode": "EG",
+   "categories": [
+    "kultur",
+    "sehir"
+   ],
+   "summary": "Piramitler, Büyük Mısır Müzesi ve İslami Kahire. Uçuş kısa ve ucuz, şehirde yeme içme ve ulaşım çok ucuz.",
+   "highlights": [
+    "Giza Piramitleri ve Sfenks",
+    "Büyük Mısır Müzesi (GEM)",
+    "Han el-Halili çarşısı, İslami Kahire",
+    "Nil'de akşam teknesi",
+    "İskenderiye'ye günübirlik tren"
+   ],
+   "lat": 30.04,
+   "lon": 31.24,
+   "airport": "CAI",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Pegasus/AJet (SAW) veya THY (IST) aktarmalı, tek bilet. Ankara'dan direkt tarifeli sefer doğrulanamadı.",
+     "durationHours": 5.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 220,
+      "high": 340
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Pegasus, AJet, Air Cairo, Nile Air, Egyptair, THY direkt, 2 sa 15 dk. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 2.25,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 90,
+      "mid": 150,
+      "high": 260
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Şehir otelleri, çoğunlukla kahvaltı dahil.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 50,
+      "mid": 70,
+      "high": 105
+     },
+     "sadeceOda": {
+      "low": 40,
+      "mid": 60,
+      "high": 90
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Steigenberger Hotel El Tahrir",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 95,
+      "currency": "EUR",
+      "note": "merkez, tahmini orta sezon fiyatı"
+     },
+     {
+      "name": "Barcelo Cairo Pyramids",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "Giza, tahmini"
+     },
+     {
+      "name": "Great Pyramid Inn",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "piramit manzaralı, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 14,
+    "note": "Yerel lokantada öğün 3-6 EUR, orta düzey restoran 8-12 EUR"
+   },
+   "visa": {
+    "type": "kapida-vize",
+    "costPerPerson": 27,
+    "currency": "EUR",
+    "note": "Kapıda vize 25-30 USD (nakit). 1 Ocak 2027'den itibaren ücret artıyor: e-vize 33 USD, kapıda yeni tutar netleşmedi. En az 10 kişilik tur grubuyla girişte muafiyet uygulanabiliyor."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "19 derece, gezmek için ideal; yoğun sezon."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "21 derece, ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "24 derece; hamsin tozu olabilir."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "29 derece, hala rahat."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "33 derece, öğlen yorucu."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (35-40), açık hava gezisi çok zor."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (35-40)."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (35-40)."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "33 derece, sabah erken gezin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "30 derece, sezon açılıyor."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "25 derece, ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "20 derece; yılbaşı pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     19,
+     21,
+     24,
+     29,
+     33,
+     35,
+     35,
+     35,
+     33,
+     30,
+     25,
+     20
+    ],
+    "avgLowC": [
+     9,
+     10,
+     12,
+     15,
+     18,
+     21,
+     22,
+     23,
+     21,
+     18,
+     14,
+     10
+    ],
+    "rainyDays": [
+     3,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "FCDO Kahire için kısıtlama koymuyor, ABD Seviye 2 (artan dikkat). Turistik alanlarda ısrarcı satıcı ve taksi dolandırıcılığı yaygın; Uber/Careem kullanın. Nisan 2026'da ABD Büyükelçiliği İran bağlantılı grupların turistik yerleri hedef alabileceği uyarısı yaptı; kalabalık gösterilerden uzak durun.",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/egypt",
+     "https://egyptianstreets.com/2026/03/04/us-keeps-egypt-at-exercise-increased-caution-revising-earlier-call-for-americans-to-leave/",
+     "https://osac.gov/Content/Report/f9535564-b44b-40f6-971b-1c31033d9a55"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "İstanbul-Kahire tek yön 2.300-4.300 TL bandında bulunuyor; en ucuz ay Şubat.",
+    "Kahire 3 gece + Şarm/Hurghada 4 gece birleşik turlar (Ankara çıkışlı olanı da var) tek tek almaktan ucuz çıkabiliyor."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/istanbul-kahire-ista-caia/",
+    "https://www.ucuzabilet.com/istanbul-kahire-ucak-bileti",
+    "https://www.turkishairlines.com/tr-tr/istanbul-kalkisli-kahire-varisli-ucak-bileti",
+    "https://www.tatilsepeti.com/ankara-cikisli-kahire-sharm-el-sheikh-turu-tr-174803"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "tunus-hammamet",
+   "name": "Hammamet / Sousse",
+   "country": "Tunus",
+   "countryCode": "TN",
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Vizesiz Akdeniz tatili: uzun kumsallar, her şey dahil oteller, Kartaca ve Sidi Bou Said gezileri. Sezon dışında oteller çok ucuz.",
+   "highlights": [
+    "Hammamet ve Port El Kantaoui plajları",
+    "Sidi Bou Said ve Kartaca",
+    "Sousse ve Kayravan medinaları (UNESCO)",
+    "Talasso ve spa otelleri"
+   ],
+   "lat": 36.4,
+   "lon": 10.62,
+   "airport": "TUN",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile İstanbul aktarmalı, tek bilet; Tunus'tan Hammamet'e 1 sa transfer",
+     "durationHours": 6.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 290,
+      "mid": 380,
+      "high": 520
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Nouvelair, Tunisair, THY direkt, 2 sa 55 dk. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 2.9,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 230,
+      "mid": 300,
+      "high": 440
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Yazın fiyatlar kışın 3-4 katı. Kişi başı gecelik 12 TND (yaklaşık 3,5 EUR) şehir vergisi ayrıca.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 55,
+      "mid": 110,
+      "high": 230
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 45,
+      "mid": 80,
+      "high": 170
+     },
+     "kahvalti": {
+      "low": 40,
+      "mid": 65,
+      "high": 130
+     },
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Le Sultan (Hammamet)",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 115,
+      "currency": "EUR",
+      "note": "Travelocity, 128 USD, Nisan"
+     },
+     {
+      "name": "TUI BLUE Manar (Hammamet)",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "Nisan 168 USD; Temmuz 279 USD (250 EUR)"
+     },
+     {
+      "name": "El Mouradi Port El Kantaoui (Sousse)",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 47,
+      "currency": "EUR",
+      "note": "Priceline başlangıç fiyatı 52 USD, düşük sezon"
+     },
+     {
+      "name": "Hotel Sol Azur Beach (Hammamet)",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 66,
+      "currency": "EUR",
+      "note": "74 USD, Nisan"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 14,
+    "note": "Yerel lokanta 4-7 EUR, turistik restoran 10-15 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Bordo pasaportla 90 güne kadar vizesiz (T.C. Dışişleri). Pasaport en az 6 ay geçerli olsun."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "16 derece, yağışlı; deniz yok, kültür gezisi ve spa için."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, deniz yok."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "19 derece, gezi için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "22 derece, deniz hala soğuk (17)."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "26 derece, deniz 19; sakin ve ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "30 derece, deniz 22."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "33 derece, sıcak ama deniz sezonu; en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "33 derece, en kalabalık ve pahalı ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "30 derece, deniz 26; en iyi fiyat/hava dengesi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "26 derece, deniz 23."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "21 derece, deniz mevsimi bitti."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve yağışlı; yılbaşı turları var."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     16,
+     17,
+     19,
+     22,
+     26,
+     30,
+     33,
+     33,
+     30,
+     26,
+     21,
+     17
+    ],
+    "avgLowC": [
+     8,
+     8,
+     10,
+     12,
+     16,
+     20,
+     22,
+     23,
+     21,
+     18,
+     13,
+     9
+    ],
+    "rainyDays": [
+     9,
+     8,
+     7,
+     6,
+     4,
+     2,
+     1,
+     1,
+     4,
+     7,
+     8,
+     9
+    ],
+    "seaTempC": [
+     15,
+     15,
+     15,
+     17,
+     19,
+     22,
+     25,
+     27,
+     26,
+     23,
+     20,
+     17
+    ]
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "ABD Seviye 2 (terör, suç, gösteriler; Mayıs 2026). Riskli bölgeler Cezayir ve Libya sınır şeritleri ile iç kesimdeki dağlık alanlar; Hammamet, Sousse, Djerba kıyı tatil bölgeleri bu kısıtlamaların dışında. Kalabalık gösterilerden uzak durun.",
+    "sources": [
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tunisia-travel-advisory.html",
+     "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security",
+     "https://travel.gc.ca/destinations/tunisia"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur örneği: THY ile İstanbul çıkışlı 3 gece 4 yıldız yarım pansiyon kişi başı 549 EUR (yılbaşı), bayramda 3 gece 849 EUR. Sezon dışında uçak ve oteli ayrı almak daha ucuz.",
+    "İstanbul-Tunus en ucuz ay Ocak (tek yön ortalama 6.400 TL); Nouvelair genelde en ucuzu.",
+    "Tunus dinarı ülke dışına çıkarılamaz, az az bozdurun."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/istanbul-tunus-ista-tuna/",
+    "https://www.turna.com/ucak-bileti/istanbul-tunis",
+    "https://www.tatilsepeti.com/yilbasi-ozel-tunus-turu-tr-173386",
+    "https://www.tatilbudur.com/tunus-turu-3-gece-turk-havayollari-ile-kurban-bayrami-ozel",
+    "https://www.travelocity.com/4Star-Hammamet-Hotels.s40-0-d6054300.Travel-Guide-Filter-Hotels",
+    "https://www.mfa.gov.tr/tunus-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "marakes",
+   "name": "Marakeş",
+   "country": "Fas",
+   "countryCode": "MA",
+   "categories": [
+    "kultur",
+    "sehir",
+    "doga"
+   ],
+   "summary": "Vizesiz, bambaşka bir atmosfer: medina, riad otelleri, Atlas Dağları ve çöl turları. Konaklama ve yemek ucuz, uçak bileti orta.",
+   "highlights": [
+    "Cemaa el-Fna meydanı ve çarşılar",
+    "Majorelle Bahçesi, Bahia Sarayı",
+    "Atlas Dağları ve Ourika vadisi günübirlik",
+    "Agafay çölünde akşam yemeği",
+    "Essaouira'ya günübirlik"
+   ],
+   "lat": 31.63,
+   "lon": -8.0,
+   "airport": "RAK",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile İstanbul aktarmalı Marakeş, tek bilet",
+     "durationHours": 8.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 400,
+      "mid": 520,
+      "high": 720
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "THY İstanbul-Marakeş direkt 5 sa 30 dk; ya da Pegasus/Air Arabia Maroc ile Kazablanka (4 sa 30 dk) + tren 2 sa 40 dk (yaklaşık 15 EUR). Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 5.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 290,
+      "mid": 400,
+      "high": 600
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız otel veya orta sınıf riad, çift kişilik oda, gecelik. Kişi başı gecelik yaklaşık 2,5 EUR şehir vergisi ayrıca.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 70,
+      "mid": 95,
+      "high": 140
+     },
+     "kahvalti": {
+      "low": 50,
+      "mid": 75,
+      "high": 115
+     },
+     "sadeceOda": {
+      "low": 40,
+      "mid": 60,
+      "high": 95
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Riad Salman",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "Booking.com, 67 USD'den"
+     },
+     {
+      "name": "Riad Atlas Palace & SPA",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "Booking.com, 124 USD'den"
+     },
+     {
+      "name": "Riad Les Nuits de Marrakech",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "tahmini orta sezon fiyatı"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 18,
+    "note": "Tajin veya kuskus 6-9 EUR, sokak yemeği 2-4 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "90 güne kadar vizesiz."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Gündüz 18 derece güneşli, gece 6; riadlar soğuk olabilir."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "20 derece, gezi için iyi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "23 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "25 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "29 derece, hala rahat."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "33 derece, öğlen sıcak."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (37-45 derece), gündüz gezilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (37-45 derece)."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "32 derece, ay sonuna doğru rahatlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "27 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "22 derece, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "19 derece; yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     18,
+     20,
+     23,
+     25,
+     29,
+     33,
+     37,
+     37,
+     32,
+     27,
+     22,
+     19
+    ],
+    "avgLowC": [
+     6,
+     8,
+     10,
+     12,
+     15,
+     18,
+     21,
+     21,
+     19,
+     15,
+     10,
+     7
+    ],
+    "rainyDays": [
+     6,
+     6,
+     6,
+     6,
+     3,
+     1,
+     0,
+     1,
+     2,
+     4,
+     6,
+     6
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "ABD Seviye 2 (genel terör riski notu, Eylül 2026), Kanada 'yüksek dikkat'. Turist bölgeleri sakin; medinada sahte rehber, yankesici ve fahiş taksi fiyatlarına dikkat. Batı Sahra sınır bölgesi bu rotayla ilgisiz.",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories/morocco.html",
+     "https://travel.gc.ca/en/destinations/morocco"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "En ucuz yol: Pegasus ile Sabiha Gökçen-Kazablanka (tek yön 7.700-10.800 TL) + trenle Marakeş.",
+    "THY Fas uçuşları gidiş-dönüş 24.700 TL'den başlıyor; direkt Marakeş seferi her gün yok.",
+    "Ramazan ayında gündüz çoğu lokanta kapalı olur."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.ucuzabilet.com/kazablanka-istanbul-ucak-bileti",
+    "https://www.turna.com/ucak-bileti/kazablanka-istanbul",
+    "https://www.turkishairlines.com/en-tr/flights/country/morocco/",
+    "https://yolcu360.com/ucak-bileti/fas/marakes",
+    "https://www.booking.com/riad/city/ma/marrakech.html"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "semerkant-buhara",
+   "name": "Semerkant ve Buhara",
+   "country": "Özbekistan",
+   "countryCode": "UZ",
+   "categories": [
+    "kultur",
+    "sehir"
+   ],
+   "summary": "İpek Yolu'nun en görkemli iki şehri. Ankara'dan Taşkent'e direkt uçuş var, ülke içi hızlı tren, otel ve yemek çok ucuz; dil sorunu neredeyse yok.",
+   "highlights": [
+    "Registan Meydanı, Şah-ı Zinde, Gur-ı Emir",
+    "Buhara eski şehri, Kalon Minaresi",
+    "Taşkent-Semerkant-Buhara hızlı tren (Afrosiyob)",
+    "Özbek pilavı ve çarşılar"
+   ],
+   "lat": 39.65,
+   "lon": 66.96,
+   "airport": "TAS",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara-Taşkent direkt, 2026/27 kış tarifesinde haftada 5 sefer, yaklaşık 4 sa 15 dk. Taşkent'ten Semerkant'a hızlı tren 2 sa 10 dk (10-15 EUR).",
+     "durationHours": 4.25,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 260,
+      "mid": 340,
+      "high": 460
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "İstanbul-Taşkent THY, Uzbekistan Airways, Pegasus direkt (tek yön ortalama 7.600-12.300 TL); THY'nin İstanbul-Semerkant direkt seferi de var. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 4.75,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 270,
+      "mid": 350,
+      "high": 460
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız veya butik otel, çift kişilik oda, gecelik; kahvaltı çoğunlukla dahil.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 45,
+      "mid": 60,
+      "high": 85
+     },
+     "sadeceOda": {
+      "low": 35,
+      "mid": 50,
+      "high": 70
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Astor Hotel Samarkand",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "HotelsCombined ortalama 62 USD, en düşük 52 USD"
+     },
+     {
+      "name": "Emirkhan Hotel (Semerkant)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "tahmini orta sezon fiyatı"
+     },
+     {
+      "name": "Komil Bukhara Boutique Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "Buhara eski şehir, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 13,
+    "note": "Pilav, şaşlık 3-6 EUR; iyi restoranda öğün 8-10 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla 30 güne kadar vizesiz. Otelden kayıt fişi (registration) alıp saklayın."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk (gündüz 7, gece eksi); çok sakin ve ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, ara ara kar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "15 derece; Nevruz kutlamaları."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "21 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "27 derece, en iyi dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "33 derece, öğlen sıcak."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (35-42 derece), Buhara'da gündüz gezilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Aşırı sıcak (35-40 derece)."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "28 derece, en iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "21 derece, en iyi dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "14 derece, serin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     7,
+     9,
+     15,
+     21,
+     27,
+     33,
+     35,
+     33,
+     28,
+     21,
+     14,
+     9
+    ],
+    "avgLowC": [
+     -2,
+     -1,
+     4,
+     9,
+     13,
+     17,
+     19,
+     17,
+     12,
+     7,
+     3,
+     0
+    ],
+    "rainyDays": [
+     10,
+     10,
+     11,
+     10,
+     7,
+     2,
+     1,
+     0,
+     1,
+     5,
+     7,
+     9
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "ABD Seviye 1 (normal önlemler), Kanada 'normal önlemler'. Tek kısıt Afganistan sınır bölgesi, bu rota ile ilgisi yok. Turistik şehirler çok güvenli; taksiyi Yandex Go ile çağırın.",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories/uzbekistan.html",
+     "https://travel.gc.ca/destinations/uzbekistan.html"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Kendi başınıza gitmek paket turdan belirgin ucuz: Ankara çıkışlı 6 gece rehberli tur kişi başı 1.297 USD, aynı rota bireysel yaklaşık 550-700 EUR.",
+    "Afrosiyob tren biletleri hızlı tükeniyor, railway.uz üzerinden 2-3 hafta önce alın.",
+    "Taşkent-Semerkant uçağı da var (tek yön yaklaşık 1.200 TL)."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.aeroroutes.com/eng/261001-vfnw26esb",
+    "https://www.enuygun.com/ucak-bileti/istanbul-taskent-ista-tasa/",
+    "https://www.tatilsepeti.com/ankara-cikisli-dolu-dolu-ozbekistan-turu-tr-182908",
+    "https://www.hotelscombined.com/Hotel/Astor_Hotel_Samarkand.htm",
+    "https://sg.trip.com/fourstars/province/uz-samarqand.html"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "almati",
+   "name": "Almatı",
+   "country": "Kazakistan",
+   "countryCode": "KZ",
+   "categories": [
+    "sehir",
+    "doga",
+    "kis"
+   ],
+   "summary": "Tanrı Dağları'nın eteğinde yeşil bir şehir; kışın Şımbulak'ta kayak, yazın göller ve kanyonlar. Ankara'dan direkt uçuş var ve vizesiz.",
+   "highlights": [
+    "Şımbulak kayak merkezi ve Medeu buz pisti",
+    "Büyük Almatı Gölü",
+    "Şarın Kanyonu, Kolsay ve Kayındı gölleri",
+    "Kök Töbe teleferiği, Yeşil Pazar"
+   ],
+   "lat": 43.24,
+   "lon": 76.89,
+   "airport": "ALA",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara-Almatı direkt, 2026/27 kışında haftada 4 sefer, 4 sa 50 dk; Pegasus da uçuyor (daha pahalı)",
+     "durationHours": 4.8,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 225,
+      "mid": 300,
+      "high": 420
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "İstanbul'dan THY, Pegasus, Air Astana direkt, yaklaşık 5 sa 15 dk. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 5.25,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 240,
+      "mid": 320,
+      "high": 450
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız şehir oteli, çift kişilik oda, gecelik.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 65,
+      "mid": 90,
+      "high": 120
+     },
+     "sadeceOda": {
+      "low": 55,
+      "mid": 80,
+      "high": 105
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Kazzhol Hotel Almaty",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 85,
+      "currency": "EUR",
+      "note": "tahmini orta sezon fiyatı"
+     },
+     {
+      "name": "Renion Park Hotel",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "tahmini"
+     },
+     {
+      "name": "Novotel Almaty City Center",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 115,
+      "currency": "EUR",
+      "note": "tahmini, üst segment"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 20,
+    "note": "Lokantada öğün 6-10 EUR, kafe ve restoran 12-15 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla 30 güne kadar vizesiz (kimlikle girilmez)."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kayak sezonu (Şımbulak); şehirde eksi derece ve kar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kayak sezonu."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Kayak sezonu bitiyor, şehir çamurlu ve gri."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "17 derece, bahar; dağ gölleri henüz karlı olabilir."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "22 derece, doğa yeşil."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "27 derece; göller ve kanyonlar için ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "30 derece, dağlarda serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "29 derece, en iyi doğa dönemi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "24 derece, sonbahar renkleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "16 derece, serin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, gri; kayak henüz açılmamış olabilir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar ve kayak başlar; yılbaşı pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -1,
+     1,
+     8,
+     17,
+     22,
+     27,
+     30,
+     29,
+     24,
+     16,
+     6,
+     0
+    ],
+    "avgLowC": [
+     -9,
+     -7,
+     -1,
+     6,
+     11,
+     16,
+     18,
+     17,
+     12,
+     5,
+     -2,
+     -7
+    ],
+    "rainyDays": [
+     8,
+     8,
+     11,
+     11,
+     11,
+     9,
+     8,
+     6,
+     5,
+     7,
+     9,
+     9
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "ABD Seviye 1 (genel olarak güvenli), Kanada 'normal önlemler'. Şehir sakin; gece taksisini Yandex Go ile çağırın, dağ gezilerinde hava hızla değişir.",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories/kazakhstan.html",
+     "https://travel.gc.ca/destinations/kazakhstan.html"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "AJet tek yön ortalama 8.250 TL, en düşük 6.300 TL; Pegasus ortalaması 11.600 TL.",
+    "Şımbulak günlük skipass Avrupa'nın yaklaşık yarı fiyatı; şehirden otobüsle 40 dk.",
+    "Promosyon biletlerde bagaj ayrı ücretli, toplam fiyatı karşılaştırın."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.aeroroutes.com/eng/261001-vfnw26esb",
+    "https://www.ucuzabilet.com/ankara-almaty-ucak-bileti",
+    "https://www.flypgs.com/sehirler/ankara-almati-ucak-bileti",
+    "https://www.travelocity.com/3Star-Central-Asia-Hotels.s30-0-d759189444819570688.Travel-Guide-Filter-Hotels"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "phuket",
+   "name": "Phuket",
+   "country": "Tayland",
+   "countryCode": "TH",
+   "categories": [
+    "deniz",
+    "doga"
+   ],
+   "summary": "Uçak pahalı ama yerde her şey ucuz: iyi oteller, sokak yemekleri, ada turları. Kış aylarında tropik deniz tatili için en dengeli uzak rota.",
+   "highlights": [
+    "Phi Phi ve James Bond adası tekne turları",
+    "Kata, Karon, Nai Harn plajları",
+    "Tay mutfağı ve masaj çok ucuz",
+    "Bangkok ile birleştirilebilir"
+   ],
+   "lat": 7.88,
+   "lon": 98.39,
+   "airport": "HKT",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile Ankara-İstanbul-Phuket tek bilet; İstanbul-Phuket direkt 9 sa 30 dk",
+     "durationHours": 13,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 560,
+      "mid": 740,
+      "high": 980
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "THY İstanbul-Phuket direkt (26.900 TL'den), Thai Airways 816 USD. Bangkok aktarmalı veya körfez aktarmalı seçenekler 18.800 TL'den başlıyor. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 9.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 480,
+      "mid": 650,
+      "high": 900
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Kasım-Mart yüksek sezon, Mayıs-Ekim yarı fiyat.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 35,
+      "mid": 60,
+      "high": 110
+     },
+     "sadeceOda": {
+      "low": 25,
+      "mid": 48,
+      "high": 95
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Kata Sea Breeze Resort",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "Kata, tahmini orta sezon; Momondo'da Kata ortalaması 64 USD"
+     },
+     {
+      "name": "ibis Phuket Patong",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 40,
+      "currency": "EUR",
+      "note": "Patong, tahmini"
+     },
+     {
+      "name": "Patong Lodge Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 45,
+      "currency": "EUR",
+      "note": "tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 18,
+    "note": "Sokak yemeği 2-3 EUR, restoranda öğün 6-10 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "15 Eylül 2026'dan beri vizesiz kalış 30 gün (eski 60 gün kaldırıldı). Varıştan önceki 3 gün içinde ücretsiz TDAC dijital giriş kartı doldurmak zorunlu."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon, deniz sakin; en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru ve güneşli, en iyi ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve kuru."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Çok sıcak (33-35), Songkran bayramı; ay sonu yağış başlar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Muson başlar: sık sağanak, dalgalı deniz, plajlarda kırmızı bayrak; gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: yağış aralıklı, deniz dalgalı, yüzme riskli; çok ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: aralıklı yağış, dalgalı deniz; ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: aralıklı yağış, dalgalı deniz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Muson yağmurlarının zirvesi, gidilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Muson yağmurlarının zirvesi, tekne turları sık iptal; gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Muson bitiyor, ay ortasından sonra düzelir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon; yılbaşı çok pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     32,
+     33,
+     33,
+     33,
+     32,
+     32,
+     31,
+     31,
+     31,
+     31,
+     31,
+     31
+    ],
+    "avgLowC": [
+     24,
+     24,
+     25,
+     25,
+     25,
+     25,
+     25,
+     25,
+     24,
+     24,
+     24,
+     24
+    ],
+    "rainyDays": [
+     5,
+     3,
+     6,
+     11,
+     19,
+     18,
+     19,
+     19,
+     22,
+     22,
+     15,
+     9
+    ],
+    "seaTempC": [
+     28,
+     28,
+     29,
+     30,
+     30,
+     29,
+     29,
+     29,
+     29,
+     29,
+     29,
+     28
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "ABD Seviye 1 (normal önlemler, Temmuz 2026). Artan risk yalnız Kamboçya sınır şeridinde ve en güneydeki illerde; Phuket bunlardan çok uzak. Muson döneminde plajdaki kırmızı bayraklara uyun, motosiklet kiralarken ehliyet ve sigortaya dikkat.",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories/thailand.html",
+     "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur: Phuket-Pattaya-Bangkok 7 gece 3-4 yıldız uçak dahil kişi başı 1.049 EUR'dan (Nisan 2027), bayramda 1.649 EUR.",
+    "En ucuz bilet çoğu zaman İstanbul-Bangkok (aktarmalı gidiş-dönüş 18.800 TL'den) + iç hat Phuket (30-50 EUR).",
+    "Körfez aktarmalı uçuşlarda (flydubai, Air Arabia, Etihad, Qatar) 2026 İran çatışması nedeniyle ani iptal ve rota değişikliği riski var; THY direkt daha güvenilir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.turkishairlines.com/en/flights-from-istanbul-to-phuket",
+    "https://www.thaiairways.com/flights/tr-tr/istanbul-kalkisli-phuket-varisli-ucak-bileti",
+    "https://tr.trip.com/flights/bangkok-to-istanbul/airfares-bkk-ist/",
+    "https://www.tatilsepeti.com/phuket-pattaya-bangkok-turu-tr-182049",
+    "https://www.momondo.com/hotels/phuket-province.ksp",
+    "https://helsinki.thaiembassy.org/en/publicservice/updated-tourist-visa-exemption-scheme-30-days-effective-15-september-2"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "bali",
+   "name": "Bali",
+   "country": "Endonezya",
+   "countryCode": "ID",
+   "categories": [
+    "deniz",
+    "doga",
+    "kultur"
+   ],
+   "summary": "Uçuş uzun ve pahalı, ama havuzlu güzel oteller gecelik 40-60 EUR ve yemek çok ucuz. Kuru sezonu bizim yaz tatiline denk geliyor.",
+   "highlights": [
+    "Ubud pirinç terasları ve tapınaklar",
+    "Uluwatu, Seminyak, Sanur plajları",
+    "Nusa Penida günübirlik",
+    "Havuzlu villa ve butik oteller çok ucuz"
+   ],
+   "lat": -8.65,
+   "lon": 115.22,
+   "airport": "DPS",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile Ankara-İstanbul-Denpasar tek bilet; İstanbul-Bali direkt 12 sa 25 dk",
+     "durationHours": 16,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 820,
+      "mid": 960,
+      "high": 1250
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "THY İstanbul-Denpasar direkt, gidiş-dönüş 41.800-49.000 TL'den. Tek aktarmalı (Katar, Emirates, Singapur) bazen daha ucuz. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 12.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 650,
+      "mid": 860,
+      "high": 1150
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız otel veya havuzlu butik otel, çift kişilik oda, gecelik.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 40,
+      "mid": 58,
+      "high": 85
+     },
+     "sadeceOda": {
+      "low": 30,
+      "mid": 48,
+      "high": 72
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Grandmas Plus Hotel Seminyak",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 42,
+      "currency": "EUR",
+      "note": "tahmini; ada geneli 3 yıldız ortalaması 73 USD"
+     },
+     {
+      "name": "Adiwana Unagi Suites (Ubud)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "tahmini; ada geneli 4 yıldız ortalaması 82 USD"
+     },
+     {
+      "name": "Swiss-Belresort Watu Jimbar (Sanur)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 16,
+    "note": "Warung'da öğün 2-4 EUR, turistik restoran 7-12 EUR"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 8,
+    "currency": "EUR",
+    "note": "3 Temmuz 2025'ten beri Türk vatandaşlarına 30 gün vizesiz. Varıştan önceki 72 saat içinde 'All Indonesia' online giriş beyanı zorunlu. Ücret kalemi Bali turist vergisi: kişi başı 150.000 IDR (yaklaşık 8 EUR)."
+   },
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "mid",
+     "note": "Yağmur sezonunun zirvesi: her gün sağanak, nem, kirli plajlar; gidilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağmur sezonu, en ucuz uçak ayı ama gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağış azalıyor ama hala sık."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kuru sezona geçiş, yeşil ve sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kuru sezon, kalabalık yok; en iyi fiyat/hava dengesi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kuru ve serin (29 derece)."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon; en kalabalık ve pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon; en kalabalık ve pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kuru, kalabalık azalır; çok iyi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak, ay sonu ilk yağışlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağmur sezonu başlıyor."
+    },
+    {
+     "rating": "kotu",
+     "season": "high",
+     "note": "Yağmur sezonu: sık sağanak; üstelik yılbaşı nedeniyle pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     30,
+     30,
+     31,
+     31,
+     31,
+     30,
+     29,
+     29,
+     30,
+     31,
+     31,
+     30
+    ],
+    "avgLowC": [
+     24,
+     24,
+     24,
+     24,
+     24,
+     23,
+     23,
+     23,
+     23,
+     24,
+     24,
+     24
+    ],
+    "rainyDays": [
+     20,
+     18,
+     16,
+     10,
+     7,
+     6,
+     4,
+     3,
+     5,
+     9,
+     14,
+     19
+    ],
+    "seaTempC": [
+     29,
+     29,
+     29,
+     29,
+     28,
+     28,
+     27,
+     27,
+     27,
+     28,
+     29,
+     29
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Bali için özel bir seyahat kısıtlaması bulunamadı; ada turist açısından sakin. Başlıca riskler trafik (motosiklet kazaları), sahte içki, mide rahatsızlığı ve ara sıra volkan/deprem kaynaklı uçuş aksamaları. Güncel ABD/FCDO seviyesi bu araştırmada doğrudan teyit edilemedi.",
+    "sources": [
+     "https://www.visaverge.com/travel/bali-travel-rules-2026-visa-all-indonesia-app-tourism-levy-explained/",
+     "https://lovebali.baliprov.go.id/article/detail/1771899505547/travel-guidelines-in-bali:-respecting-culture,-maintaining-order,-and-supporting-sustainability-tourism"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur: Katar Havayolları ile Bali-Ubud 7 gece kişi başı 1.299 EUR (Ocak 2027, yağmur sezonu); THY ile 1.849 EUR. Bireysel alınca kuru sezonda da benzer tutara gidilebiliyor.",
+    "Biletin payı büyük: Mayıs-Haziran veya Eylül'de gidin, bileti 3-4 ay önce alın.",
+    "Körfez aktarmalı uçuşlarda (flydubai, Air Arabia, Etihad, Qatar) 2026 İran çatışması nedeniyle ani iptal ve rota değişikliği riski var; THY direkt daha güvenilir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.turkishairlines.com/tr/istanbul-kalkisli-denpasar-bali-varisli-ucak-bileti",
+    "https://www.enuygun.com/ucak-bileti/istanbul-bali-ista-62ba/",
+    "https://www.thaiairways.com/flights/tr-tr/istanbul-kalkisli-denpasar-varisli-ucak-bileti",
+    "https://www.hotelscombined.com/Place/Bali.htm",
+    "https://www.tatilsepeti.com/egzotik-adalar-turlari"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "sri-lanka",
+   "name": "Sri Lanka (güney sahili)",
+   "country": "Sri Lanka",
+   "countryCode": "LK",
+   "categories": [
+    "deniz",
+    "doga",
+    "kultur"
+   ],
+   "summary": "Kışın tropik deniz, çay tarlaları, safari ve tapınaklar bir arada. Yerde Asya'nın en ucuz ülkelerinden; Türk vatandaşına ETA artık ücretsiz.",
+   "highlights": [
+    "Mirissa, Unawatuna, Bentota plajları",
+    "Galle kalesi (UNESCO)",
+    "Kandy-Ella manzaralı tren yolculuğu",
+    "Yala veya Udawalawe safari",
+    "Balina izleme (Kasım-Nisan)"
+   ],
+   "lat": 6.03,
+   "lon": 80.22,
+   "airport": "CMB",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile Ankara-İstanbul-Kolombo tek bilet; İstanbul-Kolombo direkt 7 sa 55 dk",
+     "durationHours": 11.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 590,
+      "mid": 720,
+      "high": 920
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "THY direkt gidiş-dönüş 29.000-38.000 TL; Etihad (Abu Dabi aktarmalı) 684-711 USD; Air Arabia (Şarja) bazen daha ucuz. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 8,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 520,
+      "mid": 640,
+      "high": 850
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız veya iyi puanlı butik otel, çift kişilik oda, gecelik (güney sahili).",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 50,
+      "mid": 70,
+      "high": 105
+     },
+     "kahvalti": {
+      "low": 32,
+      "mid": 50,
+      "high": 80
+     },
+     "sadeceOda": {
+      "low": 25,
+      "mid": 40,
+      "high": 65
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Paradise Beach Club (Mirissa)",
+      "stars": 3,
+      "board": "yarimPansiyon",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "tahmini yüksek sezon; Mirissa orta sınıf ortalaması 29 USD, yüksek sezon 54 USD"
+     },
+     {
+      "name": "Thaproban Beach House (Unawatuna)",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "tahmini"
+     },
+     {
+      "name": "Earl's Regency (Kandy)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 80,
+      "currency": "EUR",
+      "note": "tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 14,
+    "note": "Rice and curry 2-4 EUR, turistik restoranda deniz ürünü 8-12 EUR"
+   },
+   "visa": {
+    "type": "e-vize",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "25 Mayıs 2026'dan beri Türkiye dahil 40 ülkeye 30 günlük turist ETA ücretsiz; ancak gitmeden önce eta.gov.lk üzerinden başvuru yine zorunlu. Aracı sitelere para vermeyin."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Güney ve batı sahilinde kuru sezon, deniz sakin; en iyi ve en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru ve güneşli, en iyi ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve kuru."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak ve nemli; ay sonu muson öncesi yağışlar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Güneybatı musonu: güney ve batı sahilinde şiddetli yağış, dalgalı deniz; gidilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Güneybatı musonu sürüyor; güney sahili için gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Güneyde yağışlı ve dalgalı; yalnız doğu sahili (Trincomalee, Arugam Bay) iyi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Güney sahili dalgalı; doğu sahili ve Kandy tarafı uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Güneyde yağış; doğu sahili sezonu bitiyor."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Ara muson: ülke genelinde en yağışlı ay, gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Yağış azalıyor ama hala sık; ay sonu düzelir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon başlar; yılbaşı çok pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     30,
+     31,
+     31,
+     31,
+     30,
+     29,
+     29,
+     29,
+     29,
+     29,
+     30,
+     30
+    ],
+    "avgLowC": [
+     23,
+     23,
+     24,
+     25,
+     26,
+     25,
+     25,
+     25,
+     25,
+     24,
+     24,
+     23
+    ],
+    "rainyDays": [
+     7,
+     6,
+     10,
+     15,
+     19,
+     18,
+     15,
+     14,
+     16,
+     20,
+     17,
+     11
+    ],
+    "seaTempC": [
+     28,
+     28,
+     29,
+     30,
+     30,
+     29,
+     28,
+     28,
+     28,
+     28,
+     28,
+     28
+    ]
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "ABD Seviye 2 (gösteriler, terör riski notu), Kanada ve Avustralya 'yüksek dikkat'. Turist bölgeleri sakin. Mart 2026'dan beri akaryakıt karneyle dağıtılıyor: araç kiralama ve uzun transferlerde aksama olabilir, şoförlü araç ve treni önceden ayarlayın.",
+    "sources": [
+     "https://travel.state.gov/en/international-travel/travel-advisories/destination.lka.html",
+     "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security",
+     "https://www.buch-dein-visum.de/en/news/sri-lanka/aktuelle-reise-und-sicherheitshinweise-fuer-sri-lanka-0289e1"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "Paket tur: Sri Lanka 6 gece uçak dahil kişi başı 1.099 EUR'dan (Mart, Nisan, Temmuz 2027). Bireysel gidişte 7 gece yaklaşık 800-950 EUR'ya çıkıyor.",
+    "Aralık-Mart'ta güney sahili, Mayıs-Eylül'de gidecekseniz doğu sahilini seçin.",
+    "Körfez aktarmalı uçuşlarda (flydubai, Air Arabia, Etihad, Qatar) 2026 İran çatışması nedeniyle ani iptal ve rota değişikliği riski var; THY direkt daha güvenilir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.turkishairlines.com/en/flights-from-istanbul-to-colombo",
+    "https://www.etihad.com/tr/flights/istanbul-dan-kolombo-ya-uçuşlar",
+    "https://flights.airarabia.com/en-tr/flights-from-istanbul-to-colombo",
+    "https://www.budgetyourtrip.com/hotels/sri-lanka/mirissa-p171686",
+    "https://www.tatilsepeti.com/sri-lanka-turlari?sayfa=2",
+    "https://eta.gov.lk/"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "maldivler-yerel-ada",
+   "name": "Maldivler (Maafushi, yerel ada)",
+   "country": "Maldivler",
+   "countryCode": "MV",
+   "categories": [
+    "deniz"
+   ],
+   "summary": "Resort yerine yerel ada pansiyonunda kalınca Maldivler bütçeye sığıyor: oda 60-90 EUR, aynı turkuaz lagün. Bütçenin büyük kısmı uçak bileti; referans bütçenin üst sınırında.",
+   "highlights": [
+    "Kum adası (sandbank) ve şnorkel turları",
+    "Vatoz, köpekbalığı, kaplumbağa ile yüzme",
+    "Günübirlik resort ziyareti (day pass)",
+    "Male'den paylaşımlı sürat teknesi 30-45 dk"
+   ],
+   "lat": 3.94,
+   "lon": 73.49,
+   "airport": "MLE",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "THY ile Ankara-İstanbul-Male tek bilet; İstanbul-Male direkt 7 sa 50 dk. Fiyata Maafushi paylaşımlı sürat teknesi (kişi başı gidiş-dönüş yaklaşık 50-60 EUR) dahil değil.",
+     "durationHours": 11.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 800,
+      "mid": 960,
+      "high": 1200
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "THY direkt 890 EUR'dan; Etihad aktarmalı 737 USD'den, diğer körfez aktarmalılar daha ucuz olabilir. Tekne transferi hariç. Ankara-İstanbul ulaşımı hariç.",
+     "durationHours": 8,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 620,
+      "mid": 780,
+      "high": 1050
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "Yerel ada pansiyonu / 3 yıldız otel, çift kişilik oda, gecelik, vergiler dahil tahmini. İlan fiyatlarına %17 vergi, çoğunlukla %10 servis ve kişi başı gecelik 6 USD yeşil vergi eklenir. Yerel adalarda alkol yok.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": {
+      "low": 100,
+      "mid": 130,
+      "high": 180
+     },
+     "yarimPansiyon": {
+      "low": 80,
+      "mid": 105,
+      "high": 150
+     },
+     "kahvalti": {
+      "low": 60,
+      "mid": 82,
+      "high": 120
+     },
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Kaani Palm Beach",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 72,
+      "currency": "EUR",
+      "note": "Hotels.com, 56 USD + vergiler = 81 USD"
+     },
+     {
+      "name": "Nala Island Village",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "41 USD + vergiler, tahmini toplam"
+     },
+     {
+      "name": "Summer Villa Guest House",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "tahmini"
+     },
+     {
+      "name": "Maamadi Boutique",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Yerel kafe 5-8 EUR, turistik restoran 12-18 EUR; turlar ayrıca (yarım gün 25-40 EUR)"
+   },
+   "visa": {
+    "type": "kapida-vize",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Varışta ücretsiz 30 günlük turist vizesi. Uçuştan önceki 96 saat içinde ücretsiz IMUGA online beyan formu doldurulur; otel rezervasyonu ve dönüş bileti istenir."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon, deniz dümdüz; en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En kuru ve en iyi ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru, sıcak; şnorkel için çok iyi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak; ay sonuna doğru yağış başlar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Güneybatı musonu başlar: sık yağış, rüzgar, tekne turları iptal; gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: aralıklı sağanak ve rüzgar; çok ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: aralıklı yağış, arada güneşli günler."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Muson: aralıklı yağış."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Musonun en yağışlı dönemi, gidilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı ve rüzgarlı, gidilmez."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Muson bitiyor, hava kararsız."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kuru sezon başlar; yılbaşı çok pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     30,
+     31,
+     31,
+     32,
+     31,
+     31,
+     31,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "avgLowC": [
+     26,
+     26,
+     26,
+     27,
+     26,
+     26,
+     26,
+     26,
+     25,
+     25,
+     25,
+     25
+    ],
+    "rainyDays": [
+     6,
+     3,
+     5,
+     9,
+     15,
+     13,
+     12,
+     13,
+     15,
+     15,
+     13,
+     12
+    ],
+    "seaTempC": [
+     28,
+     28,
+     29,
+     30,
+     30,
+     29,
+     29,
+     29,
+     29,
+     29,
+     29,
+     28
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Turistik adalarda suç oranı çok düşük. Yerel adalarda Müslüman ülke kuralları geçerli: alkol yasak, bikini yalnız 'bikini beach' alanında. Maldivler için güncel ABD/FCDO seviyesi bu araştırmada ayrıca teyit edilmedi.",
+    "sources": [
+     "https://www.hostelworld.com/blog/?p=1305012",
+     "https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens"
+    ],
+    "checkedOn": "2026-12-19"
+   },
+   "tips": [
+    "7 gece için gerçekçi toplam: uçak 700-950 EUR + oda payı 250-300 EUR + tekne 55 EUR, kişi başı yaklaşık 1.050-1.300 EUR; referans bütçenin sınırında.",
+    "Pansiyon transferi ayarlıyor: paylaşımlı sürat teknesi tek yön 25-35 USD; özel tekne 150-250 USD, gece inen uçuşlarda Male/Hulhumale'de 1 gece gerekebilir.",
+    "Körfez aktarmalı uçuşlarda (flydubai, Air Arabia, Etihad, Qatar) 2026 İran çatışması nedeniyle ani iptal ve rota değişikliği riski var; THY direkt daha güvenilir."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.turkishairlines.com/tr-nl/uygun-maldivler-ucak-bileti",
+    "https://www.etihad.com/tr/flights/istanbul-dan-maldivler-ya-uçuşlar",
+    "https://www.turna.com/ucak-bileti/istanbul-male",
+    "https://hotel.routard.com/guest-house/city/mv/maafushi.en-gb.html",
+    "https://www.hotels.com/ho3729551040"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Lübnan (Beyrut, La Siesta Resort / Khalde)",
+   "checkedOn": "2026-12-19",
+   "reason": "Güvenli değil. 2026'da İsrail-Hizbullah çatışması yeniden tırmandı; 17 Nisan 2026'da ateşkes, 26 Haziran'da ABD arabuluculuğunda çerçeve anlaşma yapıldı ama İsrail saldırıları sürüyor: 18 Aralık 2026'da güneyde İHA saldırısında 2 kişi öldü, aynı gün Beyrut üzerinde alçak irtifa İHA uçuşu vardı. ABD: Seviye 4 'hiçbir nedenle gitmeyin' (Ağustos 2026). İngiltere FCDO (15 Aralık 2026 güncellemesi): Beyrut'un güney banliyölerine ve Güney/Nebatiye'ye tüm seyahatlere karşı; merkezden havalimanına giden Route 51 dahil birçok bölge için 'zorunlu olmadıkça gitmeyin'; Hizbullah gösterileri havalimanı yolunu kapatabiliyor. T.C. Dışişleri: zorunlu olmadıkça Lübnan'a gitmeyin (tarih teyit edilemedi). La Siesta Resort tam bu kuşakta: Khalde sahilinde, havalimanının hemen güneyinde ve güney banliyölerine komşu. Bulunan fiyatlar (bilgi amaçlı): La Siesta Beach Resort çift kişilik oda gecelik yaklaşık 57-108 USD (Kayak ortalaması 64-72 USD, Haziran 2026 için 103 USD vergiler dahil); İstanbul-Beyrut direkt 1 sa 50 dk (THY, Pegasus, MEA), THY gidiş-dönüş yaklaşık 300-315 USD, düşük maliyetli tek yön 4.400 TL'den; AJet'in Ankara-Beyrut direkt seferi listeleniyor. Türk vatandaşına kapıda ücretsiz 1 aylık vize. Havalimanı açık ama durum hızla değişebiliyor; kalıcı ateşkes ve uyarıların düşmesi beklenmeli.",
+   "sources": [
+    "https://www.gov.uk/foreign-travel-advice/lebanon",
+    "https://travel.state.gov/en/international-travel/travel-advisories/lebanon.html",
+    "https://www.takvim.com.tr/dunya/israilden-lubnana-iha-saldirisi-6577400",
+    "https://www.cnnturk.com/dunya/disisleri-bakanligindan-lubnan-icin-seyahat-uyarisi-2106814",
+    "https://www.kayak.com/Beirut-Hotels-La-Siesta-Hotel-Beach-Resort.4062423.ksp",
+    "https://www.travelocity.com/Khalde-Hotels-La-Siesta-Beach-Resort.h25012995.Hotel-Information",
+    "https://www.turkishairlines.com/tr/beyrut-cikisli-turkiye-varisli-ucak-bileti"
+   ]
+  },
+  {
+   "name": "Ürdün (Akabe + Petra)",
+   "checkedOn": "2026-12-19",
+   "reason": "Ciddi uyarı var. 28 Şubat 2026'da başlayan ABD/İsrail-İran çatışması nedeniyle ABD Ürdün'ü Seviye 3 'seyahati yeniden değerlendirin' düzeyinde tutuyor (İHA ve füze tehdidi, uçuş aksamaları); Avustralya da aynı düzeyde. FCDO, Akabe havalimanı ve limanı için 'zorunlu olmadıkça gitmeyin' diyor; 19 Temmuz 2026'da Akabe havalimanı ve limanı için tehdit alarmı verildi. Kanada (Ekim 2026) Akabe limanı ve havalimanı çevresinde füze/İHA riski uyarısı yapıyor. Vize açısından sorun yok (Türk vatandaşına 3 ay vizesiz), durum sakinleşince yeniden değerlendirilebilir.",
+   "sources": [
+    "https://www.gov.uk/foreign-travel-advice/jordan",
+    "https://www.defconlevel.com/alert/2026-07-19-u-s-embassy-cites-aqaba-evacuation-threat-jordan-says-facilities-operate-normally",
+    "https://travel.gc.ca/destinations/jordan",
+    "https://www.smartraveller.gov.au/destinations/jordan"
+   ]
+  },
+  {
+   "name": "Dubai (BAE)",
+   "checkedOn": "2026-12-19",
+   "reason": "Ciddi uyarı var. İran çatışması nedeniyle ABD BAE için Seviye 3 'seyahati yeniden değerlendirin' uyarısını sürdürüyor (Ağustos 2026) ve Körfez hava sahası için FAA risk bildirimi var. Havalimanları açık, Emirates/flydubai/THY uçuyor; ancak bazı havayolları Dubai seferlerini 2027 baharına kadar askıya aldı ve ani hava sahası kapanması riski sürüyor. Ayrıca Dubai pahalı (otel ve yeme içme) ve Türk vatandaşı için önceden e-vize gerekiyor; ucuz tatil kriterine de zor uyuyor.",
+   "sources": [
+    "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html",
+    "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-18-1.500788105",
+    "https://www.ibtimes.com.au/gulf-airports-flight-disruptions-iran-war-1880878"
+   ]
+  },
+  {
+   "name": "Katar (Doha stopover)",
+   "checkedOn": "2026-12-19",
+   "reason": "Ciddi uyarı var. ABD Katar için Seviye 3 'seyahati yeniden değerlendirin' uyarısını koruyor (Haziran 2026 itibarıyla, İran çatışması ve füze/İHA riski). Doha havalimanı açık ama Körfez hava sahasında ani kısıtlama ve iptal riski sürüyor. Vize sorunu yok (90 gün vizesiz); uyarı seviyesi düşünce stopover olarak yeniden değerlendirilebilir.",
+   "sources": [
+    "https://gazeteoksijen.com/dunya/abdden-orta-doguya-yonelik-seyahat-uyarisi-277877",
+    "https://www.ibtimes.com.au/middle-east-airport-status-dubai-riyadh-tehran-1879645",
+    "https://www.fragomen.com/insights/latest-information-Middle-East-crisis.html"
+   ]
+  },
+  {
+   "name": "Zanzibar (Tanzanya)",
+   "checkedOn": "2026-12-19",
+   "reason": "Ciddi uyarı var. ABD, Ekim 2025 seçimleri sonrası şiddet olayları nedeniyle Tanzanya'yı Seviye 3 'seyahati yeniden değerlendirin' düzeyine çıkardı ve 3 Eylül 2026 güncellemesinde de Seviye 3'te tuttu (kargaşa, suç, terör); uyarılarda Zanzibar'da turistlere yönelik 'ekspres kaçırma' ve silahlı soygun vakaları anılıyor. Maliyet de sınırda: THY İstanbul-Zanzibar direkt gidiş-dönüş 48.000-51.600 TL (yaklaşık 870-930 EUR), flydubai 740 USD; üstüne e-vize 50 USD ve zorunlu Zanzibar sigortası 44 USD. Uyarı Seviye 2'ye inerse eklenebilir.",
+   "sources": [
+    "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html",
+    "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+    "https://www.turkishairlines.com/en/flights-from-istanbul-to-zanzibar",
+    "https://www.flydubai.com/en-at/flights-from-istanbul-to-zanzibar/",
+    "https://en.wikipedia.org/wiki/Visa_policy_of_Tanzania"
+   ]
+  }
+ ]
+}

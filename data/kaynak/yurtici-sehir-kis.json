@@ -1,0 +1,2627 @@
+{
+ "destinations": [
+  {
+   "id": "kapadokya",
+   "name": "Kapadokya (Göreme, Ürgüp, Uçhisar)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kultur",
+    "doga"
+   ],
+   "summary": "Peribacaları, mağara oteller ve balonlarıyla Ankara'ya 3,5 saatlik en kolay kültür ve doğa kaçamağı. Uçak gerekmediği ve mağara otel seçeneği bol olduğu için bütçe dostu.",
+   "highlights": [
+    "Göreme Açık Hava Müzesi ve vadiler (Güvercinlik, Kızılçukur, Ihlara)",
+    "Gün doğumunda balon seyri veya balon turu",
+    "Derinkuyu ve Kaymaklı yeraltı şehirleri",
+    "Avanos çömlek atölyeleri, Uçhisar Kalesi"
+   ],
+   "lat": 38.64,
+   "lon": 34.83,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Kırşehir-Nevşehir devlet yolu ücretsiz. Ankara-Niğde otoyolu (Acıkuyu çıkışı) ile biraz daha hızlı ama ücretli.",
+     "durationHours": 3.5,
+     "distanceKmOneWay": 290,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Devlet yolundan gidilirse otoyol ücreti yok. Ankara-Niğde otoyolu tam parkur 740 TL (2026 tarifesi), kısmi kullanım yaklaşık 400-500 TL tek yön."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Nevşehir'e günde 30'dan fazla otobüs (Metro, Kamil Koç, Nevşehir Seyahat). Tek yön 700-1.000 TL. Göreme'ye servis veya dolmuş.",
+     "durationHours": 4,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1400,
+      "mid": 1900,
+      "high": 2100
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Butik ve mağara oteller, çoğunlukla oda kahvaltı. Etstur bölge ortalaması Aralık 2026'da gecelik yaklaşık 4.900 TL; Uçhisar belirgin pahalı, Avanos ve Ortahisar ucuz.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 2500,
+      "mid": 4500,
+      "high": 7500
+     },
+     "sadeceOda": {
+      "low": 2000,
+      "mid": 3200,
+      "high": 5000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Zeppelin Cappadocia",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2341,
+      "currency": "TRY",
+      "note": "butik otel, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Flavia Cappadocia Hotel",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2577,
+      "currency": "TRY",
+      "note": "butik otel, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Mustafa Bey Konağı",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2365,
+      "currency": "TRY",
+      "note": "konak, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1100,
+    "note": "Orta düzey, günde 2 öğün dışarıda. Göreme merkez turistik ve pahalı, Nevşehir ve Avanos daha uygun."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve karlı, manzara güzel ama balon iptali sık."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, en ucuz dönem, balon iptali sık."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, kalabalık yok."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "İlkbahar, yürüyüş için ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi dönem, vadiler yeşil."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ama kuru, uzun günler."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Gündüz çok sıcak, sabah ve akşam gezilir."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Gündüz çok sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, balon uçuşları düzenli."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sonbahar renkleri, ideal."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Serinler, sakinleşir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, yılbaşı haftası hariç ucuz."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     4,
+     6,
+     11,
+     17,
+     22,
+     26,
+     30,
+     30,
+     26,
+     19,
+     12,
+     6
+    ],
+    "avgLowC": [
+     -5,
+     -4,
+     -1,
+     4,
+     8,
+     11,
+     14,
+     14,
+     9,
+     5,
+     0,
+     -3
+    ],
+    "rainyDays": [
+     11,
+     10,
+     11,
+     12,
+     12,
+     7,
+     2,
+     2,
+     4,
+     7,
+     8,
+     11
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Türkiye'nin en yoğun turist bölgelerinden, özel bir güvenlik uyarısı yok. Balon uçuşları hava koşuluna göre SHGM tarafından iptal edilebilir.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Balon turu kişi başı yaklaşık 100-180 EUR (5.500-10.000 TL); bütçe kısıtlıysa gün doğumunda Aşıklar Tepesi'nden ücretsiz izlenir.",
+    "Kışın balonlar sık iptal olur, en az 2-3 sabah ayırın.",
+    "Müzekart ile Göreme Açık Hava Müzesi ve yeraltı şehirleri çok daha ucuza gelir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Kapadokya-Otelleri",
+    "https://www.obilet.com/otobus-bileti/ankara-nevsehir",
+    "https://www.araclo.com/kgm-gecis-ucretleri/ankara-nigde-otoyolu-gecis-ucretleri",
+    "https://www.hemenhesap.com/en/cappadocia-hot-air-balloon-price"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "dogu-karadeniz",
+   "name": "Doğu Karadeniz (Trabzon, Uzungöl, Ayder)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "doga",
+    "kultur"
+   ],
+   "summary": "Yaylalar, çay bahçeleri, Sümela ve Uzungöl ile yazın serin kalan yeşil rota. Ankara'dan direkt ve ucuz uçuş var, şehir otelleri uygun.",
+   "highlights": [
+    "Uzungöl ve Çaykara yaylaları",
+    "Ayder Yaylası, Fırtına Vadisi, Zilkale",
+    "Sümela Manastırı ve Altındere Vadisi",
+    "Trabzon Ayasofyası, Boztepe, Akçaabat köftesi",
+    "Pokut ve Sal yaylaları (yazın)"
+   ],
+   "lat": 41.0,
+   "lon": 39.72,
+   "airport": "TZX",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile Ankara-Trabzon direkt, 1 sa 20 dk. Aralık 2026 son dakika tek yön 2.500-2.660 TL. Yaylalar için Trabzon'da araç kiralamak pratik.",
+     "durationHours": 1.33,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2800,
+      "mid": 4200,
+      "high": 6000
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Çorum-Samsun-Ordu-Trabzon, sahil yolu bölünmüş. Uzungöl için +90 km, Ayder için +160 km.",
+     "durationHours": 9.5,
+     "distanceKmOneWay": 740,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Trabzon'a günde 70'ten fazla otobüs, tek yön 1.300-1.600 TL, yaklaşık 12,5 saat (gece seferi).",
+     "durationHours": 12.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2600,
+      "mid": 2900,
+      "high": 3200
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Trabzon merkezde şehir otelleri oda kahvaltı; Uzungöl ve Ayder'de apart ve bungalov yaygın. Yaz (Haziran-Ağustos) yüksek sezon, Körfez turistleri nedeniyle Uzungöl fiyatları yükselir.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 2500,
+      "mid": 4500,
+      "high": 8000
+     },
+     "sadeceOda": {
+      "low": 2000,
+      "mid": 4000,
+      "high": 7500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Holiday Inn Trabzon East",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 2857,
+      "currency": "TRY",
+      "note": "etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Yıldız Life Hotel",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2747,
+      "currency": "TRY",
+      "note": "Trabzon, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Novva Uzungöl",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2719,
+      "currency": "TRY",
+      "note": "Uzungöl, bu gece en ucuz, Aralık 2026"
+     },
+     {
+      "name": "Hayat Rose Hotel",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2738,
+      "currency": "TRY",
+      "note": "Uzungöl, hafta sonu, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1000,
+    "note": "Orta düzey, günde 2 öğün. Yayla tesisleri şehir merkezinden pahalı."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yayla yolları karla kapalı, yağışlı ve soğuk."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yayla yolları kapalı, Ayder'de sadece kar şenliği."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağışlı, yaylalar henüz açılmamış."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yeşillenme başlar, yağmur sık."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Yemyeşil, kalabalık yok, yağmurluk şart."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yayla sezonu açılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi dönem, serin; sis ve yağmur olabilir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yayla şenlikleri, çok kalabalık ve pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sakin ve hala yeşil."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri, yüksek yaylalar kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağışlı, yaylalar kapanır."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağışlı, yayla yolları kapalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     11,
+     11,
+     12,
+     16,
+     19,
+     24,
+     27,
+     27,
+     24,
+     20,
+     16,
+     13
+    ],
+    "avgLowC": [
+     4,
+     4,
+     6,
+     9,
+     13,
+     17,
+     20,
+     21,
+     17,
+     13,
+     9,
+     6
+    ],
+    "rainyDays": [
+     13,
+     12,
+     13,
+     13,
+     12,
+     11,
+     8,
+     9,
+     11,
+     12,
+     12,
+     13
+    ],
+    "seaTempC": [
+     10,
+     9,
+     9,
+     11,
+     15,
+     21,
+     25,
+     26,
+     24,
+     20,
+     16,
+     12
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Yoğun yağışta sel ve heyelan riski bilinen bir konu; yayla yollarında meteoroloji uyarılarını takip edin.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Erken alınan AJet biletleri tavan fiyatın (tek yön 3.710 TL) çok altında olur; yaz tatili için 2-3 ay önceden alın.",
+    "4 kişilik aile için araba yakıt dahil uçaktan ucuz ama yol 9-10 saat; Samsun veya Ordu'da mola verin.",
+    "Uzungöl yerine Trabzon veya Rize merkezde kalıp günübirlik gezmek konaklamayı ucuzlatır."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.obilet.com/ucak-bileti/ankara-trabzon",
+    "https://www.obilet.com/otobus-bileti/ankara-trabzon",
+    "https://www.etstur.com/Trabzon-Otelleri",
+    "https://www.etstur.com/Uzungol-Otelleri"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "gap-turu",
+   "name": "GAP Turu (Gaziantep, Şanlıurfa, Mardin)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kultur",
+    "sehir"
+   ],
+   "summary": "Göbeklitepe, Zeugma mozaikleri, Mardin taş evleri ve Türkiye'nin en iyi mutfağı tek rotada. Konak oteller ve yemek batıya göre ucuz, ilkbahar ve sonbahar ideal.",
+   "highlights": [
+    "Gaziantep: Zeugma Mozaik Müzesi, Bakırcılar Çarşısı, baklava ve kebap",
+    "Şanlıurfa: Göbeklitepe, Balıklıgöl, Halfeti tekne turu",
+    "Mardin: eski şehir, Deyrulzafaran, Dara antik kenti",
+    "Midyat taş konakları ve telkari"
+   ],
+   "lat": 37.31,
+   "lon": 40.74,
+   "airport": "GZT",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "Açık bilet önerilir: Ankara-Gaziantep direkt (AJet, 1 sa 15 dk) gidiş, Mardin-Ankara dönüş. Aralık 2026 tek yön Gaziantep 2.300-2.500 TL, Mardin 3.400-3.500 TL. Şehirler arası otobüs veya kiralık araç.",
+     "durationHours": 1.25,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3400,
+      "mid": 5000,
+      "high": 6800
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Niğde otoyolu, Pozantı, Adana, Gaziantep (700 km). Tur devamı Şanlıurfa +140 km, Mardin +190 km; Mardin'den Ankara'ya dönüş yaklaşık 1.000 km.",
+     "durationHours": 8,
+     "distanceKmOneWay": 700,
+     "currency": "TRY",
+     "extraCostsPerCar": 2000,
+     "extraCostsNote": "Ankara-Niğde otoyolu (tam parkur 740 TL) ve Niğde-Adana-Gaziantep otoyolları gidiş-dönüş yaklaşık tutar."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Mardin'e tek yön 2.000-2.300 TL, yaklaşık 14 saat. Gaziantep daha kısa (yaklaşık 10 saat).",
+     "durationHours": 14,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3600,
+      "mid": 4200,
+      "high": 4600
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Şehir otelleri ve restore konaklar, oda kahvaltı. Etstur Aralık 2026 ortalaması Mardin 4.100-4.800 TL, Gaziantep 3.900-4.400 TL; Midyat daha ucuz.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 2800,
+      "mid": 4200,
+      "high": 6000
+     },
+     "sadeceOda": {
+      "low": 2000,
+      "mid": 3000,
+      "high": 4500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Dara Konağı",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 3000,
+      "currency": "TRY",
+      "note": "Mardin, puan 9.0, Aralık 2026"
+     },
+     {
+      "name": "Shamas Hotel",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 3964,
+      "currency": "TRY",
+      "note": "Mardin, puan 9.4, Aralık 2026"
+     },
+     {
+      "name": "Gökhan Bey Konağı",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2401,
+      "currency": "TRY",
+      "note": "Gaziantep, puan 9.0, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1000,
+    "note": "Orta düzey, günde 2 öğün. Esnaf lokantaları ucuz ve çok iyi."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve yağışlı olabilir ama gezilir, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "İlkbahar başlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi dönem, tur sezonu."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcaklar başlamadan son iyi ay."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak, gün ortası zor."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "40 derece üstü aşırı sıcak, gündüz gezilmez."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "40 derece üstü aşırı sıcak."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Hala sıcak, ay sonu rahatlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal, tur sezonu."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık ve sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, yağış olabilir."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     7,
+     9,
+     14,
+     20,
+     26,
+     33,
+     37,
+     37,
+     32,
+     24,
+     15,
+     9
+    ],
+    "avgLowC": [
+     1,
+     2,
+     5,
+     10,
+     15,
+     20,
+     25,
+     25,
+     20,
+     14,
+     7,
+     3
+    ],
+    "rainyDays": [
+     11,
+     10,
+     10,
+     9,
+     6,
+     1,
+     0,
+     0,
+     1,
+     5,
+     7,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "Şehir merkezleri ve turistik rotalar normal işliyor ve yoğun yerli turist alıyor. İngiltere FCDO (18 Kasım 2026 güncellemesi) yalnızca Suriye sınırına 10 km içindeki şeride gidilmemesini öneriyor; Nusaybin, Akçakale, Karkamış gibi sınır ilçelerine girmeyin. 2026 başında başlayan İran kaynaklı bölgesel gerginlik nedeniyle uçuş iptali ihtimaline karşı haberleri takip edin.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey",
+     "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Turkey.html"
+    ]
+   },
+   "tips": [
+    "Temmuz ve Ağustos'ta gitmeyin; Nisan-Mayıs ve Ekim en doğru zaman.",
+    "Açık bilet (Gaziantep gidiş, Mardin dönüş) geri dönme yolunu ve bir geceyi kurtarır.",
+    "Acente GAP turları (uçak dahil 3-4 gece) bazen bireysel plandan ucuza gelir, karşılaştırın."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.obilet.com/ucak-bileti/ankara-gaziantep",
+    "https://www.obilet.com/ucak-bileti/ankara-mardin",
+    "https://www.obilet.com/otobus-bileti/ankara-mardin",
+    "https://www.etstur.com/Mardin-Otelleri",
+    "https://www.etstur.com/Gaziantep-Otelleri"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "pamukkale",
+   "name": "Pamukkale (Denizli, Karahayıt)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kultur",
+    "doga"
+   ],
+   "summary": "Travertenler, Hierapolis antik kenti ve termal oteller. Karahayıt'ta yarım pansiyon termal otel veya Pamukkale köyünde ucuz pansiyon seçeneğiyle her bütçeye uyar.",
+   "highlights": [
+    "Pamukkale travertenleri ve Hierapolis",
+    "Antik Havuz (Kleopatra Havuzu)",
+    "Karahayıt kırmızı su ve termal oteller",
+    "Laodikeia antik kenti",
+    "Günübirlik Salda Gölü veya Afrodisias"
+   ],
+   "lat": 37.92,
+   "lon": 29.12,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Afyon-Dinar-Denizli, bölünmüş devlet yolu.",
+     "durationHours": 5.5,
+     "distanceKmOneWay": 480,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Denizli'ye günde 50'den fazla otobüs (Pamukkale, Varan, Kamil Koç), tek yön 800-1.050 TL. Denizli otogarından Pamukkale'ye dolmuş 20-30 dk.",
+     "durationHours": 7,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1600,
+      "mid": 1900,
+      "high": 2100
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Pamukkale köyünde pansiyon ve küçük oteller (oda kahvaltı), Karahayıt'ta termal oteller (yarım pansiyon). Etstur bölge ortalaması Aralık 2026'da 4.500-5.300 TL. Ankara'dan direkt uçuş olmadığı için havalimanı boş bırakıldı.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 7000,
+      "mid": 10000,
+      "high": 14000
+     },
+     "kahvalti": {
+      "low": 2000,
+      "mid": 3500,
+      "high": 5000
+     },
+     "sadeceOda": {
+      "low": 1500,
+      "mid": 2500,
+      "high": 3800
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Aspawa Hotel Pamukkale",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 1758,
+      "currency": "TRY",
+      "note": "puan 9.3, bu gece fiyatı, Aralık 2026"
+     },
+     {
+      "name": "Sun Rose Pansiyon",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 3000,
+      "currency": "TRY",
+      "note": "Karahayıt, hafta sonu, Aralık 2026"
+     },
+     {
+      "name": "Mucize Termal Spa",
+      "stars": null,
+      "board": "yarimPansiyon",
+      "pricePerNight": 9585,
+      "currency": "TRY",
+      "note": "termal, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Doğa Thermal Hotel",
+      "stars": 5,
+      "board": "yarimPansiyon",
+      "pricePerNight": 15300,
+      "currency": "TRY",
+      "note": "puan 9.4, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 950,
+    "note": "Orta düzey, günde 2 öğün; yarım pansiyon otelde bu tutar yarıya iner."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ama termal havuz keyfi, travertenler sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, kalabalık yok."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, uzun günler."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak, travertenlerde gölge yok."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak (35+), sabah erken gezin."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Rahat sıcaklık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, termal sezonu başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, termal için uygun."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     11,
+     13,
+     17,
+     22,
+     27,
+     33,
+     36,
+     36,
+     32,
+     25,
+     18,
+     12
+    ],
+    "avgLowC": [
+     2,
+     3,
+     6,
+     10,
+     14,
+     19,
+     22,
+     22,
+     17,
+     12,
+     7,
+     4
+    ],
+    "rainyDays": [
+     11,
+     10,
+     9,
+     9,
+     8,
+     4,
+     2,
+     1,
+     2,
+     6,
+     8,
+     12
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Denizli deprem bölgesidir, bunun dışında bilinen bir risk yok.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Ören yeri girişi yabancılara EUR ile pahalıdır; T.C. vatandaşları Müzekart ile çok ucuza girer.",
+    "Tek başına 5-7 gece için küçük kalır; 2-3 gece Pamukkale ile Salda, Afrodisias veya Ege kıyısını birleştirin.",
+    "Termal otel istiyorsanız Karahayıt'ta kalın, travertenlere dolmuşla 10 dk."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Pamukkale-Otelleri",
+    "https://www.obilet.com/otobus-bileti/ankara-denizli"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "istanbul",
+   "name": "İstanbul",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Tarihi Yarımada, Boğaz, müzeler ve yeme içme ile 4-6 gecelik şehir tatili. YHT ve çok sayıda uçuş sayesinde Ankara'dan ulaşım en ucuz ve en kolay destinasyon.",
+   "highlights": [
+    "Ayasofya, Sultanahmet, Topkapı Sarayı, Yerebatan",
+    "Boğaz vapuru, Ortaköy, Bebek, Adalar",
+    "Kapalıçarşı, Mısır Çarşısı, Balat ve Karaköy",
+    "Kadıköy ve Moda yeme içme",
+    "İstanbul Modern, Rahmi Koç Müzesi, Miniatürk (çocuklu aileler)"
+   ],
+   "lat": 41.01,
+   "lon": 28.98,
+   "airport": "SAW",
+   "transport": [
+    {
+     "mode": "otobus-tren",
+     "note": "YHT Ankara-İstanbul (Söğütlüçeşme/Halkalı) ekonomi tek yön 990 TL (17 Ağustos 2026 tarifesi), 4,5 saat. Sabit fiyat, erken satılır. Otobüs 600-1.150 TL, 6,5 saat.",
+     "durationHours": 4.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1200,
+      "mid": 1980,
+      "high": 2300
+     }
+    },
+    {
+     "mode": "direkt",
+     "note": "Pegasus ve AJet ile SAW, THY ile IST; 1 sa 10 dk. Aralık 2026 son dakika tek yön yaklaşık 1.460 TL. Havalimanı transferi ayrıca.",
+     "durationHours": 1.17,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2000,
+      "mid": 2900,
+      "high": 4500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Anadolu Otoyolu (O-4). Şehir içinde otopark pahalı ve trafik yoğun, araba önerilmez.",
+     "durationHours": 5,
+     "distanceKmOneWay": 450,
+     "currency": "TRY",
+     "extraCostsPerCar": 900,
+     "extraCostsNote": "Anadolu Otoyolu Ankara-İstanbul 338 TL tek yön (2026 tarifesi) gidiş-dönüş, köprü geçişi dahil yaklaşık. Otel otoparkı günlük 300-800 TL ayrıca."
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Sultanahmet, Sirkeci, Karaköy, Beşiktaş ve Kadıköy'de 3-4 yıldızlı oteller, oda kahvaltı. Etstur İstanbul ortalaması Aralık 2026'da gecelik 5.000-5.300 TL. Yabancı turist sezonunda (Nisan-Haziran, Eylül-Ekim) ve yılbaşında fiyat artar.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 3500,
+      "mid": 5200,
+      "high": 8000
+     },
+     "sadeceOda": {
+      "low": 2500,
+      "mid": 4000,
+      "high": 6500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Kuk",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2520,
+      "currency": "TRY",
+      "note": "puan 8.1, uygun fiyatlı örnek, konumu kontrol edin, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Otel Expocity",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 2497,
+      "currency": "TRY",
+      "note": "puan 8.0, merkez dışı olabilir, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1400,
+    "note": "Orta düzey, günde 2 öğün. Esnaf lokantası ve sokak lezzetleriyle 900 TL'ye iner, Boğaz hattında çok artar."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve yağışlı ama müzeler boş, en ucuz dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, ay sonu güzelleşir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Lale zamanı, en güzel dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak ve nemli."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak ve nemli, şehir kısmen boşalır."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal hava."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Serin, yağış artar."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Soğuk; yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     9,
+     9,
+     12,
+     17,
+     22,
+     27,
+     29,
+     29,
+     26,
+     20,
+     15,
+     11
+    ],
+    "avgLowC": [
+     3,
+     3,
+     5,
+     8,
+     13,
+     17,
+     20,
+     21,
+     17,
+     13,
+     9,
+     5
+    ],
+    "rainyDays": [
+     17,
+     15,
+     13,
+     10,
+     8,
+     6,
+     4,
+     5,
+     7,
+     11,
+     13,
+     17
+    ],
+    "seaTempC": [
+     9,
+     8,
+     8,
+     11,
+     16,
+     21,
+     24,
+     25,
+     22,
+     18,
+     14,
+     11
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "FCDO'nun güncel sayfasında İstanbul için özel bir uyarı yok. Kalabalık turistik noktalarda yankesicilik ve taksi, restoran fahiş fiyatlarına dikkat edin; büyük şehir ve deprem bölgesi olduğunu bilin.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "YHT biletleri sabit fiyatlı ama hafta sonu ve tatillerde günler öncesinden tükenir, satış açılır açılmaz alın.",
+    "İstanbulkart ile vapur, metro ve Marmaray kullanın; araba götürmeyin.",
+    "Müze Kart (T.C. vatandaşı) Topkapı, Galata Kulesi gibi yerlerde büyük tasarruf sağlar."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.evrensel.net/haber/5996653/yht-bilet-fiyatlarina-zam-geldi-ankara-istanbul-seferleri-990-liraya-yukseldi",
+    "https://www.obilet.com/ucak-bileti/ankara-istanbul",
+    "https://www.obilet.com/otobus-bileti/ankara-istanbul",
+    "https://www.etstur.com/Istanbul-Otelleri",
+    "https://www.ntv.com.tr/turkiye/galeri-kopru-ve-otoyol-gecis-ucretleri-belli-oldu-1-ocak-2026dan-itibaren-gecerli-1705447"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kars-sarikamis",
+   "name": "Kars, Doğu Ekspresi ve Sarıkamış",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis",
+    "kultur",
+    "doga"
+   ],
+   "summary": "Doğu Ekspresi yolculuğu, Ani Harabeleri, donmuş Çıldır Gölü ve Sarıkamış'ın kristal karı. Tren pulman ve kuşetli biletleri çok ucuz, Sarıkamış diğer kayak merkezlerinden hesaplı.",
+   "highlights": [
+    "Doğu Ekspresi ile 26 saatlik tren yolculuğu",
+    "Ani Harabeleri (UNESCO)",
+    "Çıldır Gölü'nde atlı kızak",
+    "Sarıkamış'ta sarıçam ormanı içinde kayak",
+    "Kars kaşarı, gravyer ve kaz eti"
+   ],
+   "lat": 40.6,
+   "lon": 43.1,
+   "airport": "KSY",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile Ankara-Kars, 1 sa 40 dk. Aralık 2026 son dakika tek yön yaklaşık 3.520 TL (tavan fiyata yakın); erken alımda belirgin ucuz.",
+     "durationHours": 1.67,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4000,
+      "mid": 5500,
+      "high": 7200
+     }
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Klasik Doğu Ekspresi her gün, yaklaşık 26 saat. 2026-2027 tek yön pulman 920 TL, örtülü kuşetli 1.585 TL (kişi başı). Low: pulman gidiş-dönüş, mid/high: kuşetli gidiş-dönüş. Tek yön tren, dönüş uçak en popüler plan.",
+     "durationHours": 26,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1840,
+      "mid": 3170,
+      "high": 3170
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Sivas-Erzincan-Erzurum-Kars. Kışın kar lastiği zorunlu, geçitlerde buzlanma olur; uzun ve yorucu.",
+     "durationHours": 13,
+     "distanceKmOneWay": 1080,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Kars merkezde şehir otelleri oda kahvaltı (etstur Aralık 2026 ortalaması 6.600 TL), Sarıkamış'ta kayak otelleri yarım pansiyon (ortalama 9.300 TL). Burada yüksek sezon kıştır (Doğu Ekspresi ve kayak).",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 8000,
+      "mid": 12000,
+      "high": 20000
+     },
+     "kahvalti": {
+      "low": 3000,
+      "mid": 5500,
+      "high": 8500
+     },
+     "sadeceOda": {
+      "low": 2500,
+      "mid": 3500,
+      "high": 5000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Dinamik Apart Otel Sarıkamış",
+      "stars": null,
+      "board": "sadeceOda",
+      "pricePerNight": 2795,
+      "currency": "TRY",
+      "note": "bu gece en ucuz, Aralık 2026"
+     },
+     {
+      "name": "Crystal Snow",
+      "stars": null,
+      "board": "yarimPansiyon",
+      "pricePerNight": 16320,
+      "currency": "TRY",
+      "note": "Sarıkamış, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Ready To Stay By Dedeman Sarıkamış",
+      "stars": null,
+      "board": "yarimPansiyon",
+      "pricePerNight": 21600,
+      "currency": "TRY",
+      "note": "pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1000,
+    "note": "Orta düzey, günde 2 öğün. Kaz yemeği kişi başı 800-1.200 TL civarı özel bir kalemdir."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar garantili, Çıldır donmuş, sömestrde çok kalabalık; çok soğuk (-20)."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi kış ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kar sürer, kalabalık azalır."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar erir, çamur dönemi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yeşillenir, kış aktivitesi yok."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin yaz, Ani için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin yaz, kış havası yok."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin yaz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sakin, sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğumaya başlar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ama kar yetersiz, tren turistik sezonu başlamamış."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Kar başlar, Turistik Doğu Ekspresi 21 Aralık'ta açılır."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -4,
+     -2,
+     4,
+     12,
+     17,
+     21,
+     26,
+     27,
+     22,
+     15,
+     6,
+     -1
+    ],
+    "avgLowC": [
+     -15,
+     -14,
+     -7,
+     0,
+     4,
+     7,
+     10,
+     10,
+     5,
+     0,
+     -5,
+     -11
+    ],
+    "rainyDays": [
+     10,
+     10,
+     12,
+     14,
+     17,
+     13,
+     9,
+     7,
+     6,
+     9,
+     9,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok; Ermenistan sınırı kapalıdır, Ani sınırda ama ziyarete açık ve güvenlidir. Asıl risk aşırı soğuk ve buzlu yollar.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Sarıkamış skipass günlük yaklaşık 1.000 TL, kayak takımı kirası günlük 850-1.100 TL (2026 verisi). Birçok otelde 3 gece ve üzeri konaklamada skipass ücretsiz.",
+    "Turistik Doğu Ekspresi'nde 2 kişilik yataklı oda tek yön 15.000-20.000 TL (20 Ocak 2027'den sonra yüksek tarife); klasik tren aynı manzarayı çok daha ucuza sunar, bilet satışa açıldığı gün alın.",
+    "Kars merkezde kalıp Sarıkamış'a (55 km) günübirlik gitmek konaklamayı ucuzlatır."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.timeturk.com/dogu-ekspresi-2026-2027-bilet-fiyatlari-aciklandi-ilk-sefer-21-aralik",
+    "https://www.milligazete.com.tr/turistik-dogu-ekspresi-2026-2027-bilet-fiyatlari-kac-tl-yatakli-oda-ucretleri-yemekli-vagon-menu-fiyatlari",
+    "https://www.obilet.com/ucak-bileti/ankara-kars",
+    "https://www.etstur.com/Kars-Otelleri",
+    "https://www.etstur.com/Sarikamis-Otelleri",
+    "https://www.enuygun.com/bilgi/sarikamis-kayak-merkezi-rehberi/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "erciyes",
+   "name": "Erciyes (Kayseri)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "112 km pisti ve modern lift sistemiyle Türkiye'nin en büyük kayak alanlarından. Ankara'dan arabayla 4 saat; Kayseri merkezde kalınırsa kayak tatilinin en ucuz yolu.",
+   "highlights": [
+    "112 km pist, 4 farklı giriş kapısı (Tekir, Develi, Hacılar, Hisarcık)",
+    "Çıkış başına ödenen ucuz skipass sistemi",
+    "Kayseri merkez 25 km: mantı, pastırma, çarşı",
+    "Kapadokya'ya 1 saat, kombine tatil mümkün"
+   ],
+   "lat": 38.54,
+   "lon": 35.52,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Kırşehir-Kayseri bölünmüş yol, Kayseri'den Tekir Kapı 25 km. Kışın kar lastiği zorunlu.",
+     "durationHours": 4,
+     "distanceKmOneWay": 330,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Kayseri'ye günde 100'den fazla otobüs, tek yön 950-1.190 TL, 4,5 saat. Kayseri'den Erciyes'e belediye otobüsü ve servis var.",
+     "durationHours": 4.75,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1900,
+      "mid": 2100,
+      "high": 2400
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Dağdaki oteller yarım pansiyon ve pahalı (etstur Aralık 2026 ortalaması hafta içi 11.300, hafta sonu 18.500 TL). Bütçe seçeneği Kayseri şehir otelleri (oda kahvaltı). Ankara'dan Kayseri'ye direkt tarifeli uçuş olmadığı için havalimanı boş bırakıldı.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 9000,
+      "mid": 14000,
+      "high": 22000
+     },
+     "kahvalti": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 6500
+     },
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Mirada Del Monte",
+      "stars": 3,
+      "board": "yarimPansiyon",
+      "pricePerNight": 5816,
+      "currency": "TRY",
+      "note": "dağda en ucuz, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Kaf Mount Erciyes",
+      "stars": null,
+      "board": "yarimPansiyon",
+      "pricePerNight": 22008,
+      "currency": "TRY",
+      "note": "puan 8.0, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Zümrüt Palas Otel",
+      "stars": null,
+      "board": "yarimPansiyon",
+      "pricePerNight": 22680,
+      "currency": "TRY",
+      "note": "puan 8.6, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1300,
+    "note": "Pist kafeleri pahalı; yarım pansiyon otelde öğle yemeği için. Kayseri merkezde daha ucuz."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Tam kayak sezonu, sömestrde (18-29 Ocak 2027) fiyatlar tavan."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar kalitesi en iyi dönem, hafta içi daha ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sezon sonu, fiyatlar düşer, kar genelde yeterli."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar erir, pistler kapanır, doğa için de erken."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Kayseri ve Kapadokya gezisi, yayla ve yürüyüş için gidilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Kayseri ve Kapadokya gezisi, yayla ve yürüyüş için gidilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Kayseri ve Kapadokya gezisi, yayla ve yürüyüş için gidilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Kayseri ve Kapadokya gezisi, yayla ve yürüyüş için gidilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Kayseri ve Kapadokya gezisi, yayla ve yürüyüş için gidilebilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok, sonbahar renkleri dışında sakin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar henüz yetersiz, tesislerin çoğu hazırlıkta."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sezon ay ortasında açılır, yılbaşı haftası yüksek fiyat."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -1,
+     0,
+     3,
+     8,
+     13,
+     17,
+     21,
+     22,
+     18,
+     12,
+     6,
+     1
+    ],
+    "avgLowC": [
+     -10,
+     -10,
+     -6,
+     -2,
+     2,
+     5,
+     8,
+     8,
+     4,
+     0,
+     -4,
+     -8
+    ],
+    "rainyDays": [
+     11,
+     11,
+     12,
+     13,
+     13,
+     8,
+     3,
+     2,
+     4,
+     7,
+     8,
+     11
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Pist dışı kayakta çığ riski vardır, işaretli pistlerde kalın.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "2026-2027 skipass: yetişkin tek çıkış 150 TL, çocuk 125 TL. Günde 7-10 çıkış yapan biri yaklaşık 1.000-1.500 TL öder; çoklu çıkış paketleri daha ucuz (paket fiyatı doğrulanamadı).",
+    "Kayak takımı kirası günlük yaklaşık 700-1.000 TL (2025-2026'da 700 TL).",
+    "Kayseri merkezde kalıp günübirlik çıkmak dağ oteline göre konaklamayı yarıdan fazla düşürür."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.haberkenti.com/erciyes-kayak-merkezi-2026-2027-sezonuna-hazirlaniyor",
+    "https://www.etstur.com/Erciyes-Otelleri",
+    "https://www.obilet.com/otobus-bileti/ankara-kayseri",
+    "https://www.enuygun.com/bilgi/erciyes-kayak-merkezi-rehberi/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "uludag",
+   "name": "Uludağ (Bursa)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "Türkiye'nin en bilinen ve en hareketli kayak merkezi; oteller tam veya yarım pansiyon. Grubun en pahalısı: bütçe için hafta içi, Mart ayı veya Bursa merkezde konaklama seçilmeli.",
+   "highlights": [
+    "1. ve 2. Oteller Bölgesi, 28 km pist",
+    "Bursa teleferiği ile Sarıalan ve Oteller Bölgesi",
+    "Akşam eğlencesi ve canlı ortam",
+    "Bursa: Ulu Cami, Koza Han, Cumalıkızık, İskender"
+   ],
+   "lat": 40.11,
+   "lon": 29.13,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Eskişehir-Bursa bölünmüş yol, ardından 35 km dağ yolu. Kışın zincir zorunlu; yoğun günlerde araç trafiğe kapatılabilir.",
+     "durationHours": 5.5,
+     "distanceKmOneWay": 420,
+     "currency": "TRY",
+     "extraCostsPerCar": 300,
+     "extraCostsNote": "Otoyol yok. Uludağ Milli Parkı araç girişi ve otopark yaklaşık tutar (tahmini)."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Bursa'ya günde 170 otobüs, tek yön 500-1.050 TL, 5,5 saat. Bursa'dan teleferik veya dolmuşla Oteller Bölgesi.",
+     "durationHours": 6.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1000,
+      "mid": 1500,
+      "high": 2100
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Dağ otelleri tam pansiyon veya yarım pansiyon. Etstur Aralık 2026: ortalama hafta içi 18.200, hafta sonu 21.500 TL; en ucuz 8.500-11.700 TL; yılbaşı ve sömestrde 33.000-57.000 TL görülüyor. Bursa şehir otelleri oda kahvaltı.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": {
+      "low": 14000,
+      "mid": 24000,
+      "high": 40000
+     },
+     "yarimPansiyon": {
+      "low": 11000,
+      "mid": 18000,
+      "high": 30000
+     },
+     "kahvalti": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 6500
+     },
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Genç Yazıcı Hotel Uludağ",
+      "stars": 3,
+      "board": "tamPansiyon",
+      "pricePerNight": 11700,
+      "currency": "TRY",
+      "note": "bu gece fiyatı Aralık 2026; örnek yoğun tarihte 33.300 TL"
+     },
+     {
+      "name": "Grand Yazıcı Uludağ",
+      "stars": 5,
+      "board": "tamPansiyon",
+      "pricePerNight": 40140,
+      "currency": "TRY",
+      "note": "yoğun tarih örneği, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Oksijen Zone Hotel & Spa Uludağ",
+      "stars": 4,
+      "board": "tamPansiyon",
+      "pricePerNight": 56800,
+      "currency": "TRY",
+      "note": "yoğun tarih örneği, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1500,
+    "note": "Tam pansiyonda ek harcama düşük; pist kafeleri ve içecekler çok pahalı."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Tam kayak sezonu, sömestrde (18-29 Ocak 2027) fiyatlar tavan."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar kalitesi en iyi dönem, hafta içi daha ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sezon sonu, fiyatlar düşer, kar genelde yeterli."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar erir, pistler kapanır, doğa için de erken."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş, piknik ve Bursa gezisi için serin bir kaçamak."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş, piknik ve Bursa gezisi için serin bir kaçamak."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş, piknik ve Bursa gezisi için serin bir kaçamak."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş, piknik ve Bursa gezisi için serin bir kaçamak."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş, piknik ve Bursa gezisi için serin bir kaçamak."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok, sonbahar renkleri dışında sakin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar henüz yetersiz, tesislerin çoğu hazırlıkta."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sezon ay ortasında açılır, yılbaşı haftası yüksek fiyat."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -1,
+     0,
+     3,
+     8,
+     13,
+     17,
+     20,
+     20,
+     16,
+     11,
+     6,
+     1
+    ],
+    "avgLowC": [
+     -7,
+     -7,
+     -4,
+     0,
+     4,
+     8,
+     10,
+     10,
+     7,
+     3,
+     -1,
+     -5
+    ],
+    "rainyDays": [
+     15,
+     14,
+     14,
+     13,
+     12,
+     9,
+     5,
+     5,
+     6,
+     10,
+     11,
+     15
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Kartalkaya yangını sonrası otel yangın denetimleri sıkılaştırıldı; rezervasyondan önce otelin açık ve belgeli olduğunu teyit edin. Pist dışına çıkmayın.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Skipass 2025-2026'da günlük 1.700 TL (online) / 1.950 TL (gişe) idi; 2026-2027 için günlük tarife doğrulanamadı, 2.000-2.500 TL bekleyin. Sezonluk kart 22.500 TL.",
+    "Kayak takımı kirası günlük yaklaşık 1.000-1.500 TL (tahmini).",
+    "Yılbaşı ve sömestrde 6 gece bütçeyi aşar; 3-4 gece hafta içi veya Mart ayı seçin ya da Bursa merkezde kalıp teleferikle çıkın."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.etstur.com/Uludag-Otelleri",
+    "https://www.karekod.org/blog/?p=62168",
+    "https://www.obilet.com/otobus-bileti/ankara-bursa",
+    "https://www.eleman.net/is-rehberi/maaslar-ve-ucretler/bursa-uludag-kayak-merkezi-2026-skipass-fiyatlari-h18078"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "palandoken",
+   "name": "Palandöken (Erzurum)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis"
+   ],
+   "summary": "Uzun ve dik pistleri, en uzun sezonu ve en güvenilir karıyla ciddi kayakçıların tercihi. Şehir merkezine 5 km olduğu için ucuz şehir otelinde kalıp kayak yapılabilir.",
+   "highlights": [
+    "3.176 m zirve, Türkiye'nin en uzun pistleri",
+    "Aralık başından Nisan'a uzun sezon, gece kayağı",
+    "Erzurum merkez 5 km: cağ kebabı, Çifte Minareli Medrese",
+    "Konaklı kayak merkezi 20 km"
+   ],
+   "lat": 39.85,
+   "lon": 41.29,
+   "airport": "ERZ",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile Ankara-Erzurum, 1 sa 30 dk. Aralık 2026 son dakika tek yön yaklaşık 3.520 TL (tavan fiyata yakın). Havalimanı otellere 20 dk.",
+     "durationHours": 1.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4000,
+      "mid": 5500,
+      "high": 7200
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Sivas-Erzincan-Erzurum. Kışın kar lastiği zorunlu, geçitlerde buzlanma olur.",
+     "durationHours": 10.5,
+     "distanceKmOneWay": 880,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Otobüs tek yön yaklaşık 2.000 TL, 12,5 saat. Doğu Ekspresi de Erzurum'da durur (yaklaşık 21 saat, pulman daha ucuz).",
+     "durationHours": 12.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1700,
+      "mid": 4000,
+      "high": 4000
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Dağdaki oteller (Polat, Sway, Dedeman) yarım pansiyon; fiyatları tarih seçmeden görünmüyor, tahminidir. Erzurum şehir otelleri oda kahvaltı, etstur Aralık 2026'da 7.000-10.000 TL.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 9000,
+      "mid": 14000,
+      "high": 22000
+     },
+     "kahvalti": {
+      "low": 4000,
+      "mid": 7500,
+      "high": 10000
+     },
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Palan Otel",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 7992,
+      "currency": "TRY",
+      "note": "pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "The Erzurum Hotel",
+      "stars": null,
+      "board": "kahvalti",
+      "pricePerNight": 7890,
+      "currency": "TRY",
+      "note": "şehir oteli, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Ramada By Wyndham Erzurum",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 10150,
+      "currency": "TRY",
+      "note": "şehir oteli, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1200,
+    "note": "Erzurum merkezde yemek ucuz ve iyi; dağ otellerinde pahalı."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Tam kayak sezonu, sömestrde (18-29 Ocak 2027) fiyatlar tavan."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar kalitesi en iyi dönem, hafta içi daha ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sezon sonu, fiyatlar düşer, kar genelde yeterli."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar erir, pistler kapanır, doğa için de erken."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok. Yazın kayak dışında gidilecek özel bir neden yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok. Yazın kayak dışında gidilecek özel bir neden yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok. Yazın kayak dışında gidilecek özel bir neden yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok. Yazın kayak dışında gidilecek özel bir neden yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok. Yazın kayak dışında gidilecek özel bir neden yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kayak yok, sonbahar renkleri dışında sakin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar henüz yetersiz, tesislerin çoğu hazırlıkta."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sezon ay ortasında açılır, yılbaşı haftası yüksek fiyat."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -4,
+     -2,
+     3,
+     11,
+     17,
+     22,
+     27,
+     28,
+     23,
+     15,
+     6,
+     -1
+    ],
+    "avgLowC": [
+     -15,
+     -14,
+     -7,
+     0,
+     4,
+     7,
+     11,
+     11,
+     6,
+     1,
+     -5,
+     -11
+    ],
+    "rainyDays": [
+     11,
+     11,
+     13,
+     15,
+     16,
+     11,
+     6,
+     5,
+     5,
+     9,
+     9,
+     11
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Pistler dik ve hızlıdır, pist dışında çığ riski vardır; yeni başlayanlar işaretli kolay pistlerde kalmalı.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Skipass gündüz yaklaşık 1.000 TL, gece kayağı 300 TL, 7 gün içinde 3 gün 3.000 TL (2026 listesi, 2026-2027 resmi tarifesi doğrulanamadı).",
+    "Kayak takımı kirası günlük yaklaşık 900-1.200 TL (tahmini).",
+    "Uçak biletini erken alın; sömestrde tavan fiyata dayanır. Şehir otelinde kalıp taksiyle çıkmak en ucuz yoldur."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.obilet.com/ucak-bileti/ankara-erzurum",
+    "https://www.obilet.com/otobus-bileti/ankara-erzurum",
+    "https://www.etstur.com/Palandoken-Otelleri",
+    "https://yolcu360.com/blog/palandoken-kayak-merkezi/",
+    "https://www.24saatgazetesi.com/palandokende-2026-2027-kayak-sezonu-basladi"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "ilgaz",
+   "name": "Ilgaz Dağı (Kastamonu, Çankırı)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "Ankara'ya en yakın kayak merkezi: 2,5 saatte çam ormanı içinde pistler. Küçük ama ucuz; yeni başlayanlar, çocuklu aileler ve kısa kaçamaklar için ideal.",
+   "highlights": [
+    "Ilgaz Dağı Milli Parkı içinde orman manzaralı pistler",
+    "Yıldıztepe ve Milli Park (Ilgaz 1 ve 2) kayak alanları",
+    "Yeni başlayanlara uygun kolay pistler, kızak alanları",
+    "Yazın yürüyüş, piknik ve serin hava; Kastamonu ve Kasaba köyü gezisi"
+   ],
+   "lat": 41.07,
+   "lon": 33.73,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Çankırı-Ilgaz (D765). Kayak tesisleri tünelden değil eski geçit yolundan; kar lastiği ve zincir bulundurun.",
+     "durationHours": 2.5,
+     "distanceKmOneWay": 200,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Kastamonu otobüsleri (tek yön 750-900 TL, 4 saat) Ilgaz tünelinden geçer; Ilgaz ilçesi veya Kastamonu'dan tesise taksi ya da otel servisi gerekir. Araba çok daha pratik.",
+     "durationHours": 4,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1500,
+      "mid": 1700,
+      "high": 1800
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Az sayıda otel var, hepsi yarım pansiyon. Etstur'da Can Ilgaz Mountain Resort 5.500 TL'den başlıyor, hafta sonu 2 gece yaklaşık 12.000 TL. Sömestr ve hafta sonu erken dolar.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 5500,
+      "mid": 7500,
+      "high": 11000
+     },
+     "kahvalti": null,
+     "sadeceOda": null
+    },
+    "sampleHotels": [
+     {
+      "name": "Can Ilgaz Mountain Resort",
+      "stars": 3,
+      "board": "yarimPansiyon",
+      "pricePerNight": 5500,
+      "currency": "TRY",
+      "note": "başlangıç fiyatı, Aralık 2026"
+     },
+     {
+      "name": "Ilgaz Mountain Hotel Resort",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 8500,
+      "currency": "TRY",
+      "note": "piste 500 m, fiyat tahmini, tarih seçmeden görünmüyor"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 900,
+    "note": "Yarım pansiyon otelde öğle yemeği ve atıştırmalık için."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Tam kayak sezonu, sömestrde (18-29 Ocak 2027) fiyatlar tavan."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kar kalitesi en iyi dönem, hafta içi daha ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sezon sonu, fiyatlar düşer, kar genelde yeterli."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar erir, pistler kapanır, doğa için de erken."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş ve piknik, Ankara sıcağından kaçış için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş ve piknik, Ankara sıcağından kaçış için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş ve piknik, Ankara sıcağından kaçış için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş ve piknik, Ankara sıcağından kaçış için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok. Milli parkta yürüyüş ve piknik, Ankara sıcağından kaçış için uygun."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Kayak yok, sonbahar renkleri dışında sakin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Kar henüz yetersiz, tesislerin çoğu hazırlıkta."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sezon ay ortasında açılır, yılbaşı haftası yüksek fiyat."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -1,
+     1,
+     5,
+     11,
+     16,
+     20,
+     23,
+     23,
+     19,
+     13,
+     6,
+     1
+    ],
+    "avgLowC": [
+     -8,
+     -7,
+     -4,
+     1,
+     5,
+     8,
+     10,
+     10,
+     7,
+     3,
+     -2,
+     -6
+    ],
+    "rainyDays": [
+     13,
+     12,
+     13,
+     13,
+     14,
+     11,
+     6,
+     5,
+     6,
+     9,
+     10,
+     13
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok. Dağ yolu kışın buzlu olur, sis sık görülür; gündüz yolculuk edin.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Güncel skipass ve kiralama tarifesi bulunamadı: skipass günlük yaklaşık 600-900 TL, kayak takımı kirası günlük 600-900 TL bekleyin (tahmini, gitmeden otelden teyit edin).",
+    "Kar derinliği Erciyes ve Palandöken kadar garanti değil; gitmeden pist durumunu kontrol edin, en güvenli dönem Ocak ortası-Şubat.",
+    "5-7 gece için küçük kalır; 2-4 gece planlayın veya Kastamonu gezisiyle birleştirin."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.etstur.com/Ilgaz-Otel",
+    "https://www.tatilbudur.com/ilgaz-mountain-hotel-resort",
+    "https://www.obilet.com/otobus-bileti/ankara-kastamonu",
+    "https://www.enuygun.com/bilgi/Ilgaz-kayak-merkezi-rehberi/"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "afyon-termal",
+   "name": "Afyonkarahisar Termal",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "Ankara'ya 3 saat uzaklıkta, kışın da çalışan termal havuzlu ve aquaparklı yarım pansiyon oteller. Kayak yapmayan aileler için en rahat ve hesaplı kış tatili.",
+   "highlights": [
+    "Termal havuzlar, aquapark ve spa (çocuklu ailelere uygun)",
+    "Afyon Kalesi ve eski şehir",
+    "Frig Vadisi günübirlik",
+    "Sucuk, kaymak, lokum alışverişi"
+   ],
+   "lat": 38.76,
+   "lon": 30.54,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Sivrihisar-Afyon bölünmüş devlet yolu. Termal oteller şehir çevresinde.",
+     "durationHours": 3,
+     "distanceKmOneWay": 260,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok."
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "AŞTİ'den Afyon'a günde 160 otobüs, tek yön 420-700 TL, 3,5 saat. Otogardan otellere taksi veya otel servisi.",
+     "durationHours": 3.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 850,
+      "mid": 1100,
+      "high": 1400
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Termal oteller çoğunlukla 5 yıldızlı ve yarım pansiyon; apart termaller sadece oda. Etstur Afyon ortalaması Aralık 2026'da hafta içi 8.700, hafta sonu 11.700 TL. Sömestr, yılbaşı ve hafta sonları yüksek sezon.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 7500,
+      "mid": 11000,
+      "high": 16000
+     },
+     "kahvalti": null,
+     "sadeceOda": {
+      "low": 4500,
+      "mid": 7000,
+      "high": 9500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Aforia Thermal Residences",
+      "stars": null,
+      "board": "sadeceOda",
+      "pricePerNight": 7398,
+      "currency": "TRY",
+      "note": "apart termal, pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Wyndham Afyonkarahisar Thermal & Spa",
+      "stars": 5,
+      "board": "yarimPansiyon",
+      "pricePerNight": 13009,
+      "currency": "TRY",
+      "note": "pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "Korel Thermal Resort Hotel",
+      "stars": 5,
+      "board": "yarimPansiyon",
+      "pricePerNight": 15300,
+      "currency": "TRY",
+      "note": "pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     },
+     {
+      "name": "İkbal Thermal Hotel & Spa",
+      "stars": 5,
+      "board": "yarimPansiyon",
+      "pricePerNight": 16100,
+      "currency": "TRY",
+      "note": "pansiyon türü sayfada belirtilmemiş, etstur örnek fiyat, Aralık 2026"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 800,
+    "note": "Yarım pansiyon otelde öğle yemeği ve dışarıda atıştırma için."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize ve pasaport gerekmez."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Termal için en keyifli dönem; sömestrde dolu ve pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Soğukta açık termal havuz keyfi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Serin, fiyatlar düşer."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, Frig Vadisi için de güzel."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Termal için sıcaklamaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sıcak; aquaparklı otel tercih edin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sıcakta termalin cazibesi az, fiyatlar düşük."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sıcak, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Rahat hava, uygun fiyat."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Serinler, termal sezonu açılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ara tatilde (Kasım) yoğun."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yılbaşı haftası pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     5,
+     7,
+     11,
+     16,
+     21,
+     26,
+     30,
+     30,
+     26,
+     19,
+     12,
+     6
+    ],
+    "avgLowC": [
+     -3,
+     -2,
+     1,
+     5,
+     9,
+     12,
+     15,
+     15,
+     11,
+     7,
+     2,
+     -1
+    ],
+    "rainyDays": [
+     12,
+     11,
+     11,
+     12,
+     12,
+     8,
+     4,
+     3,
+     4,
+     7,
+     8,
+     12
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Özel bir güvenlik uyarısı yok.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey"
+    ]
+   },
+   "tips": [
+    "Hafta içi konaklama hafta sonuna göre yaklaşık yüzde 25-30 ucuz.",
+    "Otellerin çoğunda termal havuz kadın, erkek ve karma ayrı; aileyle gidiyorsanız karma havuz ve aquapark saatlerini sorun.",
+    "5 gece üstü için acentelerin erken rezervasyon ve çocuk ücretsiz kampanyalarını karşılaştırın."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Afyonkarahisar-Otelleri",
+    "https://www.obilet.com/otobus-bileti/ankara-afyon"
+   ],
+   "updatedOn": "2026-12-19"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Kartalkaya (Bolu)",
+   "reason": "21 Ocak 2025 Grand Kartal Otel yangınından (78 ölü) sonra merkez sınırlı tesisle açılıyor: Grand Kartal kapalı, komşu otel jandarma tarafından kapalı tutuldu, bir başka otel yangın sistemleri ve ruhsat eksikliğinden açılamadı; yerel basın merkezde itfaiye istasyonu olmadığını yazdı. 2026-2027 sezonunda hangi otellerin açık ve yangın uygunluk belgeli olduğu doğrulanamadı, açık oteller de pahalı (5 yıldız). Yangın güvenliği netleşene kadar önerilmedi.",
+   "checkedOn": "2026-12-19",
+   "sources": [
+    "https://www.gzt.com/foto-galeri/jurnalist/kartalkaya-yeni-sezona-guvenlik-onlemleriyle-basladi-iki-otel-faaliyette-2052777",
+    "https://www.duzcehurhaber.com/kartalkayada-sezon-acildi-ancak-itfaiye-merkezi-yok-3377807",
+    "https://www.aa.com.tr/tr/gundem/tbmm-kartalkaya-kayak-merkezindeki-otel-yanginini-arastirma-komisyonu-taslak-raporunu-tamamladi/3781321"
+   ]
+  }
+ ]
+}

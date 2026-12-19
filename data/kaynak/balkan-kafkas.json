@@ -1,0 +1,3019 @@
+{
+ "destinations": [
+  {
+   "id": "batum",
+   "name": "Batum",
+   "country": "Gürcistan",
+   "countryCode": "GE",
+   "categories": [
+    "deniz",
+    "sehir"
+   ],
+   "summary": "Kimlikle girilen, Ankara'dan otobüs ve arabayla ulaşılabilen Karadeniz kıyı şehri. Konaklama ve yemek Türkiye sahillerinden ucuz.",
+   "highlights": [
+    "Batum Bulvarı ve sahil şeridi",
+    "Botanik Bahçesi",
+    "Gonio Kalesi ve Sarpi plajı",
+    "Acara haçapurisi ve Gürcü şarabı",
+    "Makhuntseti şelalesi günübirlik"
+   ],
+   "lat": 41.65,
+   "lon": 41.64,
+   "airport": "BUS",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "İstanbul aktarmalı (THY IST veya Pegasus SAW). Ankara'dan düzenli direkt sefer doğrulanamadı.",
+     "durationHours": 4.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 210,
+      "high": 300
+     }
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara AŞTİ'den Metro, Öz Nuhoğlu, Lüks Karadeniz ile günde 5-6 sefer, tek yön 1.750-1.900 TL (Ağustos 2026)",
+     "durationHours": 16.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 64,
+      "mid": 70,
+      "high": 85
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Samsun-Trabzon-Hopa-Sarp sınır kapısı. Yaz ve bayramlarda Sarp'ta uzun kuyruk olur.",
+     "durationHours": 13,
+     "distanceKmOneWay": 1060,
+     "currency": "TRY",
+     "extraCostsPerCar": 600,
+     "extraCostsNote": "Gürcistan zorunlu araç sigortası (TPL) 15 gün yaklaşık 30 GEL. Güzergah büyük ölçüde ücretsiz bölünmüş yol. Yeşil kart Gürcistan'da geçmez."
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Her şey dahil yaygın değil. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 35,
+      "mid": 55,
+      "high": 90
+     },
+     "sadeceOda": {
+      "low": 25,
+      "mid": 40,
+      "high": 70
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Best Western Premier Batumi",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Divan Suites Batumi",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Orbi City (apart otel)",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 35,
+      "currency": "EUR",
+      "note": "deniz manzaralı stüdyo, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 18,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "kimlikle",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Yeni çipli kimlik kartı veya pasaportla vizesiz girilir. 1 Ocak 2026'dan beri en az 30.000 GEL teminatlı seyahat sağlık ve kaza sigortası zorunlu (kişi başı yaklaşık 10-15 EUR, sınırda kontrol ediliyor)."
+   },
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve çok yağmurlu, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağmurlu."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, şehir gezisi olur."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilıman ama yağışlı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, kalabalık az, deniz henüz serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sezonu açılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En sıcak ve kalabalık dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Deniz en sıcak, fiyatlar zirvede."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz hâlâ sıcak, yağış artar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağışlı, deniz serinler."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Çok yağışlı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağmurlu."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     10,
+     11,
+     13,
+     17,
+     20,
+     25,
+     27,
+     28,
+     25,
+     21,
+     16,
+     12
+    ],
+    "avgLowC": [
+     4,
+     4,
+     6,
+     9,
+     13,
+     18,
+     21,
+     21,
+     17,
+     13,
+     9,
+     6
+    ],
+    "rainyDays": [
+     14,
+     13,
+     13,
+     11,
+     10,
+     11,
+     11,
+     11,
+     11,
+     12,
+     12,
+     14
+    ],
+    "seaTempC": [
+     10,
+     9,
+     9,
+     12,
+     16,
+     21,
+     25,
+     26,
+     24,
+     20,
+     16,
+     12
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Batum sakin; Gürcistan'daki siyasi protestolar (Kasım 2024'ten beri) ağırlıkla Tiflis'te, Batum'da küçük çaplı. Gösterilerden uzak durun. Abhazya ve Güney Osetya'ya gidilmez.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "En ucuz yol otobüs veya 3-4 kişiyle araba.",
+    "Seyahat sağlık sigortası poliçesinin İngilizce çıktısını yanınıza alın, sınırda soruluyor.",
+    "Araçla girişte ruhsat sahibi değilseniz noter onaylı vekaletname gerekir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/otobus-bileti/ankara-batum/",
+    "https://www.obilet.com/otobus-bileti/batum-ankara",
+    "https://www.sigortam.net/gurcistana-arabayla-gitmek-icin-gerekli-evraklar",
+    "https://www.allianz.com.tr/tr_TR/seninle-guzel/vize-rehberi/gurcistan-seyahat-saglik-sigortasi-zorunlu-mu-sartlar-ve-fiyatlar.html",
+    "https://www.enuygun.com/ucak-bileti/ankara-batum-anka-busa/"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "tiflis",
+   "name": "Tiflis",
+   "country": "Gürcistan",
+   "countryCode": "GE",
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Ankara'dan AJet direkt uçuşla 2 saatten kısa, kimlikle girilen ucuz başkent. Eski şehir, şarap ve mutfak öne çıkar.",
+   "highlights": [
+    "Eski Tiflis ve Narikala Kalesi",
+    "Kükürt hamamları (Abanotubani)",
+    "Mtsheta günübirlik",
+    "Kaheti şarap turu (Signagi)",
+    "Kazbegi günübirlik turu"
+   ],
+   "lat": 41.72,
+   "lon": 44.79,
+   "airport": "TBS",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara ESB-Tiflis direkt, yaklaşık 1 sa 50 dk. Tek yön 3.600 TL'den başlıyor (Kasım 2026).",
+     "durationHours": 1.85,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 130,
+      "mid": 190,
+      "high": 280
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Tiflis veya AJet/THY.",
+     "durationHours": 2.3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 125,
+      "mid": 175,
+      "high": 250
+     },
+     "includesAnkaraTransfer": true
+    },
+    {
+     "mode": "araba",
+     "note": "Sarp-Batum üzerinden veya Ardahan Türkgözü/Aktaş kapıları üzerinden. Uzun yol, tek molayla zor.",
+     "durationHours": 17,
+     "distanceKmOneWay": 1400,
+     "currency": "TRY",
+     "extraCostsPerCar": 600,
+     "extraCostsNote": "Gürcistan zorunlu araç sigortası (TPL) 15 gün yaklaşık 30 GEL. Yeşil kart geçmez."
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 45,
+      "mid": 60,
+      "high": 85
+     },
+     "sadeceOda": {
+      "low": 30,
+      "mid": 45,
+      "high": 65
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Ibis Styles Tbilisi Center",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Moxy Tbilisi",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 50,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Astoria Tbilisi",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 18,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "kimlikle",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Yeni çipli kimlik kartı veya pasaportla vizesiz girilir. 1 Ocak 2026'dan beri en az 30.000 GEL teminatlı seyahat sağlık ve kaza sigortası zorunlu (kişi başı yaklaşık 10-15 EUR, sınırda kontrol ediliyor)."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ama kuru, şehir gezilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, bahar başlangıcı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, uzun günler."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak (33-35 derece)."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Bağbozumu, ideal hava."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sonbahar, şarap festivalleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve gri."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Soğuk, yılbaşı döneminde fiyat artar."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     7,
+     9,
+     13,
+     19,
+     24,
+     29,
+     32,
+     32,
+     27,
+     20,
+     13,
+     8
+    ],
+    "avgLowC": [
+     -1,
+     0,
+     4,
+     8,
+     13,
+     17,
+     20,
+     20,
+     16,
+     10,
+     5,
+     1
+    ],
+    "rainyDays": [
+     5,
+     6,
+     8,
+     10,
+     12,
+     10,
+     7,
+     6,
+     6,
+     7,
+     6,
+     5
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "28 Kasım 2024'ten beri Rustaveli Caddesi'ndeki parlamento önünde gece protestoları sürüyor, zaman zaman polisle çatışma çıkıyor. Turistler hedef değil ama gösteri alanlarından uzak durun. ABD seviyesi 1 (normal önlem); Abhazya ve Güney Osetya'ya gidilmez.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html",
+     "https://travel.gc.ca/destinations/georgia"
+    ]
+   },
+   "tips": [
+    "Zorunlu seyahat sigortasını Türkiye'den online alın, havalimanında soruluyor.",
+    "Protestolar genelde akşam Rustaveli'de; otel seçerken parlamento çevresi yerine Eski Şehir veya Vake düşünülebilir.",
+    "Kimlikle girenler Gürcistan'dan üçüncü ülkeye geçemez, pasaport gerekir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/tiflis-ankara-tbsa-anka/",
+    "https://www.enuygun.com/ucak-bileti/ankara-tiflis-anka-tbsa/",
+    "https://1tv.ge/lang/en/news/turkish-airline-ajet-launches-direct-ankara-tbilisi-flights/",
+    "https://www.sigortam.net/gurcistana-arabayla-gitmek-icin-gerekli-evraklar"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "gudauri",
+   "name": "Gudauri",
+   "country": "Gürcistan",
+   "countryCode": "GE",
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "Kafkasya'nın en bilinen kayak merkezi, Tiflis'ten 2 saat. Alplere göre konaklama ucuz, kimlikle gidilir; ancak 2026-27 sezonunda yabancılara skipass zamlandı.",
+   "highlights": [
+    "2.200-3.300 m arası pistler, uzun sezon",
+    "Freeride ve yamaç paraşütü",
+    "Kazbegi ve Gergeti Kilisesi günübirlik",
+    "Dönüşte Tiflis'te 1-2 gece"
+   ],
+   "lat": 42.48,
+   "lon": 44.48,
+   "airport": "TBS",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara-Tiflis direkt + Gudauri'ye paylaşımlı transfer/marşrutka (2-2,5 sa, fiyata gidiş-dönüş yaklaşık 25 EUR transfer dahil).",
+     "durationHours": 4.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 155,
+      "mid": 215,
+      "high": 305
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Tiflis + transfer (yaklaşık 25 EUR dahil).",
+     "durationHours": 5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 200,
+      "high": 275
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik, kış sezonu. Yeni Gudauri apart daireleri en ucuz seçenek. Fiyatlar tahmini.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 70,
+      "mid": 110,
+      "high": 170
+     },
+     "kahvalti": {
+      "low": 55,
+      "mid": 90,
+      "high": 140
+     },
+     "sadeceOda": {
+      "low": 40,
+      "mid": 70,
+      "high": 120
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Marco Polo Hotel Gudauri",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "çift kişilik, Şubat, tahmini"
+     },
+     {
+      "name": "Gudauri Inn",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 120,
+      "currency": "EUR",
+      "note": "çift kişilik, Şubat, tahmini"
+     },
+     {
+      "name": "Alpina Hotel Gudauri",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "çift kişilik, kış; Booking'de 155 USD civarı görüldü"
+     },
+     {
+      "name": "New Gudauri Atrium (apart)",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "stüdyo daire, Şubat, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 25,
+    "note": "Kayak merkezi fiyatları, günde 2 öğün"
+   },
+   "visa": {
+    "type": "kimlikle",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Yeni çipli kimlik kartı veya pasaportla vizesiz girilir. 1 Ocak 2026'dan beri en az 30.000 GEL teminatlı seyahat sağlık ve kaza sigortası zorunlu (kişi başı yaklaşık 10-15 EUR, sınırda kontrol ediliyor)."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kayak sezonu zirvesi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi kar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bol kar, güneşli günler."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sezon sonu (genelde Nisan ortasına kadar)."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Pistler kapalı, tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Doğa yürüyüşü, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin yayla havası, yürüyüş."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yürüyüş ve paraşüt."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sonbahar manzarası."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Ara sezon, tesisler kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Ara sezon, kar garantisi yok."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sezon açılışı (genelde Aralık ortası), yılbaşı pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     -3,
+     -2,
+     1,
+     6,
+     11,
+     15,
+     18,
+     18,
+     14,
+     9,
+     3,
+     -1
+    ],
+    "avgLowC": [
+     -10,
+     -10,
+     -6,
+     -1,
+     3,
+     7,
+     10,
+     10,
+     6,
+     1,
+     -4,
+     -8
+    ],
+    "rainyDays": [
+     10,
+     10,
+     12,
+     13,
+     15,
+     13,
+     10,
+     9,
+     8,
+     8,
+     8,
+     9
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Kayak bölgesi sakin, protestolar Tiflis merkezinde. Gürcistan Askeri Yolu kışın çığ ve kar nedeniyle kapanabilir. Aralık 2024'te bir tesiste jeneratör kaynaklı karbonmonoksit zehirlenmesi yaşandı; lisanslı otel tercih edin. Pist dışı kayakta çığ riski var.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "2026-27 sezonunda yabancılar için günlük skipass 120 GEL (yaklaşık 38 EUR), vatandaşlar için 90 GEL.",
+    "Kışın kendi aracınızla çıkmak yerine Tiflis'ten transfer tercih edin; kış lastiği ve zincir şart.",
+    "Zorunlu seyahat sigortasının kayak/kış sporlarını kapsadığından emin olun."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://sovanews.tv/en/2026/11/18/skiing-in-georgia-set-to-become-more-expensive/",
+    "https://www.booking.com/city/ge/gudauri.html",
+    "https://www.enuygun.com/ucak-bileti/ankara-tiflis-anka-tbsa/"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "baku",
+   "name": "Bakü",
+   "country": "Azerbaycan",
+   "countryCode": "AZ",
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Kimlikle girilen, dil sorunu olmayan Hazar kıyısı başkenti. Ankara'dan direkt uçuş var, şehir içi ulaşım ve yemek ucuz.",
+   "highlights": [
+    "İçerişehir ve Kız Kalesi",
+    "Alev Kuleleri ve Dağüstü Parkı",
+    "Haydar Aliyev Merkezi",
+    "Gobustan kaya resimleri ve çamur volkanları",
+    "Şeki veya Gebele uzatması"
+   ],
+   "lat": 40.41,
+   "lon": 49.87,
+   "airport": "GYD",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "Ankara ESB-Bakü direkt: AJet, AZAL (ve dönemsel Pegasus). Yaklaşık 2 sa 15 dk. Tek yön 4.850 TL'den.",
+     "durationHours": 2.3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 165,
+      "mid": 225,
+      "high": 320
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Bakü, AJet, AZAL, Buta.",
+     "durationHours": 3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 150,
+      "mid": 200,
+      "high": 290
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Formula 1 haftasında fiyatlar 2-3 katına çıkar. Fiyatlar tahmini.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 50,
+      "mid": 70,
+      "high": 110
+     },
+     "sadeceOda": {
+      "low": 35,
+      "mid": 50,
+      "high": 80
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Ibis Baku City",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Central Park Hotel Baku",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Holiday Inn Baku",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 85,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 20,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "kimlikle",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Türkiye'den direkt gidişte yeni çipli kimlik kartı veya pasaportla vizesiz, 90 güne kadar. Kimlikle girişte giriş-çıkış formu saklanmalı. 15 günden uzun kalışta kayıt gerekir. Kara sınırları yolcu girişine büyük ölçüde kapalı, havayolu kullanın."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve rüzgarlı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve rüzgarlı."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Nevruz dönemi, serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar, ideal."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, kuru."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak (33+)."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Formula 1 haftasında otel çok pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, yağış artar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve rüzgarlı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     7,
+     7,
+     10,
+     16,
+     22,
+     27,
+     31,
+     30,
+     26,
+     19,
+     13,
+     9
+    ],
+    "avgLowC": [
+     2,
+     2,
+     4,
+     9,
+     14,
+     19,
+     22,
+     22,
+     18,
+     13,
+     8,
+     4
+    ],
+    "rainyDays": [
+     6,
+     6,
+     6,
+     4,
+     3,
+     2,
+     1,
+     2,
+     3,
+     6,
+     7,
+     6
+    ],
+    "seaTempC": [
+     8,
+     7,
+     8,
+     11,
+     16,
+     21,
+     25,
+     26,
+     23,
+     18,
+     13,
+     10
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Bakü turistler için güvenli, suç oranı düşük. Ermenistan sınır hattı ve Karabağ çevresine gidilmemesi öneriliyor (mayın riski). Kara sınırları Covid döneminden beri yolcu girişine kısıtlı.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Formula 1 haftasından (2026'da Eylül sonu) kaçının, oteller çok pahalı.",
+    "Arabayla gitmek pratik değil: kara sınırından yolcu girişi kısıtlı.",
+    "Havalimanından merkeze Aeroexpress otobüsü çok ucuz."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/baku-ankara-baka-anka/",
+    "https://www.azal.az/az/flights-from-baku-to-ankara",
+    "https://www.allianz.com.tr/tr_TR/seninle-guzel/vize-rehberi/azerbaycan-vize-rehberi.html",
+    "https://oc-media.org/azerbaijan-extends-covid-land-border-closure-until-summer-2026"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "selanik-halkidiki",
+   "name": "Selanik + Halkidiki",
+   "country": "Yunanistan",
+   "countryCode": "GR",
+   "categories": [
+    "deniz",
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Arabayla en kolay ulaşılan Yunan tatili: Atatürk Evi ve Selanik şehir gezisi, ardından Halkidiki'nin turkuaz koyları. Schengen vizesi olanlar için arabayla 4 kişi çok ekonomik.",
+   "highlights": [
+    "Atatürk'ün doğduğu ev ve Beyaz Kule",
+    "Ladadika ve Ano Poli",
+    "Halkidiki Kassandra ve Sithonia plajları",
+    "Kavala ve Thassos adası yol üstünde",
+    "Meteora günübirlik"
+   ],
+   "lat": 40.64,
+   "lon": 22.94,
+   "airport": "SKG",
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-İstanbul-Tekirdağ-İpsala/Kipi sınır kapısı-Egnatia otoyolu. Halkidiki için +80-120 km. Yazın İpsala'da 2-5 saat kuyruk olabilir.",
+     "durationHours": 12,
+     "distanceKmOneWay": 1050,
+     "currency": "TRY",
+     "extraCostsPerCar": 6000,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Türkiye otoyol/köprü gidiş-dönüş yaklaşık 2.000 TL + Yunanistan Egnatia gişeleri gidiş-dönüş yaklaşık 25 EUR."
+    },
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-İstanbul-Selanik THY aktarmalı. Ankara'dan direkt yok.",
+     "durationHours": 4.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 220,
+      "mid": 300,
+      "high": 420
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. THY IST-Selanik veya Pegasus SAW-Selanik, 1 sa 20 dk.",
+     "durationHours": 2.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 140,
+      "mid": 190,
+      "high": 270
+     },
+     "includesAnkaraTransfer": true
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-İstanbul YHT/otobüs + İstanbul-Selanik otobüs (Metro, Alpar, Crazy Holidays; gece seferi, tek yön yaklaşık 50 EUR). Fiyat tahmini.",
+     "durationHours": 17,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 125,
+      "mid": 145,
+      "high": 170
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Selanik şehir otelleri kahvaltılı; yarım pansiyon ve her şey dahil Halkidiki tatil otelleri için (Mayıs-Ekim). Fiyatlar tahmini.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 110,
+      "mid": 170,
+      "high": 260
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 80,
+      "mid": 120,
+      "high": 190
+     },
+     "kahvalti": {
+      "low": 60,
+      "mid": 90,
+      "high": 150
+     },
+     "sadeceOda": {
+      "low": 45,
+      "mid": 70,
+      "high": 120
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Astoria Hotel Thessaloniki",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Capsis Hotel Thessaloniki",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 90,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Lagomandra Hotel & Spa (Sithonia)",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 150,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Blue Dolphin Hotel (Metamorfosi)",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 130,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 30,
+    "note": "Taverna, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 120,
+    "currency": "EUR",
+    "note": "Schengen vizesi şart. Harç 90 EUR (6-12 yaş 45 EUR, 0-6 ücretsiz) + aracı kurum hizmet bedeli yaklaşık 30 EUR (Yunanistan için Kosmos). Seyahat sağlık sigortası ayrıca gerekir. Sınırda EES biyometrik kayıt yapılır."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, sadece şehir gezisi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, şehir gezisi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Şehir için ideal, deniz soğuk."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ilık, plajlar açılır."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sezonu, fiyat henüz makul."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve kalabalık, en pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En kalabalık ve pahalı ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sıcak, kalabalık azalır. En iyi dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık, tatil otelleri kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yağışlı, Halkidiki tesisleri kapalı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, sadece şehir gezisi."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     9,
+     11,
+     14,
+     19,
+     25,
+     30,
+     32,
+     32,
+     28,
+     21,
+     15,
+     11
+    ],
+    "avgLowC": [
+     2,
+     3,
+     5,
+     8,
+     13,
+     17,
+     20,
+     20,
+     16,
+     12,
+     7,
+     3
+    ],
+    "rainyDays": [
+     7,
+     7,
+     8,
+     7,
+     7,
+     5,
+     4,
+     3,
+     4,
+     6,
+     8,
+     8
+    ],
+    "seaTempC": [
+     13,
+     13,
+     13,
+     15,
+     19,
+     23,
+     25,
+     26,
+     24,
+     20,
+     17,
+     14
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Genel olarak güvenli. Yazın orman yangınları ve sıcak dalgaları olabilir, Selanik merkezde yankesiciliğe dikkat. Türk plakalı araçlar için özel bir uyarı yok.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/greece",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/greece-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "En ucuzu 3-4 kişi arabayla gitmek; yeşil kartı Türkiye'den önceden alın.",
+    "Haziran ve Eylül, Temmuz-Ağustos'a göre %30-40 ucuz.",
+    "Daha kısa yol isteyenler için Kavala + Thassos (Ankara'dan yaklaşık 890 km, Keramoti feribotu araç gidiş-dönüş 50-60 EUR) iyi alternatif."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://teklifimgelsin.com/sigorta/blog/yesil-sigorta-fiyatlari",
+    "https://www.vintrica.com/tr/e-vinyet/yunanistan/",
+    "https://www.enuygun.com/bilgi/schengen-vize-ucretleri/",
+    "https://www.eeas.europa.eu/sites/default/files/2025/documents/Schengen_Broshur_A4_TR.pdf",
+    "https://www.vizemerkezi.com/yunanistan/vize-islemleri/yunanistan-vize-ucreti/amp"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "bansko",
+   "name": "Bansko",
+   "country": "Bulgaristan",
+   "countryCode": "BG",
+   "categories": [
+    "kis",
+    "doga"
+   ],
+   "summary": "Balkanların fiyat/performans kayak merkezi. Arabayla gidilebilir, yarım pansiyon oteller ve skipass Alplerin yarı fiyatına; ancak Schengen vizesi gerekir.",
+   "highlights": [
+    "75 km pist, modern liftler",
+    "Eski kasaba ve mehana restoranları",
+    "Termal havuzlar (Banya, Dobrinishte)",
+    "Yazın Pirin Milli Parkı yürüyüşleri",
+    "Rila Manastırı günübirlik"
+   ],
+   "lat": 41.84,
+   "lon": 23.49,
+   "airport": "SOF",
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-İstanbul-Edirne Kapıkule-Plovdiv-Bansko. Kışın kış lastiği zorunlu, son 100 km dağ yolu.",
+     "durationHours": 13,
+     "distanceKmOneWay": 1020,
+     "currency": "TRY",
+     "extraCostsPerCar": 5400,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Bulgaristan haftalık e-vinyet 10 EUR + Türkiye otoyol/köprü gidiş-dönüş yaklaşık 2.200 TL."
+    },
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-İstanbul-Sofya (THY) + Sofya-Bansko otobüs/transfer 2,5-3 sa (fiyata gidiş-dönüş yaklaşık 25 EUR transfer dahil).",
+     "durationHours": 7.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 225,
+      "mid": 295,
+      "high": 405
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. THY IST-Sofya veya Pegasus SAW-Sofya + Bansko transferi (yaklaşık 25 EUR dahil).",
+     "durationHours": 6,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 135,
+      "mid": 185,
+      "high": 255
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Yüksek sezon kış (Aralık sonu-Mart). Fiyatlar tahmini.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 80,
+      "mid": 110,
+      "high": 170
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 60,
+      "mid": 85,
+      "high": 140
+     },
+     "kahvalti": {
+      "low": 45,
+      "mid": 70,
+      "high": 115
+     },
+     "sadeceOda": {
+      "low": 35,
+      "mid": 55,
+      "high": 95
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Lion Bansko",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 120,
+      "currency": "EUR",
+      "note": "çift kişilik, Şubat, tahmini"
+     },
+     {
+      "name": "Grand Hotel Bansko",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 110,
+      "currency": "EUR",
+      "note": "çift kişilik, Şubat, tahmini"
+     },
+     {
+      "name": "MPM Hotel Sport",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 140,
+      "currency": "EUR",
+      "note": "gondola yanında, Şubat, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Mehana restoranları, günde 2 öğün"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 120,
+    "currency": "EUR",
+    "note": "Schengen vizesi şart. Harç 90 EUR (6-12 yaş 45 EUR, 0-6 ücretsiz) + aracı kurum hizmet bedeli yaklaşık 30 EUR (Bulgaristan için VFS Global). Seyahat sağlık sigortası ayrıca gerekir. Sınırda EES biyometrik kayıt yapılır."
+   },
+   "months": [
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kayak sezonu zirvesi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En iyi kar, yarıyıl tatilinde kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Güneşli kayak, fiyat düşer."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sezon sonu (Nisan ortasına kadar)."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ara sezon, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Yürüyüş başlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Serin dağ havası, yürüyüş, oteller ucuz."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Yürüyüş, caz festivali."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sonbahar, sakin."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ara sezon."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Ara sezon, kar yok, liftler kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sezon açılışı, yılbaşı en pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     3,
+     5,
+     9,
+     14,
+     19,
+     23,
+     26,
+     26,
+     22,
+     16,
+     9,
+     4
+    ],
+    "avgLowC": [
+     -5,
+     -4,
+     -1,
+     3,
+     7,
+     10,
+     12,
+     12,
+     9,
+     5,
+     0,
+     -4
+    ],
+    "rainyDays": [
+     9,
+     9,
+     10,
+     11,
+     13,
+     10,
+     7,
+     6,
+     6,
+     7,
+     9,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli. Bulgaristan 2024'te Schengen'e, 1 Ocak 2026'da euroya geçti. Kışın dağ yollarında buzlanma ve pist dışında çığ riskine dikkat.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/bulgaria",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Türkiye çıkışlı otobüslü Bansko turları (İstanbul kalkışlı) vize dahil değildir ama çoğu zaman en ucuz pakettir.",
+    "Sabah gondol kuyruğu uzun; gondola yakın otel veya erken çıkış zaman kazandırır.",
+    "Vinyeti sınırdan önce bgtoll.bg üzerinden alın."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.novinite.com/articles/239864/Bulgaria+Raises+Vignette+Prices+By+30+From+August+1",
+    "https://nakordoni.eu/md/tr/news/2026-08-01/bolhariia-onovyla-taryfy-na-elektronni-vinietky-dlia-lehkovykh-avto-z-1-serpnia-2026-roku",
+    "https://booking.com/city/bg/bansko.html",
+    "https://teklifimgelsin.com/sigorta/blog/yesil-sigorta-fiyatlari"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "sofya-plovdiv",
+   "name": "Sofya + Plovdiv",
+   "country": "Bulgaristan",
+   "countryCode": "BG",
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Araba, otobüs veya trenle gidilebilen en yakın AB şehir rotası. Yeme içme ve otel Batı Avrupa'ya göre ucuz; Schengen vizesi gerekir.",
+   "highlights": [
+    "Aleksandr Nevski Katedrali ve Vitoşa Bulvarı",
+    "Plovdiv Eski Şehir ve Roma tiyatrosu",
+    "Rila Manastırı günübirlik",
+    "Vitoşa Dağı",
+    "Kapana sanat mahallesi"
+   ],
+   "lat": 42.7,
+   "lon": 23.32,
+   "airport": "SOF",
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-İstanbul-Edirne Kapıkule-Plovdiv (860 km)-Sofya. Kapıkule'de yaz ve bayramlarda uzun kuyruk.",
+     "durationHours": 12,
+     "distanceKmOneWay": 1010,
+     "currency": "TRY",
+     "extraCostsPerCar": 5400,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Bulgaristan haftalık e-vinyet 10 EUR + Türkiye otoyol/köprü gidiş-dönüş yaklaşık 2.200 TL."
+    },
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-İstanbul-Sofya THY aktarmalı. Ankara'dan direkt yok.",
+     "durationHours": 4.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 200,
+      "mid": 270,
+      "high": 380
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. THY IST-Sofya veya Pegasus SAW-Sofya, 1 sa 20 dk.",
+     "durationHours": 2.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 110,
+      "mid": 160,
+      "high": 230
+     },
+     "includesAnkaraTransfer": true
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-İstanbul YHT + İstanbul-Sofya otobüs (Metro, Huntur, Arda Tur; 8-9 sa) veya Halkalı çıkışlı Sofya Ekspresi gece treni (kuşetli). Fiyat tahmini.",
+     "durationHours": 15,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 95,
+      "mid": 110,
+      "high": 135
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 55,
+      "mid": 70,
+      "high": 95
+     },
+     "sadeceOda": {
+      "low": 40,
+      "mid": 55,
+      "high": 80
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Rosslyn Central Park Hotel Sofia",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Lion Sofia",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Ramada by Wyndham Plovdiv Trimontium",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 120,
+    "currency": "EUR",
+    "note": "Schengen vizesi şart. Harç 90 EUR (6-12 yaş 45 EUR, 0-6 ücretsiz) + aracı kurum hizmet bedeli yaklaşık 30 EUR (Bulgaristan için VFS Global). Seyahat sağlık sigortası ayrıca gerekir. Sınırda EES biyometrik kayıt yapılır."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk ve karlı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "En güzel dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, festivaller."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ama bunaltmaz."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "İdeal hava."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve gri."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Soğuk, Noel pazarları."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     4,
+     6,
+     11,
+     16,
+     21,
+     25,
+     28,
+     28,
+     23,
+     17,
+     10,
+     4
+    ],
+    "avgLowC": [
+     -4,
+     -2,
+     1,
+     5,
+     10,
+     13,
+     15,
+     15,
+     11,
+     7,
+     2,
+     -2
+    ],
+    "rainyDays": [
+     10,
+     9,
+     10,
+     11,
+     13,
+     11,
+     8,
+     6,
+     6,
+     7,
+     9,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli. Kalabalık yerlerde yankesicilik ve taksi fazla ücret vakaları dışında özel risk yok. Bulgaristan 1 Ocak 2026'dan beri euro kullanıyor.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/bulgaria",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Schengen vizeniz varsa en ucuz yol otobüs/tren veya 3-4 kişi araba.",
+    "Sofya 2-3 gece, Plovdiv 2 gece iyi bölünür; arası 1,5 saat.",
+    "Vinyeti online alın, vinyetsiz ceza 46,50 EUR."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.novinite.com/articles/239864/Bulgaria+Raises+Vignette+Prices+By+30+From+August+1",
+    "https://www.vintrica.com/tr/e-vinyet/bulgaristan/",
+    "https://www.sigortam.net/bulgaristan-vize-istiyor-mu-basvurusu-ve-ucreti",
+    "https://teklifimgelsin.com/sigorta/blog/yesil-sigorta-fiyatlari"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "sunny-beach",
+   "name": "Sunny Beach + Nesebar (Bulgaristan Karadeniz kıyısı)",
+   "country": "Bulgaristan",
+   "countryCode": "BG",
+   "categories": [
+    "deniz"
+   ],
+   "summary": "Ankara'dan arabayla 800 km: Avrupa'nın en ucuz her şey dahil sahillerinden biri. Kumsal geniş, deniz sığ; ailece her şey dahil tatil Türkiye Ege/Akdeniz fiyatlarının altında. Schengen vizesi gerekir.",
+   "highlights": [
+    "8 km kumsal, sığ deniz",
+    "UNESCO listesindeki Eski Nesebar",
+    "Aquapark ve çocuklu ailelere uygun oteller",
+    "Sozopol ve Burgas günübirlik",
+    "Varna ve Altın Kumlar alternatifi"
+   ],
+   "lat": 42.69,
+   "lon": 27.71,
+   "airport": "BOJ",
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-İstanbul-Kırklareli Dereköy/Malko Tarnovo sınır kapısı-Burgas-Sunny Beach. Varna için +100 km.",
+     "durationHours": 10.5,
+     "distanceKmOneWay": 800,
+     "currency": "TRY",
+     "extraCostsPerCar": 5200,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Bulgaristan haftalık e-vinyet 10 EUR + Türkiye otoyol/köprü gidiş-dönüş yaklaşık 2.000 TL."
+    },
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-İstanbul-Varna THY aktarmalı + Varna-Sunny Beach otobüs 1,5-2 sa. Burgas'a Türkiye'den düzenli tarifeli uçuş sınırlı.",
+     "durationHours": 6.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 230,
+      "mid": 310,
+      "high": 430
+     }
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-İstanbul YHT/otobüs + İstanbul-Burgas otobüs (Metro, Nişikli, Huntur; 6-7 sa) + Burgas-Sunny Beach 40 dk. Fiyat tahmini.",
+     "durationHours": 14,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 90,
+      "mid": 105,
+      "high": 130
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Sezon Mayıs sonu-Eylül sonu; kışın otellerin çoğu kapalı. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 60,
+      "mid": 95,
+      "high": 150
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 45,
+      "mid": 70,
+      "high": 110
+     },
+     "kahvalti": {
+      "low": 35,
+      "mid": 55,
+      "high": 90
+     },
+     "sadeceOda": {
+      "low": 28,
+      "mid": 45,
+      "high": 75
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "DIT Evrika Beach Club Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 120,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Kuban",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 100,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "MPM Hotel Kalina Garden",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 95,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Her şey dahil almayanlar için, günde 2 öğün"
+   },
+   "visa": {
+    "type": "schengen",
+    "costPerPerson": 120,
+    "currency": "EUR",
+    "note": "Schengen vizesi şart. Harç 90 EUR (6-12 yaş 45 EUR, 0-6 ücretsiz) + aracı kurum hizmet bedeli yaklaşık 30 EUR (Bulgaristan için VFS Global). Seyahat sağlık sigortası ayrıca gerekir. Sınırda EES biyometrik kayıt yapılır."
+   },
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı, soğuk."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesislerin çoğu kapalı, deniz soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sezon açılır, deniz serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ısınır, fiyat makul."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yüksek sezon, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En sıcak deniz, en pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sıcak, sakin ve ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapanır."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Tesisler kapalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     6,
+     8,
+     11,
+     16,
+     21,
+     26,
+     29,
+     29,
+     25,
+     19,
+     13,
+     8
+    ],
+    "avgLowC": [
+     -1,
+     0,
+     3,
+     7,
+     12,
+     16,
+     18,
+     18,
+     14,
+     10,
+     5,
+     1
+    ],
+    "rainyDays": [
+     8,
+     7,
+     7,
+     7,
+     8,
+     7,
+     5,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "seaTempC": [
+     7,
+     6,
+     7,
+     10,
+     16,
+     21,
+     24,
+     25,
+     22,
+     18,
+     13,
+     9
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Güvenli. Sunny Beach gece hayatı bölgesinde yankesicilik, sahte taksi ve döviz bürosu dolandırıcılığına dikkat. Aileler için Nesebar, Sveti Vlas, Obzor daha sakin.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/bulgaria",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Dereköy kapısı Kapıkule'ye göre çok daha sakin ve Burgas'a en kısa yol.",
+    "Sakin aile tatili için Sunny Beach merkezi yerine Nesebar, Sveti Vlas veya Obzor otellerine bakın.",
+    "Haziran ilk yarı ve Eylül'de her şey dahil fiyatları Temmuz-Ağustos'un %30-40 altında."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.hotelscombined.co.uk/Place/Sunny-Beach-4-Star-Hotels.4sr.87151.ksp",
+    "https://www.priceline.com/hotel-deals/en-us/P5000496142/hotels-in-sunny-beach.ssp",
+    "https://www.novinite.com/articles/239864/Bulgaria+Raises+Vignette+Prices+By+30+From+August+1",
+    "https://teklifimgelsin.com/sigorta/blog/yesil-sigorta-fiyatlari"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "saraybosna-mostar",
+   "name": "Saraybosna + Mostar",
+   "country": "Bosna Hersek",
+   "countryCode": "BA",
+   "categories": [
+    "sehir",
+    "kultur",
+    "doga"
+   ],
+   "summary": "Vizesiz, Ankara'dan AJet direkt uçuşla gidilen Balkan klasiği. Osmanlı çarşısı, uygun fiyatlı yemek ve Mostar-Blagaj-Počitelj hattı.",
+   "highlights": [
+    "Başçarşı ve Sebil",
+    "Mostar Köprüsü",
+    "Blagaj Tekkesi ve Počitelj",
+    "Konjic ve Neretva vadisi",
+    "Kışın Jahorina/Bjelašnica kayak"
+   ],
+   "lat": 43.86,
+   "lon": 18.41,
+   "airport": "SJJ",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara ESB-Saraybosna direkt, haftada 2 sefer (Temmuz 2026'dan beri), 2 sa 10 dk. Tek yön 4.600 TL'den.",
+     "durationHours": 2.2,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 165,
+      "mid": 220,
+      "high": 320
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus/AJet SAW-Saraybosna veya THY IST-Saraybosna.",
+     "durationHours": 3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 130,
+      "mid": 180,
+      "high": 260
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 50,
+      "mid": 65,
+      "high": 90
+     },
+     "sadeceOda": {
+      "low": 35,
+      "mid": 50,
+      "high": 70
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel President Sarajevo",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 85,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Old Sarajevo",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 60,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Hotel Kriva Ćuprija (Mostar)",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 20,
+    "note": "Ćevapi, börek, orta düzey; günde 2 öğün"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla vizesiz, 180 günde 90 gün. Kimlikle giriş konusunda kaynaklar çelişkili; pasaportla gidin."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Soğuk ve karlı, kayak için iyi."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Kayak sezonu."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ilık, uzun günler."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Saraybosna ılık, Mostar çok sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Film festivali, kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "İdeal hava."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar renkleri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve sisli."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, kışın hava kirliliği olabilir."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     4,
+     6,
+     11,
+     16,
+     21,
+     25,
+     27,
+     28,
+     23,
+     17,
+     10,
+     4
+    ],
+    "avgLowC": [
+     -4,
+     -3,
+     1,
+     5,
+     9,
+     12,
+     14,
+     14,
+     10,
+     6,
+     2,
+     -2
+    ],
+    "rainyDays": [
+     10,
+     10,
+     10,
+     11,
+     11,
+     10,
+     8,
+     7,
+     8,
+     8,
+     10,
+     11
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Turistler için güvenli. İşaretli yol ve patikaların dışında savaştan kalma mayın riski sürüyor, doğa yürüyüşünde rehbersiz arazi dışına çıkmayın. Sırp Cumhuriyeti kaynaklı siyasi gerginlik turisti etkilemiyor.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bosnia-and-herzegovina-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Direkt uçuş haftada 2 gün; tarihleri seferlere göre ayarlayın yoksa İstanbul çıkışlı bakın.",
+    "Saraybosna 3 gece + Mostar 2 gece; arası otobüs/trenle 2,5 saat.",
+    "Bosna markı (BAM) euroya sabit (1 EUR = 1,96 BAM)."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.ucuzabilet.com/ankara-saraybosna-ucak-bileti",
+    "https://www.enuygun.com/ucak-bileti/saraybosna-ankara-sjja-anka/",
+    "https://sabah.com.tr/ekonomi/ajetin-ankara-st-petersburg-ucusu-basladi-7615720"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "belgrad",
+   "name": "Belgrad",
+   "country": "Sırbistan",
+   "countryCode": "RS",
+   "categories": [
+    "sehir",
+    "kultur"
+   ],
+   "summary": "Vizesiz, canlı gece hayatı ve uygun fiyatlı yeme içmesiyle Tuna kıyısı başkenti. Novi Sad günübirliği ile birleştirilir.",
+   "highlights": [
+    "Kalemegdan Kalesi",
+    "Knez Mihailova ve Skadarlija",
+    "Aziz Sava Katedrali",
+    "Zemun sahili",
+    "Novi Sad ve Petrovaradin günübirlik (trenle 35 dk)"
+   ],
+   "lat": 44.79,
+   "lon": 20.45,
+   "airport": "BEG",
+   "transport": [
+    {
+     "mode": "aktarmali",
+     "note": "Ankara-İstanbul-Belgrad (THY veya Pegasus). Ankara'dan direkt doğrulanamadı.",
+     "durationHours": 4.5,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 190,
+      "mid": 260,
+      "high": 370
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Belgrad, Air Serbia veya THY IST-Belgrad, 1 sa 45 dk.",
+     "durationHours": 3,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 125,
+      "mid": 175,
+      "high": 255
+     },
+     "includesAnkaraTransfer": true
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Kapıkule-Sofya-Niş-Belgrad. DİKKAT: Bulgaristan transit için Schengen vizesi şart. Sadece vizesi olanlar için.",
+     "durationHours": 17,
+     "distanceKmOneWay": 1400,
+     "currency": "TRY",
+     "extraCostsPerCar": 6700,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Bulgaristan vinyet 10 EUR + Sırbistan otoyol gişeleri gidiş-dönüş yaklaşık 20 EUR + Türkiye otoyol/köprü yaklaşık 2.200 TL.",
+     "requiresSchengen": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 55,
+      "mid": 70,
+      "high": 100
+     },
+     "sadeceOda": {
+      "low": 40,
+      "mid": 55,
+      "high": 80
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Moskva",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 100,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Mark Hotel Belgrade",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 80,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     },
+     {
+      "name": "Ibis Styles Belgrade",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik, Mayıs, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Kafana ve orta düzey restoran, günde 2 öğün"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla vizesiz, 180 günde 90 gün. Bazı kaynaklar kimlikle girişin başladığını yazıyor; teyit edilemedi, pasaportla gidin."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En güzel dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, nehir kenarı canlı."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Çok sıcak olabilir (35+)."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "İdeal."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gri ve serin."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Soğuk, yılbaşı kutlamaları ünlü."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     5,
+     7,
+     13,
+     18,
+     23,
+     27,
+     29,
+     30,
+     24,
+     18,
+     11,
+     6
+    ],
+    "avgLowC": [
+     -1,
+     0,
+     4,
+     8,
+     13,
+     16,
+     18,
+     18,
+     14,
+     9,
+     5,
+     1
+    ],
+    "rainyDays": [
+     8,
+     7,
+     8,
+     9,
+     10,
+     9,
+     7,
+     6,
+     7,
+     6,
+     8,
+     9
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "dikkat",
+    "summary": "Kasım 2024 Novi Sad tren garı faciasından beri hükümet karşıtı kitlesel protestolar ve yol kapatmalar sürüyor; 2026 seçim süreci gerginliği artırdı. Turistler hedef değil ama gösterilerden uzak durun, ulaşım aksayabilir. ABD seviyesi 2 (artırılmış dikkat). Kosova sınır bölgesinden kaçının.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security",
+     "https://travel.state.gov/en/international-travel/travel-advisories/serbia.html",
+     "https://www.smartraveller.gov.au/destinations/serbia",
+     "https://travel.gc.ca/destinations/serbia"
+    ]
+   },
+   "tips": [
+    "Gösteri günlerinde merkezde trafik ve toplu taşıma kesilebilir; yerel haberleri takip edin.",
+    "Yabancılar 24 saat içinde polise kayıt edilmeli; oteller otomatik yapar, evde kalıyorsanız ev sahibinden isteyin.",
+    "İstanbul çıkışlı biletler Ankara aktarmalıdan belirgin ucuz."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.flypgs.com/kampanyali-ucak-biletleri/ucuran-agustosa-ozel-balkanlar-50-varan-indirimli",
+    "https://www.isbank.com.tr/blog/vizesiz-seyahat-edilebilen-balkan-ulkeleri-rehberi",
+    "https://teklifimgelsin.com/sigorta/blog/yesil-sigorta-fiyatlari"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "uskup-ohrid",
+   "name": "Üsküp + Ohrid",
+   "country": "Kuzey Makedonya",
+   "countryCode": "MK",
+   "categories": [
+    "sehir",
+    "kultur",
+    "doga"
+   ],
+   "summary": "Balkanların en ucuz vizesiz rotalarından. Üsküp Türk Çarşısı ve Ohrid Gölü kıyısında sakin, ucuz bir yaz tatili.",
+   "highlights": [
+    "Üsküp Türk Çarşısı ve Taş Köprü",
+    "Matka Kanyonu",
+    "Ohrid Gölü ve eski şehir (UNESCO)",
+    "Sveti Naum Manastırı",
+    "Kalkandelen Alaca Camii"
+   ],
+   "lat": 41.5,
+   "lon": 21.2,
+   "airport": "SKP",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara ESB-Üsküp direkt, haftada 2 sefer (Temmuz 2026'dan beri), yaklaşık 1 sa 50 dk. Tek yön 4.500 TL'den.",
+     "durationHours": 1.9,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 160,
+      "mid": 210,
+      "high": 300
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Üsküp veya THY IST-Üsküp, 1 sa 30 dk.",
+     "durationHours": 2.7,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 115,
+      "mid": 160,
+      "high": 235
+     },
+     "includesAnkaraTransfer": true
+    },
+    {
+     "mode": "araba",
+     "note": "Ankara-Kapıkule-Sofya-Köstendil-Üsküp. DİKKAT: Bulgaristan (veya Yunanistan) transit için Schengen vizesi şart. Ohrid +170 km.",
+     "durationHours": 15,
+     "distanceKmOneWay": 1250,
+     "currency": "TRY",
+     "extraCostsPerCar": 5900,
+     "extraCostsNote": "Yeşil kart 15 gün 47 EUR (yaklaşık 2.600 TL) + Bulgaristan vinyet 10 EUR + K. Makedonya gişeleri yaklaşık 10 EUR + Türkiye otoyol/köprü yaklaşık 2.200 TL.",
+     "requiresSchengen": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Ohrid'de Temmuz-Ağustos yüksek sezon. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 40,
+      "mid": 55,
+      "high": 80
+     },
+     "sadeceOda": {
+      "low": 30,
+      "mid": 40,
+      "high": 65
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Arka (Üsküp)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Solun & Spa (Üsküp)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 75,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Tino (Ohrid)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 16,
+    "note": "Orta düzey, günde 2 öğün dışarıda"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla vizesiz, 90 güne kadar."
+   },
+   "months": [
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk, kışın Üsküp'te hava kirliliği."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Bahar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "İdeal gezi havası."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Ohrid'de göl sezonu başlar."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Göle girilir, Üsküp çok sıcak."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Ohrid en kalabalık dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Göl hâlâ ılık, sakin."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Sonbahar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin ve gri."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Soğuk."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     5,
+     9,
+     14,
+     19,
+     24,
+     29,
+     32,
+     32,
+     27,
+     20,
+     12,
+     6
+    ],
+    "avgLowC": [
+     -3,
+     -1,
+     3,
+     6,
+     11,
+     14,
+     17,
+     17,
+     13,
+     8,
+     3,
+     -1
+    ],
+    "rainyDays": [
+     9,
+     8,
+     9,
+     10,
+     11,
+     8,
+     6,
+     5,
+     6,
+     7,
+     9,
+     10
+    ],
+    "seaTempC": null
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Turistler için güvenli, Türklere karşı sıcak bir ülke. Mart 2025 Koçani gece kulübü yangını sonrası protestolar yatıştı. Kışın Üsküp'te hava kirliliği yüksek olabilir.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/north-macedonia",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/north-macedonia-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Üsküp 2 gece + Ohrid 3-4 gece; arası otobüsle 3 saat.",
+    "Yazın Ohrid, kışın sadece Üsküp mantıklı.",
+    "Makedon denarı kullanılır, kartla ödeme yaygın."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.enuygun.com/ucak-bileti/ankara-uskup-anka-skpa/",
+    "https://www.enuygun.com/ucak-bileti/uskup-ankara-skpa-anka/",
+    "https://sabah.com.tr/ekonomi/ajetin-ankara-st-petersburg-ucusu-basladi-7615720",
+    "https://www.isbank.com.tr/blog/vizesiz-seyahat-edilebilen-balkan-ulkeleri-rehberi"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "arnavutluk-rivierasi",
+   "name": "Arnavutluk Rivierası (Saranda, Ksamil, Vlora)",
+   "country": "Arnavutluk",
+   "countryCode": "AL",
+   "categories": [
+    "deniz",
+    "doga",
+    "kultur"
+   ],
+   "summary": "Vizesiz gidilen İyon Denizi kıyısı: Yunan adaları manzarası, yarı fiyatına. Ankara'dan Tiran'a AJet direkt uçuş var.",
+   "highlights": [
+    "Ksamil adacıkları ve turkuaz deniz",
+    "Butrint antik kenti (UNESCO)",
+    "Mavi Göz (Syri i Kaltër)",
+    "Llogara Geçidi ve Dhërmi, Himara plajları",
+    "Ergiri (Gjirokastër) taş şehir"
+   ],
+   "lat": 39.87,
+   "lon": 20.0,
+   "airport": "TIA",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet Ankara ESB-Tiran direkt, haftada 2 sefer (Mart 2026'dan beri), yaklaşık 2 sa. Tiran'dan Vlora 2,5 sa, Saranda 4,5-5 sa otobüs (fiyata gidiş-dönüş yaklaşık 30 EUR otobüs dahil).",
+     "durationHours": 7,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 180,
+      "mid": 240,
+      "high": 330
+     }
+    },
+    {
+     "mode": "istanbul-cikisli",
+     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus/AJet SAW-Tiran veya THY IST-Tiran + Saranda otobüsü (yaklaşık 30 EUR dahil).",
+     "durationHours": 8,
+     "currency": "EUR",
+     "pricePerAdult": {
+      "low": 145,
+      "mid": 195,
+      "high": 275
+     },
+     "includesAnkaraTransfer": true
+    }
+   ],
+   "lodging": {
+    "currency": "EUR",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Temmuz-Ağustos'ta Ksamil fiyatları sert yükselir. Her şey dahil yaygın değil. Fiyatlar tahmini aralıktır.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 35,
+      "mid": 60,
+      "high": 110
+     },
+     "sadeceOda": {
+      "low": 28,
+      "mid": 50,
+      "high": 95
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Hotel Brilant Saranda",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 70,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Mediterrane (Saranda)",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 55,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     },
+     {
+      "name": "Hotel Partner (Vlora)",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 65,
+      "currency": "EUR",
+      "note": "çift kişilik, Haziran, tahmini"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "EUR",
+    "amount": 22,
+    "note": "Deniz ürünleri dahil orta düzey, günde 2 öğün"
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "EUR",
+    "note": "Pasaportla vizesiz, 90 güne kadar. Yeni çipli kimlik kartıyla giriş de bildiriliyor; garanti için pasaport taşıyın."
+   },
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı, sahil tesisleri kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı, tesisler kapalı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Serin, tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık, deniz soğuk."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Güneşli, sakin, deniz serin."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sezonu, fiyat makul. En iyi dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Kalabalık ve pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "En kalabalık ay, Ksamil çok dolu."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz sıcak, kalabalık yok. En iyi dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık, yağış başlar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Çok yağışlı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı, tesisler kapalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     14,
+     14,
+     16,
+     19,
+     24,
+     28,
+     31,
+     31,
+     28,
+     23,
+     18,
+     15
+    ],
+    "avgLowC": [
+     6,
+     6,
+     8,
+     10,
+     14,
+     18,
+     20,
+     20,
+     17,
+     14,
+     10,
+     7
+    ],
+    "rainyDays": [
+     12,
+     11,
+     10,
+     9,
+     6,
+     3,
+     2,
+     2,
+     5,
+     9,
+     13,
+     14
+    ],
+    "seaTempC": [
+     15,
+     14,
+     15,
+     16,
+     19,
+     23,
+     25,
+     26,
+     24,
+     21,
+     18,
+     16
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Turistler için güvenli. En büyük risk trafik: dar kıyı yolları ve agresif sürüş. Yazın Ksamil'de şezlong fiyatlarını önceden sorun.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/albania",
+     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/albania-travel-advisory.html"
+    ]
+   },
+   "tips": [
+    "Transferi kısaltmak için Vlora (Tiran'dan 2,5 sa) seçin; Saranda/Ksamil daha güzel ama uzak.",
+    "Haziran ve Eylül, Temmuz-Ağustos'un neredeyse yarı fiyatı.",
+    "Nakit (lek veya euro) taşıyın, küçük işletmelerde kart geçmeyebilir."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.yenisafak.com/ajet-tiran-seferleri-basladi-mi-istanbul-ve-ankaradan-ankara-tiran-seferleri-hangi-gun-h-4803302",
+    "https://www.flightconnections.com/flights-from-esb-to-tia",
+    "https://www.flypgs.com/kampanyali-ucak-biletleri/ucuran-agustosa-ozel-balkanlar-50-varan-indirimli",
+    "https://www.isbank.com.tr/blog/vizesiz-seyahat-edilebilen-balkan-ulkeleri-rehberi"
+   ],
+   "domestic": false,
+   "exitFeeApplies": true,
+   "updatedOn": "2026-12-19"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "Karadağ (Budva, Kotor)",
+   "reason": "Güvenlik sorunu yok ama vizesiz giriş bitti: Ekim 2025'te askıya alındı, 1 Kasım 2026'dan itibaren umuma mahsus (bordo) pasaport sahibi Türk vatandaşlarına vize zorunlu. Uygun fiyatlı ve kolay tatil ölçütünü artık karşılamıyor; başvuru usulü netleşince yeniden değerlendirilebilir.",
+   "checkedOn": "2026-12-19",
+   "sources": [
+    "https://ntv.com.tr/dunya/karadaga-gidecekler-dikkat-vizesiz-seyahat-donemi-bitiyor-1743697",
+    "https://tr.euronews.com/2026/09/26/karadag-ab-uyelik-sureci-kapsaminda-turk-vatandaslarina-1-kasimdan-itibaren-vize-uygulayac",
+    "https://www.flypgs.com/basin-odasi/duyurular/karadaga-vizesiz-seyahat-askiya-alinmistir"
+   ]
+  }
+ ]
+}

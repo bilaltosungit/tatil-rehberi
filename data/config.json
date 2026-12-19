@@ -1,0 +1,28 @@
+{
+  "origin": {
+    "id": "ankara",
+    "name": "Ankara",
+    "airport": "ESB"
+  },
+  "defaults": {
+    "adults": 3,
+    "children": 0,
+    "nights": 6,
+    "hasSchengen": true
+  },
+  "fallbackRates": {
+    "date": "2026-12-18",
+    "EUR": 55.04,
+    "USD": 51.42
+  },
+  "car": {
+    "fuelPricePerLiterTRY": 60,
+    "consumptionLPer100Km": 7,
+    "seats": 5
+  },
+  "exitFeePerPersonTRY": 1000,
+  "ankaraIstanbulRoundTripPerPersonTRY": 2400,
+  "childFlightFactor": 0.85,
+  "updatedOn": "2026-12-19",
+  "schengenVisaPerPersonEUR": 120
+}

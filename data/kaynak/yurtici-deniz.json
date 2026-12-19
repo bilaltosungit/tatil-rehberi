@@ -1,0 +1,3112 @@
+{
+ "destinations": [
+  {
+   "id": "antalya-lara-belek",
+   "name": "Antalya (Lara-Kundu-Belek)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "sehir"
+   ],
+   "summary": "Türkiye'nin her şey dahil başkenti; Ankara'dan en sık ve en ucuz uçuş burada. Belek pahalı, Lara-Kundu ve şehir otelleri daha ekonomik.",
+   "highlights": [
+    "Büyük her şey dahil oteller, aquapark ve çocuk kulüpleri",
+    "Lara ve Konyaaltı plajları, Kaleiçi",
+    "Düden ve Kurşunlu şelaleleri, Aspendos",
+    "Havalimanına 15-40 dk transfer"
+   ],
+   "lat": 36.86,
+   "lon": 30.9,
+   "airport": "AYT",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile ESB-AYT direkt, günde ~13 sefer, 1 sa 5 dk. Havalimanından Lara 15 dk, Belek 35 dk.",
+     "durationHours": 1.1,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 7500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Polatlı-Afyon-Burdur (D650) üzerinden, ücretli yol yok",
+     "durationHours": 6,
+     "distanceKmOneWay": 490,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara AŞTİ-Antalya otogar, günde çok sayıda sefer; tek yön 950 TL'den",
+     "durationHours": 8,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1900,
+      "mid": 2300,
+      "high": 2900
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız veya ekonomik 5 yıldız, çift kişilik oda, gecelik. Belek otelleri bu aralığın üstünde, Lara-Kundu altında kalır. Kahvaltı/sadece oda fiyatları şehir otelleri içindir.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 7000,
+      "mid": 11500,
+      "high": 17500
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 4500,
+      "mid": 7000,
+      "high": 10500
+     },
+     "kahvalti": {
+      "low": 2800,
+      "mid": 4200,
+      "high": 6500
+     },
+     "sadeceOda": {
+      "low": 2200,
+      "mid": 3400,
+      "high": 5200
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Innvista Hotel Belek",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 19200,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Aydınbey Queens Palace & Spa",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 16987,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Orange County Belek",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 18000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Crystal Tat Beach Pearl Collection",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 24602,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1300,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     16,
+     18,
+     22,
+     26,
+     31,
+     34,
+     34,
+     31,
+     27,
+     21,
+     17
+    ],
+    "avgLowC": [
+     6,
+     7,
+     8,
+     11,
+     15,
+     20,
+     23,
+     23,
+     20,
+     15,
+     11,
+     8
+    ],
+    "rainyDays": [
+     12,
+     10,
+     8,
+     6,
+     4,
+     2,
+     1,
+     1,
+     2,
+     5,
+     7,
+     12
+    ],
+    "seaTempC": [
+     17,
+     16,
+     17,
+     18,
+     21,
+     25,
+     28,
+     29,
+     28,
+     25,
+     21,
+     19
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Yazın orman yangını ve aşırı sıcak uyarılarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Okullar açıkken (Haziranın ilk 3 haftası ve Eylülün ikinci yarısı) aynı otel Temmuz-Ağustos'a göre yüzde 30-40 ucuz.",
+    "Belek yerine Lara-Kundu veya Boğazkent seçmek aynı konseptte gecelik fiyatı belirgin düşürür."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Belek-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-antalya",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor",
+    "https://www.etstur.com/Erken-Rezervasyon"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "side-alanya",
+   "name": "Side-Manavgat ve Alanya",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "En uygun fiyatlı her şey dahil oteller bu hatta; ekonomik ve orta segment tesis seçeneği çok. Arabayla Konya üzerinden rahat gidilir.",
+   "highlights": [
+    "Türkiye'nin en ucuz her şey dahil otelleri (Alanya, Kumköy, Çolaklı)",
+    "Side antik kenti ve Apollon Tapınağı",
+    "Manavgat Şelalesi, Alanya Kalesi ve Kleopatra Plajı",
+    "Uzun kumsallar, sığ deniz; çocuklu ailelere uygun"
+   ],
+   "lat": 36.65,
+   "lon": 31.7,
+   "airport": "AYT",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile ESB-AYT direkt, günde ~13 sefer, 1 sa 5 dk. Havalimanından Side 1 sa, Alanya 2 sa transfer. Gazipaşa-Alanya (GZP) uçuşu varsa Alanya'ya 40 dk.",
+     "durationHours": 1.1,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 7500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Konya-Seydişehir-Akseki-Manavgat üzerinden; Alanya için +60 km. Ücretli yol yok",
+     "durationHours": 6.5,
+     "distanceKmOneWay": 510,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Manavgat/Alanya doğrudan otobüs",
+     "durationHours": 9,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2000,
+      "mid": 2500,
+      "high": 3200
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Sabah haberine göre 2027 için 2 kişi 5 gece ekonomik her şey dahil Haziran 25-50 bin, Ağustos 40-70 bin TL; orta segment Haziran 50-75 bin, Ağustos 70-110 bin TL.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 5500,
+      "mid": 9000,
+      "high": 13500
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3500,
+      "mid": 5000,
+      "high": 7500
+     },
+     "kahvalti": {
+      "low": 2200,
+      "mid": 3400,
+      "high": 5200
+     },
+     "sadeceOda": {
+      "low": 1700,
+      "mid": 2700,
+      "high": 4200
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Seher Kumköy Star Resort",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 24051,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (yüksek sezon örneği)"
+     },
+     {
+      "name": "Linda Resort Hotel",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 33581,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (yüksek sezon örneği)"
+     },
+     {
+      "name": "Aska Just In Beach",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 19458,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Days Inn by Wyndham Alanya",
+      "stars": 4,
+      "board": "kahvalti",
+      "pricePerNight": 2652,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (kış fiyatı)"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1200,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     16,
+     17,
+     19,
+     22,
+     26,
+     30,
+     33,
+     33,
+     31,
+     27,
+     22,
+     18
+    ],
+    "avgLowC": [
+     9,
+     9,
+     11,
+     14,
+     17,
+     21,
+     24,
+     25,
+     22,
+     18,
+     14,
+     11
+    ],
+    "rainyDays": [
+     13,
+     11,
+     8,
+     6,
+     4,
+     1,
+     1,
+     1,
+     2,
+     5,
+     8,
+     13
+    ],
+    "seaTempC": [
+     18,
+     17,
+     17,
+     19,
+     22,
+     26,
+     28,
+     29,
+     28,
+     25,
+     22,
+     19
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Yazın orman yangını ve aşırı sıcak uyarılarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Okullar açıkken (Haziranın ilk 3 haftası ve Eylülün ikinci yarısı) aynı otel Temmuz-Ağustos'a göre yüzde 30-40 ucuz.",
+    "Alanya'da denize sıfır olmayan (yol üstü) 4 yıldızlı oteller en ucuz her şey dahil seçenektir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Side-Otelleri",
+    "https://www.etstur.com/Alanya-Otelleri",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor",
+    "https://www.obilet.com/ucak-bileti/ankara-antalya"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kemer",
+   "name": "Kemer (Beldibi-Göynük-Tekirova-Çıralı)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "doga"
+   ],
+   "summary": "Toros dağlarının denize indiği, çam ormanlı koylar. Her şey dahil oteller Side kadar ucuz, manzara daha güzel; Çıralı'da bungalov seçeneği var.",
+   "highlights": [
+    "Orman ve deniz bir arada, çakıl plajlar ve berrak su",
+    "Olympos, Phaselis antik kentleri ve Çıralı",
+    "Tahtalı teleferiği, Göynük Kanyonu",
+    "Havalimanına 1 sa"
+   ],
+   "lat": 36.6,
+   "lon": 30.56,
+   "airport": "AYT",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus ve THY ile ESB-AYT direkt, günde ~13 sefer, 1 sa 5 dk. Havalimanından Kemer 1 sa transfer.",
+     "durationHours": 1.1,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 7500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Burdur-Antalya üzerinden, ücretli yol yok",
+     "durationHours": 6.5,
+     "distanceKmOneWay": 530,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Antalya otogarına otobüs, oradan Kemer minibüsü (1 sa)",
+     "durationHours": 9.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2100,
+      "mid": 2500,
+      "high": 3100
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Göynük-Kiriş-Tekirova pahalı, Kemer merkez ve Beldibi ucuz.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 6000,
+      "mid": 10000,
+      "high": 15000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3800,
+      "mid": 5500,
+      "high": 8000
+     },
+     "kahvalti": {
+      "low": 2500,
+      "mid": 3800,
+      "high": 5800
+     },
+     "sadeceOda": {
+      "low": 1900,
+      "mid": 3000,
+      "high": 4500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Crystal De Luxe Comfort Collection",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 21735,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Miyas Luxury Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 6210,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Belsun Hotel",
+      "stars": 3,
+      "board": "herSeyDahil",
+      "pricePerNight": 5400,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "AKKA Hotels Alinda",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 26243,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1300,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     16,
+     18,
+     22,
+     26,
+     31,
+     34,
+     34,
+     31,
+     27,
+     21,
+     17
+    ],
+    "avgLowC": [
+     6,
+     7,
+     8,
+     11,
+     15,
+     20,
+     23,
+     23,
+     20,
+     15,
+     11,
+     8
+    ],
+    "rainyDays": [
+     12,
+     10,
+     8,
+     6,
+     4,
+     2,
+     1,
+     1,
+     2,
+     5,
+     7,
+     12
+    ],
+    "seaTempC": [
+     17,
+     16,
+     17,
+     18,
+     21,
+     25,
+     28,
+     29,
+     28,
+     25,
+     21,
+     19
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Ormanlık bölge; yazın yangın riski ve yasaklarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Okullar açıkken (Haziranın ilk 3 haftası ve Eylülün ikinci yarısı) aynı otel Temmuz-Ağustos'a göre yüzde 30-40 ucuz."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Kemer-Otelleri",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor",
+    "https://www.obilet.com/ucak-bileti/ankara-antalya"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "bodrum",
+   "name": "Bodrum",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "sehir"
+   ],
+   "summary": "Koyları, gece hayatı ve beyaz evleriyle Ege'nin en popüler tatil yeri. Pahalı ünü var ama Gümbet, Bitez, Turgutreis'te uygun otel bulunur.",
+   "highlights": [
+    "Bodrum Kalesi ve marina",
+    "Gümbet, Bitez, Ortakent, Turgutreis koyları",
+    "Tekne turları",
+    "Hem her şey dahil hem butik otel seçeneği"
+   ],
+   "lat": 37.03,
+   "lon": 27.43,
+   "airport": "BJV",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "THY, Pegasus, AJet ile ESB-BJV direkt, günde ~15 sefer, 1 sa 20 dk. Aralık 2026 tek yön 1.545 TL'den.",
+     "durationHours": 1.35,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3200,
+      "mid": 5000,
+      "high": 8000
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Denizli-Aydın-Milas üzerinden. Aydın-Denizli otoyolu isteğe bağlı",
+     "durationHours": 9,
+     "distanceKmOneWay": 700,
+     "currency": "TRY",
+     "extraCostsPerCar": 800,
+     "extraCostsNote": "Aydın-Denizli otoyolu kullanılırsa (tahmini); kullanılmazsa 0"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Bodrum doğrudan gece otobüsü, günde 20+ sefer, tek yön 1.100-2.600 TL",
+     "durationHours": 12,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2400,
+      "mid": 3200,
+      "high": 4600
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Yalıkavak ve Türkbükü bu aralığın çok üstündedir.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 7500,
+      "mid": 12000,
+      "high": 18000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 5000,
+      "mid": 8000,
+      "high": 12000
+     },
+     "kahvalti": {
+      "low": 3000,
+      "mid": 5500,
+      "high": 9000
+     },
+     "sadeceOda": {
+      "low": 2300,
+      "mid": 4300,
+      "high": 7000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Salmakis Resort & Spa",
+      "stars": 5,
+      "board": "yarimPansiyon",
+      "pricePerNight": 8075,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Fitaş Sarpedor Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 6000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Mare Marin Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 2400,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (kış fiyatı)"
+     },
+     {
+      "name": "The Plaza Bodrum",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 10730,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1800,
+    "note": "Bodrum'da dışarıda yemek pahalıdır; esnaf lokantasıyla düşürülebilir."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, rüzgarlı ve çok kalabalık; yılın en pahalı dönemi."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak, rüzgarlı ve çok kalabalık; yılın en pahalı dönemi."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     15,
+     18,
+     21,
+     26,
+     31,
+     34,
+     34,
+     30,
+     25,
+     20,
+     16
+    ],
+    "avgLowC": [
+     7,
+     7,
+     9,
+     12,
+     16,
+     20,
+     23,
+     23,
+     20,
+     16,
+     12,
+     9
+    ],
+    "rainyDays": [
+     13,
+     11,
+     8,
+     6,
+     4,
+     1,
+     0,
+     0,
+     2,
+     5,
+     9,
+     14
+    ],
+    "seaTempC": [
+     17,
+     16,
+     16,
+     18,
+     20,
+     23,
+     25,
+     26,
+     25,
+     22,
+     20,
+     18
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Yazın orman yangını uyarılarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Gümbet ve Turgutreis'teki 3-4 yıldızlı oteller merkez ve Yalıkavak'a göre yarı fiyatınadır.",
+    "Haziran başı ve Eylül ikinci yarısı fiyatlar Ağustos'un yüzde 30-40 altındadır."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Bodrum-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-bodrum",
+    "https://www.enuygun.com/otobus-bileti/ankara-bodrum/",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "fethiye-oludeniz",
+   "name": "Fethiye-Ölüdeniz",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "doga"
+   ],
+   "summary": "Ölüdeniz lagünü, Kelebekler Vadisi ve 12 Adalar ile doğa ağırlıklı deniz tatili. Hisarönü ve Çalış'ta butik ve apart oteller uygun fiyatlı.",
+   "highlights": [
+    "Ölüdeniz ve Kumburnu lagünü",
+    "Babadağ yamaç paraşütü",
+    "12 Adalar tekne turu, Kelebekler Vadisi",
+    "Saklıkent Kanyonu, Kayaköy"
+   ],
+   "lat": 36.62,
+   "lon": 29.12,
+   "airport": "DLM",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus, THY ile ESB-DLM direkt, 1 sa 25 dk. Aralık 2026 tek yön 2.200-2.800 TL. Dalaman'dan Fethiye 50 dk.",
+     "durationHours": 1.4,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4400,
+      "mid": 5500,
+      "high": 8500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Burdur-Korkuteli-Fethiye veya Denizli-Muğla üzerinden, ücretli yol yok",
+     "durationHours": 8,
+     "distanceKmOneWay": 620,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Fethiye doğrudan gece otobüsü",
+     "durationHours": 10.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2200,
+      "mid": 2900,
+      "high": 4000
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Her şey dahil seçenek sınırlı (Ölüdeniz, Hisarönü, Çalış); butik ve apart otel yaygın.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 6500,
+      "mid": 10500,
+      "high": 16000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 4200,
+      "mid": 6500,
+      "high": 9500
+     },
+     "kahvalti": {
+      "low": 2800,
+      "mid": 4800,
+      "high": 7500
+     },
+     "sadeceOda": {
+      "low": 2200,
+      "mid": 3800,
+      "high": 6000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Green Forest Holiday Village",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 2798,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (sezon dışı fiyat)"
+     },
+     {
+      "name": "Symbola Ölüdeniz Beach Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 2799,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (sezon dışı fiyat)"
+     },
+     {
+      "name": "Manaspark Deluxe Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 2300,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (sezon dışı fiyat)"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1400,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     16,
+     16,
+     19,
+     22,
+     27,
+     32,
+     35,
+     35,
+     32,
+     27,
+     21,
+     17
+    ],
+    "avgLowC": [
+     6,
+     6,
+     8,
+     11,
+     15,
+     19,
+     22,
+     22,
+     18,
+     14,
+     10,
+     7
+    ],
+    "rainyDays": [
+     13,
+     11,
+     8,
+     6,
+     4,
+     1,
+     0,
+     0,
+     2,
+     5,
+     8,
+     13
+    ],
+    "seaTempC": [
+     17,
+     16,
+     17,
+     18,
+     21,
+     24,
+     27,
+     28,
+     27,
+     24,
+     21,
+     18
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Yazın orman yangını uyarılarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Ölüdeniz sahili yerine Hisarönü, Ovacık veya Çalış'ta kalmak konaklamayı yüzde 30 kadar düşürür.",
+    "Arabayla gitmek 3-4 kişilik aile için uçaktan belirgin ucuzdur ve koyları gezmeyi kolaylaştırır."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Fethiye-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-dalaman",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "marmaris-datca",
+   "name": "Marmaris-Datça",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "doga"
+   ],
+   "summary": "Marmaris ve İçmeler'de ekonomik her şey dahil oteller, Datça'da sakin koylar ve pansiyonlar. İki farklı tatil tarzı aynı yarımadada.",
+   "highlights": [
+    "Marmaris, İçmeler, Turunç koyları",
+    "Ekonomik 3-4 yıldızlı her şey dahil oteller",
+    "Datça: Palamutbükü, Knidos, Eski Datça",
+    "Selimiye, Bozburun, tekne turları"
+   ],
+   "lat": 36.85,
+   "lon": 28.27,
+   "airport": "DLM",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "ESB-DLM direkt, 1 sa 25 dk. Dalaman'dan Marmaris 1,5 sa, Datça 2,5 sa.",
+     "durationHours": 1.4,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4400,
+      "mid": 5500,
+      "high": 8500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Denizli-Muğla-Marmaris; Datça için +70 km virajlı yol. Ücretli yol yok",
+     "durationHours": 8.5,
+     "distanceKmOneWay": 660,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Marmaris doğrudan gece otobüsü; Datça'ya Marmaris'ten minibüs",
+     "durationHours": 11,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2300,
+      "mid": 3000,
+      "high": 4200
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Her şey dahil ve yarım pansiyon Marmaris-İçmeler içindir; Datça'da kahvaltılı butik otel ve pansiyon yaygın.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 5500,
+      "mid": 9000,
+      "high": 14000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3800,
+      "mid": 5800,
+      "high": 8500
+     },
+     "kahvalti": {
+      "low": 2500,
+      "mid": 4500,
+      "high": 7500
+     },
+     "sadeceOda": {
+      "low": 2000,
+      "mid": 3500,
+      "high": 6000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Aurasia Beach Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 9000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Begonville Beach Hotel +16",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 9522,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Datça Deniz Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 3553,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Mavi Beyaz Türkevi Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 2560,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1400,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     15,
+     18,
+     21,
+     26,
+     31,
+     34,
+     34,
+     30,
+     25,
+     20,
+     16
+    ],
+    "avgLowC": [
+     7,
+     7,
+     9,
+     12,
+     16,
+     20,
+     23,
+     23,
+     20,
+     16,
+     12,
+     9
+    ],
+    "rainyDays": [
+     13,
+     11,
+     8,
+     6,
+     4,
+     1,
+     0,
+     0,
+     2,
+     5,
+     9,
+     14
+    ],
+    "seaTempC": [
+     17,
+     16,
+     16,
+     18,
+     20,
+     23,
+     25,
+     26,
+     25,
+     22,
+     20,
+     18
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Ormanlık bölge; yazın yangın riski ve orman giriş yasaklarını takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Okullar açıkken (Haziranın ilk 3 haftası ve Eylülün ikinci yarısı) aynı otel Temmuz-Ağustos'a göre yüzde 30-40 ucuz.",
+    "Datça'da her şey dahil yok denecek kadar az; yemek bütçesini ayrıca hesapla."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Marmaris-Otelleri",
+    "https://www.etstur.com/Datca-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-dalaman",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kusadasi-didim",
+   "name": "Kuşadası-Didim",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Ege'nin en uygun fiyatlı her şey dahil bölgesi; Efes, Şirince ve Dilek Yarımadası yakın. Didim Altınkum sığ ve kumlu, ailelere uygun.",
+   "highlights": [
+    "Efes Antik Kenti, Meryem Ana, Şirince",
+    "Dilek Yarımadası Milli Parkı koyları",
+    "Didim Altınkum ve Apollon Tapınağı",
+    "Ekonomik her şey dahil oteller"
+   ],
+   "lat": 37.86,
+   "lon": 27.26,
+   "airport": "ADB",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "ESB-ADB direkt, günde ~14 sefer, 1 sa 15 dk. Aralık 2026 tek yön 1.460 TL'den. İzmir'den Kuşadası 1 sa 15 dk, Didim 2 sa.",
+     "durationHours": 1.25,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 3000,
+      "mid": 4500,
+      "high": 7000
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Uşak-Salihli-İzmir çevre yolu-Aydın otoyolu-Kuşadası; Didim için +70 km",
+     "durationHours": 8,
+     "distanceKmOneWay": 650,
+     "currency": "TRY",
+     "extraCostsPerCar": 400,
+     "extraCostsNote": "İzmir-Aydın otoyolu (tahmini)"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Kuşadası/Didim doğrudan gece otobüsü",
+     "durationHours": 10.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2100,
+      "mid": 2800,
+      "high": 3800
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 5500,
+      "mid": 9000,
+      "high": 14000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3600,
+      "mid": 5500,
+      "high": 8200
+     },
+     "kahvalti": {
+      "low": 2500,
+      "mid": 4000,
+      "high": 6200
+     },
+     "sadeceOda": {
+      "low": 1900,
+      "mid": 3100,
+      "high": 4800
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Charisma De Luxe Hotel",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 18900,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (yaz örneği; kışın 6.300 TL)"
+     },
+     {
+      "name": "Batıhan Vadi Hotel",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 14734,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Ada Newday Resort Kuşadası",
+      "stars": 4,
+      "board": "herSeyDahil",
+      "pricePerNight": 4944,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula (sezon dışı)"
+     },
+     {
+      "name": "Suhan Seaport Hotel Kuşadası",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 3475,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1300,
+    "note": "Otel dışında orta düzey 2 öğün. Her şey dahil otelde bu kalem sıfıra yakındır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Sıcak ve kalabalık, en pahalı dönem; okullar kapalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     13,
+     14,
+     17,
+     21,
+     26,
+     31,
+     34,
+     33,
+     29,
+     24,
+     19,
+     15
+    ],
+    "avgLowC": [
+     5,
+     6,
+     7,
+     10,
+     14,
+     18,
+     21,
+     21,
+     17,
+     14,
+     10,
+     7
+    ],
+    "rainyDays": [
+     12,
+     11,
+     9,
+     7,
+     5,
+     2,
+     0,
+     0,
+     2,
+     5,
+     9,
+     13
+    ],
+    "seaTempC": [
+     16,
+     15,
+     15,
+     17,
+     20,
+     23,
+     25,
+     25,
+     24,
+     21,
+     19,
+     17
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "2027 erken rezervasyonu Ekim 2026'da açıldı; en yüksek indirim (yüzde 40-50) Ekim-Aralık'ta, sezon yaklaştıkça kademeli düşer. Girişe 72 saat kalana kadar iptal hakkı veren paketleri seç.",
+    "Okullar açıkken (Haziranın ilk 3 haftası ve Eylülün ikinci yarısı) aynı otel Temmuz-Ağustos'a göre yüzde 30-40 ucuz.",
+    "Deniz Akdeniz'e göre 2-3 derece serindir; Mayıs ve Ekim'de yüzmek için Antalya tarafı daha garantidir."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Kusadasi-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-izmir",
+    "https://www.yeniasir.com.tr/ekonomi/2026/10/25/2027-erken-rezervasyon-yarisi-basladi-20-bin-liradan-basliyor-200-bin-liraya-kadar-cikiyor"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "ayvalik-cunda",
+   "name": "Ayvalık-Cunda",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Taş evleri, zeytinyağlı mutfağı ve Sarımsaklı plajıyla sakin Kuzey Ege tatili. Her şey dahil yok; pansiyon ve butik otelle arabayla gidilen ekonomik seçenek.",
+   "highlights": [
+    "Cunda Adası taş sokakları ve balıkçıları",
+    "Sarımsaklı ve Badavut plajları",
+    "Şeytan Sofrası gün batımı, tekne turları",
+    "Zeytinyağlılar ve Ayvalık tostu"
+   ],
+   "lat": 39.32,
+   "lon": 26.69,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Sivrihisar-Eskişehir-Kütahya-Balıkesir-Ayvalık üzerinden, ücretli yol yok",
+     "durationHours": 8,
+     "distanceKmOneWay": 640,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Ayvalık doğrudan gece otobüsü",
+     "durationHours": 10,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2000,
+      "mid": 2600,
+      "high": 3500
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Butik otel ve pansiyon, çift kişilik oda, gecelik. Büyük her şey dahil tesis yok denecek kadar az; Sarımsaklı'da yarım pansiyon oteller var.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3800,
+      "mid": 5800,
+      "high": 8500
+     },
+     "kahvalti": {
+      "low": 2900,
+      "mid": 4800,
+      "high": 7500
+     },
+     "sadeceOda": {
+      "low": 2200,
+      "mid": 3800,
+      "high": 6000
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Antikhan Pansiyon",
+      "stars": 2,
+      "board": "kahvalti",
+      "pricePerNight": 4294,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Çamlaraltı Pansiyon",
+      "stars": 2,
+      "board": "kahvalti",
+      "pricePerNight": 5280,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Cunda Paradise Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 6048,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Nueva Cunda",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 5970,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1500,
+    "note": "Orta düzey 2 öğün; Cunda sahilinde balık restoranları pahalıdır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağışlı, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağışlı, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Serin; Ramazan Bayramı (9-11 Mart 2027) kısa kaçamak dönemi."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gezmek için güzel, deniz soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Hava güzel, deniz henüz serin (18°C). Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ısınır, kalabalık az."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yüksek sezon; rüzgar sıcağı kırar, deniz serin ve temiz."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Yüksek sezon, hafta sonları çok kalabalık ve pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz hala ılık, fiyat düşer; en iyi ay."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gezi ve yemek için güzel, deniz için serin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı, deniz yok; zeytin hasadı zamanı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk ve yağışlı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     11,
+     12,
+     15,
+     19,
+     24,
+     29,
+     32,
+     32,
+     28,
+     22,
+     17,
+     13
+    ],
+    "avgLowC": [
+     4,
+     5,
+     6,
+     9,
+     13,
+     18,
+     20,
+     20,
+     17,
+     13,
+     9,
+     6
+    ],
+    "rainyDays": [
+     12,
+     11,
+     9,
+     8,
+     5,
+     2,
+     1,
+     1,
+     3,
+     6,
+     10,
+     13
+    ],
+    "seaTempC": [
+     14,
+     13,
+     14,
+     15,
+     18,
+     22,
+     24,
+     24,
+     23,
+     20,
+     17,
+     15
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "Cunda yerine Ayvalık merkez veya Sarımsaklı'da kalmak konaklamayı yüzde 20-30 düşürür.",
+    "Hafta sonu ve bayramlarda fiyat yüzde 30-50 artar; hafta içi git.",
+    "En yakın havalimanı Edremit (EDO, 50 km); Ankara direkt seferi sınırlı olduğundan araba veya otobüs daha mantıklı."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Ayvalik-Otelleri"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kas-kalkan",
+   "name": "Kaş-Kalkan",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "doga",
+    "kultur"
+   ],
+   "summary": "Turkuaz koylar, Kaputaş ve Patara plajları, dalış ve Likya kalıntıları. Büyük otel yok; Kaş merkezdeki pansiyon ve butik otellerle makul bütçeyle yapılır.",
+   "highlights": [
+    "Kaputaş ve Patara plajları",
+    "Kekova batık şehir tekne turu",
+    "Dalış ve kano",
+    "Likya Yolu, Xanthos, Letoon"
+   ],
+   "lat": 36.2,
+   "lon": 29.64,
+   "airport": "DLM",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "ESB-DLM direkt 1 sa 25 dk, ardından Kaş'a 2,5 sa kara yolu (Antalya AYT'den 3 sa). Araç kiralama veya otobüs gerekir.",
+     "durationHours": 1.4,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4400,
+      "mid": 5500,
+      "high": 8500
+     }
+    },
+    {
+     "mode": "araba",
+     "note": "Afyon-Burdur-Korkuteli-Elmalı-Kaş üzerinden, ücretli yol yok",
+     "durationHours": 8,
+     "distanceKmOneWay": 640,
+     "currency": "TRY",
+     "extraCostsPerCar": 0,
+     "extraCostsNote": "Güzergahta ücretli otoyol yok"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Kaş doğrudan sefer az; Antalya veya Fethiye aktarmalı",
+     "durationHours": 12,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 2400,
+      "mid": 3000,
+      "high": 3900
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Butik otel, pansiyon ve apart; çift kişilik oda, gecelik. Kalkan (ortalama 11.000 TL) Kaş merkezin (4.400 TL) yaklaşık 2,5 katıdır; fiyatlar Kaş merkez içindir.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 3500,
+      "mid": 6000,
+      "high": 9500
+     },
+     "sadeceOda": {
+      "low": 2800,
+      "mid": 4800,
+      "high": 7500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Pırat Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 4642,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Lora Kaş Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 6000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Çınar Otel Kaş",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 7200,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Likya Apart Hotel Kaş",
+      "stars": 3,
+      "board": "sadeceOda",
+      "pricePerNight": 6750,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1600,
+    "note": "Orta düzey 2 öğün; Kaş merkezde restoranlar ortalamanın üstündedir."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; çoğu sahil oteli kapalı. Yarıyıl tatilinde açık oteller dolar."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk, yağışlı; tesislerin çoğu kapalı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz soğuk. Ramazan Bayramı (9-11 Mart 2027) kısa fiyat sıçraması yapabilir."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Oteller açılır, hava ılık, deniz serin (18-19°C). En ucuz açılış fiyatları."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hava ve deniz güzel, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ılık, okullar kapanana kadar fiyat makul; ay sonunda yükselir."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık; plajlarda yer bulmak zor, en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve kalabalık; plajlarda yer bulmak zor, en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz en sıcak dönemde, okullar açılınca fiyat düşer. En iyi fiyat/performans ayı."
+    },
+    {
+     "rating": "iyi",
+     "season": "low",
+     "note": "Ay ortasına kadar deniz sezonu sürer, fiyatlar belirgin düşer. Ay sonu oteller kapanmaya başlar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz için serin, yağış başlar; açık kalan oteller çok ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı. Yılbaşı gala paketleri hariç en ucuz dönem."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     16,
+     16,
+     19,
+     22,
+     27,
+     32,
+     35,
+     35,
+     32,
+     27,
+     21,
+     17
+    ],
+    "avgLowC": [
+     6,
+     6,
+     8,
+     11,
+     15,
+     19,
+     22,
+     22,
+     18,
+     14,
+     10,
+     7
+    ],
+    "rainyDays": [
+     13,
+     11,
+     8,
+     6,
+     4,
+     1,
+     0,
+     0,
+     2,
+     5,
+     8,
+     13
+    ],
+    "seaTempC": [
+     17,
+     16,
+     17,
+     18,
+     21,
+     24,
+     27,
+     28,
+     27,
+     24,
+     21,
+     18
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Yol virajlıdır, gece sürüşünden kaçın.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "Kalkan yerine Kaş merkezde kalmak bütçeyi yarıdan fazla düşürür.",
+    "Haziran ve Eylül ikinci yarısı hem deniz hem fiyat açısından en iyi dönem.",
+    "Plajlar dağınık olduğundan araba büyük kolaylık; uçakla gelinirse araç kiralama maliyetini ekle."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Kas-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-dalaman"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "mersin-kizkalesi",
+   "name": "Mersin (Kızkalesi-Erdemli-Silifke)",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Ankara'ya otoyolla en yakın Akdeniz kıyısı (5,5-6 saat) ve en ucuz deniz tatillerinden biri. Kumlu sığ plaj, denizdeki kale ve çok sayıda aile pansiyonu.",
+   "highlights": [
+    "Kızkalesi ve Korykos kalesi, kumlu sığ plaj",
+    "Cennet-Cehennem obrukları, Narlıkuyu",
+    "Ankara'dan otoyolla kısa yol",
+    "Tantuni, cezerye ve ucuz yemek"
+   ],
+   "lat": 36.46,
+   "lon": 34.15,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Ankara-Niğde otoyolu, Pozantı-Tarsus-Mersin otoyolu, ardından sahil yolu",
+     "durationHours": 6,
+     "distanceKmOneWay": 500,
+     "currency": "TRY",
+     "extraCostsPerCar": 2300,
+     "extraCostsNote": "Ankara-Niğde otoyolu tam geçiş otomobil 925 TL x2 (Temmuz 2026 tarifesi) + Niğde-Mersin KGM otoyolu (tahmini)"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Mersin otobüsü (7 sa), Mersin'den Kızkalesi minibüsü (1 sa)",
+     "durationHours": 8.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1800,
+      "mid": 2200,
+      "high": 2800
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız otel ve aile pansiyonu, çift kişilik oda, gecelik. Büyük her şey dahil tesis az; yarım pansiyon yaygın. Bölge ortalaması ETS'de gecelik ~3.900 TL.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 5000,
+      "mid": 7500,
+      "high": 11000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 3200,
+      "mid": 4800,
+      "high": 7000
+     },
+     "kahvalti": {
+      "low": 2500,
+      "mid": 3800,
+      "high": 5800
+     },
+     "sadeceOda": {
+      "low": 1800,
+      "mid": 2800,
+      "high": 4500
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Peyda Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 5000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Ramada Resort by Wyndham Kızkalesi",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 6000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1000,
+    "note": "Orta düzey 2 öğün; bölge ucuzdur."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık; gezi için uygun, deniz serin. Ramazan Bayramı 9-11 Mart 2027."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Hava güzel, deniz 19°C."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ısınır, kalabalık az. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak, deniz 26°C; okullar kapanınca dolar."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak ve aşırı nemli, çok kalabalık; en pahalı dönem."
+    },
+    {
+     "rating": "orta",
+     "season": "high",
+     "note": "Çok sıcak ve aşırı nemli, deniz 30°C; çok kalabalık."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Nem azalır, deniz çok sıcak; ideal ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz hala 26°C; sezonun en uzun sürdüğü kıyı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık, deniz serinler; çoğu tesis kapanır."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     15,
+     16,
+     19,
+     23,
+     26,
+     29,
+     32,
+     32,
+     31,
+     27,
+     22,
+     17
+    ],
+    "avgLowC": [
+     7,
+     7,
+     10,
+     13,
+     17,
+     21,
+     25,
+     25,
+     22,
+     17,
+     12,
+     8
+    ],
+    "rainyDays": [
+     10,
+     9,
+     8,
+     6,
+     4,
+     2,
+     1,
+     1,
+     2,
+     4,
+     6,
+     10
+    ],
+    "seaTempC": [
+     18,
+     17,
+     17,
+     19,
+     22,
+     26,
+     29,
+     30,
+     29,
+     26,
+     22,
+     19
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Mersin kıyısı Suriye sınırından 200 km'den uzaktadır, uyarı kapsamında değil.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "Temmuz-Ağustos'ta nem çok yüksektir; Haziran ve Eylül-Ekim çok daha rahattır.",
+    "Hafta sonları Adana-Mersin'den günübirlikçilerle plaj çok kalabalıklaşır; hafta içi tercih et.",
+    "4 kişilik aile için arabayla toplam yol masrafı uçaklı tatilin çok altında kalır."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.etstur.com/Kizkalesi-Otelleri",
+    "https://www.allianz.com.tr/tr_TR/seninle-guzel/kopru-ve-otoyol-gecis-ucretleri.html"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "amasra",
+   "name": "Amasra ve Batı Karadeniz",
+   "country": "Türkiye",
+   "countryCode": "TR",
+   "domestic": true,
+   "categories": [
+    "deniz",
+    "doga",
+    "kultur"
+   ],
+   "summary": "Ankara'ya en yakın deniz (4 saat). Kısa sezonlu ama serin, yeşil ve ucuz; 3-5 gecelik arabalı aile tatili için ideal.",
+   "highlights": [
+    "Amasra Kalesi, Boztepe ve Çekiciler Çarşısı",
+    "Çakraz, Bozköy ve Güzelcehisar koyları",
+    "Safranbolu ile birleştirilebilir",
+    "Amasra salatası ve balık"
+   ],
+   "lat": 41.75,
+   "lon": 32.39,
+   "airport": null,
+   "transport": [
+    {
+     "mode": "araba",
+     "note": "Anadolu Otoyolu ile Gerede, ardından Karabük-Bartın-Amasra",
+     "durationHours": 4,
+     "distanceKmOneWay": 290,
+     "currency": "TRY",
+     "extraCostsPerCar": 400,
+     "extraCostsNote": "Ankara-Gerede otoyolu gidiş-dönüş (tahmini)"
+    },
+    {
+     "mode": "otobus-tren",
+     "note": "Ankara-Bartın otobüsü (4,5 sa), Bartın'dan Amasra minibüsü (30 dk)",
+     "durationHours": 5.5,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 1200,
+      "mid": 1500,
+      "high": 1900
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "Küçük otel ve pansiyon, çift kişilik oda, gecelik. Her şey dahil yok. ETS bölge ortalaması gecelik ~4.500-5.100 TL.",
+    "doublePerNight": {
+     "herSeyDahil": null,
+     "tamPansiyon": null,
+     "yarimPansiyon": null,
+     "kahvalti": {
+      "low": 3200,
+      "mid": 4600,
+      "high": 6500
+     },
+     "sadeceOda": {
+      "low": 2500,
+      "mid": 3600,
+      "high": 5200
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Amasra Sunrise Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 3750,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Seymen Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 4000,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Diamond Liman Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 4500,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Sardinia Otel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 5450,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1200,
+    "note": "Orta düzey 2 öğün; balık restoranları için biraz fazlasını ayır."
+   },
+   "visa": {
+    "type": "vizesiz",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "Yurt içi, vize yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk, yağışlı, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk, yağışlı, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Serin ve yağışlı."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Gezi için uygun, deniz soğuk."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Yeşil ve sakin; deniz henüz soğuk (16°C). Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ısınmaya başlar (21°C), kalabalık az."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Deniz sezonu; hafta sonları çok kalabalık ve pahalı."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Deniz en sıcak (25°C); en yoğun ay."
+    },
+    {
+     "rating": "orta",
+     "season": "mid",
+     "note": "Ay başında deniz olur, sonra serinler ve yağış artar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Sonbahar gezisi için güzel, deniz yok."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı ve serin."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Soğuk, yağışlı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     9,
+     10,
+     12,
+     15,
+     19,
+     24,
+     26,
+     27,
+     23,
+     19,
+     15,
+     11
+    ],
+    "avgLowC": [
+     4,
+     4,
+     5,
+     8,
+     12,
+     16,
+     19,
+     19,
+     16,
+     13,
+     9,
+     6
+    ],
+    "rainyDays": [
+     15,
+     13,
+     13,
+     11,
+     9,
+     8,
+     6,
+     6,
+     9,
+     11,
+     12,
+     15
+    ],
+    "seaTempC": [
+     9,
+     8,
+     9,
+     11,
+     16,
+     21,
+     24,
+     25,
+     22,
+     18,
+     14,
+     11
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "Yurt içi turizm bölgesi, güvenlik sorunu yok. İngiltere FCDO yalnızca Suriye sınırına 10 km mesafeyi riskli sayıyor, kıyı bölgeleri kapsam dışı. Karadeniz'de dalga ve rip akıntısı tehlikelidir; yalnızca cankurtaranlı plajlarda ve bayrak uyarılarına uyarak yüz. Yazın sel riski için hava durumunu takip et.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+    ]
+   },
+   "tips": [
+    "Deniz sezonu kısa: Haziran sonu-Eylül başı. Yazın da yağmur ihtimaline hazırlıklı ol.",
+    "Hafta sonu ve bayramda fiyat yükselir ve yer bulunmaz; hafta içi git.",
+    "Amasra içinde park zor; otoparkı olan otel seç."
+   ],
+   "confidence": "orta",
+   "sources": [
+    "https://www.etstur.com/Amasra-Otelleri"
+   ],
+   "updatedOn": "2026-12-19"
+  },
+  {
+   "id": "kktc",
+   "name": "Kuzey Kıbrıs (Girne-Gazimağusa)",
+   "country": "Kuzey Kıbrıs Türk Cumhuriyeti",
+   "countryCode": "CY",
+   "domestic": false,
+   "categories": [
+    "deniz",
+    "kultur"
+   ],
+   "summary": "Kimlikle gidilen, çıkış harcı olmayan ve TL kullanılan tek 'yurt dışı'. Deniz sezonu Mayıs'tan Kasım'a kadar sürer; casino otelleri dışında makul fiyatlı seçenekler var.",
+   "highlights": [
+    "Girne Limanı ve Kalesi, Bellapais Manastırı",
+    "Gazimağusa surları, Salamis, Kapalı Maraş",
+    "Altınkum (Karpaz), Escape ve Glapsides plajları",
+    "Sezon uzun: Kasım'da bile deniz 22°C"
+   ],
+   "lat": 35.34,
+   "lon": 33.32,
+   "airport": "ECN",
+   "transport": [
+    {
+     "mode": "direkt",
+     "note": "AJet, Pegasus, THY ile ESB-ECN direkt, günde ~14 sefer, 1 sa 10 dk. Aralık 2026 tek yön 2.090 TL'den. Ercan'dan Girne 45 dk.",
+     "durationHours": 1.2,
+     "currency": "TRY",
+     "pricePerAdult": {
+      "low": 4200,
+      "mid": 5500,
+      "high": 8500
+     }
+    }
+   ],
+   "lodging": {
+    "currency": "TRY",
+    "note": "3-4 yıldız, çift kişilik oda, gecelik. Büyük casino otelleri (Merit, Elexus, Concorde) gecelik 50-90 bin TL ile bu aralığın çok üstündedir.",
+    "doublePerNight": {
+     "herSeyDahil": {
+      "low": 8000,
+      "mid": 12500,
+      "high": 18000
+     },
+     "tamPansiyon": null,
+     "yarimPansiyon": {
+      "low": 5500,
+      "mid": 8500,
+      "high": 12500
+     },
+     "kahvalti": {
+      "low": 4000,
+      "mid": 6500,
+      "high": 9500
+     },
+     "sadeceOda": {
+      "low": 3200,
+      "mid": 5200,
+      "high": 7800
+     }
+    },
+    "sampleHotels": [
+     {
+      "name": "Dorana Art Hotel",
+      "stars": 3,
+      "board": "kahvalti",
+      "pricePerNight": 11958,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "The Olive Tree Hotel",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 15499,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Deniz Kızı Hotel",
+      "stars": 4,
+      "board": "yarimPansiyon",
+      "pricePerNight": 20880,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     },
+     {
+      "name": "Acapulco Resort Convention Spa",
+      "stars": 5,
+      "board": "herSeyDahil",
+      "pricePerNight": 30090,
+      "currency": "TRY",
+      "note": "ETS örnek tarih fiyatı, 2 yetişkin; pansiyon ve tarihi rezervasyonda doğrula"
+     }
+    ]
+   },
+   "dailyFoodPerPerson": {
+    "currency": "TRY",
+    "amount": 1600,
+    "note": "Orta düzey 2 öğün; fiyatlar Türkiye sahil bölgeleriyle benzer veya biraz üstünde."
+   },
+   "visa": {
+    "type": "kimlikle",
+    "costPerPerson": 0,
+    "currency": "TRY",
+    "note": "T.C. vatandaşları çipli kimlik kartı veya pasaportla vizesiz girer; 90 güne kadar kalış. Çıkış harcı yok."
+   },
+   "exitFeeApplies": false,
+   "months": [
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok, yağışlı; yalnızca gezi ve casino otelleri."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Deniz yok; yarıyıl sonrası sakin ve ucuz."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Ilık, yeşil; gezi için güzel. Ramazan Bayramı 9-11 Mart 2027'de fiyat artar."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Hava güzel, deniz 19°C."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz ısınır. Kurban Bayramı (16-19 Mayıs 2027) haftasında fiyat yüksek sezon seviyesine çıkar."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Sıcak, deniz 25°C; okullar kapanana kadar makul fiyat."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak (35°C+), en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "high",
+     "note": "Çok sıcak ve nemli, en pahalı dönem."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Deniz 28°C, kalabalık azalır; en iyi ay."
+    },
+    {
+     "rating": "iyi",
+     "season": "mid",
+     "note": "Hala tam deniz sezonu (26°C), fiyat düşer."
+    },
+    {
+     "rating": "orta",
+     "season": "low",
+     "note": "Deniz 22°C, gündüz yüzülür; ucuz."
+    },
+    {
+     "rating": "kotu",
+     "season": "low",
+     "note": "Yağışlı, deniz yok; yılbaşı paketleri pahalı."
+    }
+   ],
+   "climate": {
+    "avgHighC": [
+     16,
+     16,
+     19,
+     22,
+     26,
+     30,
+     33,
+     33,
+     31,
+     27,
+     22,
+     18
+    ],
+    "avgLowC": [
+     9,
+     9,
+     10,
+     13,
+     17,
+     21,
+     24,
+     24,
+     22,
+     18,
+     14,
+     11
+    ],
+    "rainyDays": [
+     11,
+     9,
+     7,
+     4,
+     2,
+     0,
+     0,
+     0,
+     1,
+     3,
+     6,
+     10
+    ],
+    "seaTempC": [
+     18,
+     17,
+     17,
+     19,
+     21,
+     25,
+     28,
+     29,
+     28,
+     26,
+     22,
+     19
+    ]
+   },
+   "safety": {
+    "level": "guvenli",
+    "summary": "KKTC'de güncel bir güvenlik sorunu veya seyahat uyarısına rastlanmadı; T.C. vatandaşları için rutin destinasyon. Trafik soldan akar, araç kiralayanlar dikkat etmeli. KKTC girişli pasaportla Güney Kıbrıs'a geçiş sorun olabilir.",
+    "checkedOn": "2026-12-19",
+    "sources": [
+     "https://www.gov.uk/foreign-travel-advice/cyprus",
+     "https://www.mfa.gov.tr/"
+    ]
+   },
+   "tips": [
+    "Bayram ve yarıyıl tatilinde hem uçak hem otel fiyatı ikiye katlanır; 2-3 ay önceden al.",
+    "Uçak+otel+transfer paketleri (ETS, Setur, Tatilbudur) çoğu zaman ayrı ayrı almaktan ucuzdur.",
+    "Çipli T.C. kimlik kartı yeterli; pasaport gerekmez, yurt dışı çıkış harcı ödenmez."
+   ],
+   "confidence": "dusuk",
+   "sources": [
+    "https://www.etstur.com/Girne-Otelleri",
+    "https://www.obilet.com/ucak-bileti/ankara-lefkosa_kibris",
+    "https://www.feribotseferleri.com.tr/rehber/tasucu-girne-arabali-feribot-ucret-evrak-2026"
+   ],
+   "updatedOn": "2026-12-19"
+  }
+ ],
+ "excluded": []
+}
