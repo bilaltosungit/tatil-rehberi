@@ -47,6 +47,7 @@ const RATE_KEY = 'tatil-rehberi-kur-v1';
 let cfg = null;
 let dests = [];
 let excluded = [];
+let advisories = { countries: {} };
 let rates = { EUR: 1, USD: 1, date: '', live: false };
 let st = null;
 let detailSel = { id: null, t: null, b: null };
@@ -324,6 +325,42 @@ function results() {
   return out;
 }
 
+// ---------- resmî seyahat uyarıları (otomatik çekilen) ----------
+
+const CA_STATE = ['Normal önlem', 'Yüksek dikkat', 'Zorunlu olmayan seyahatten kaçının', 'Seyahat etmeyin'];
+const UK_STATUS = {
+  avoid_all_travel_to_parts: 'bazı bölgelere gidilmemeli',
+  avoid_all_but_essential_travel_to_parts: 'bazı bölgelere zorunlu olmadıkça gidilmemeli',
+  avoid_all_but_essential_travel_to_whole_country: 'ülkenin tamamına zorunlu olmadıkça gidilmemeli',
+  avoid_all_travel_to_whole_country: 'ülkenin tamamına gidilmemeli',
+};
+
+function advisoryFor(d) {
+  return d.domestic ? null : advisories.countries?.[d.countryCode] || null;
+}
+
+// Ülke geneli için ciddi bir resmî uyarı var mı? Elle yazılan güvenlik notu eskirse emniyet payı olur.
+function advisoryHigh(d) {
+  const a = advisoryFor(d);
+  if (!a) return false;
+  return (a.ca?.state ?? 0) >= 2 || (a.us?.level ?? 0) >= 3 || (a.uk?.status || []).some((x) => x.endsWith('whole_country'));
+}
+
+function advisoryHTML(d) {
+  const a = advisoryFor(d);
+  if (!a) return '';
+  const rows = [];
+  const link = (t, u) => (u && /^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>` : t);
+  if (a.ca) rows.push(`<li>${link('Kanada', a.ca.url)}: ${CA_STATE[a.ca.state] || '?'}${a.ca.regional ? ', bazı bölgeler için ayrı uyarı var' : ''} <span class="muted">(${esc(a.ca.date)})</span></li>`);
+  if (a.uk) rows.push(`<li>${link('İngiltere', a.uk.url)}: ${a.uk.status.length ? esc(a.uk.status.map((x) => UK_STATUS[x] || x).join('; ')) : 'ülke geneli için uyarı yok'} <span class="muted">(${esc(a.uk.date)})</span></li>`);
+  if (a.us) rows.push(`<li>${link('ABD', a.us.url)}: Seviye ${a.us.level} / 4 <span class="muted">(${esc(a.us.date)})</span></li>`);
+  if (!rows.length) return '';
+  return `<h3>Resmî seyahat uyarıları</h3>
+    ${advisoryHigh(d) ? '<p class="month-note r-kotu"><strong>Dikkat:</strong> bu ülke için yüksek seviyeli resmî uyarı var. Gitmeden önce güncel durumu mutlaka kontrol edin.</p>' : ''}
+    <ul class="advisories">${rows.join('')}</ul>
+    <p class="muted small">${esc(d.country)} geneli için, otomatik çekildi (${esc(advisories.fetchedOn || '')}). Bu ülkelerin kendi vatandaşlarına yönelik değerlendirmelerdir; Türk vatandaşları için <a href="https://www.mfa.gov.tr/" target="_blank" rel="noopener noreferrer">Dışişleri Bakanlığı</a> duyurularına da bakın.</p>`;
+}
+
 // ---------- ortak parçalar ----------
 
 const flag = (cc) =>
@@ -435,7 +472,7 @@ function renderList() {
         <label><input type="checkbox" data-k="showBad" ${st.showBad ? 'checked' : ''}> Seçili ayda önerilmeyen yerleri de göster</label>
       </fieldset>
 
-      <fieldset class="checks car"><legend>Araba ayarları</legend>
+      <fieldset class="checks car"><legend>Araba ayarları${cfg.car.fuelPriceDate ? ` (güncel benzin ${cfg.car.fuelPricePerLiterTRY.toLocaleString('tr-TR')} TL/lt, ${cfg.car.fuelPriceDate})` : ''}</legend>
         <label>Yakıt fiyatı (TL/lt) <input type="number" inputmode="decimal" min="1" step="0.5" data-k="fuelPrice" data-num="1" value="${st.fuelPrice}"></label>
         <label>Tüketim (lt/100 km) <input type="number" inputmode="decimal" min="1" step="0.5" data-k="consumption" data-num="1" value="${st.consumption}"></label>
       </fieldset>
@@ -483,6 +520,7 @@ function card({ d, c }) {
       ${cats}
       <span class="badge ${visaClass(d)}">${visaLabel(d)}</span>
       <span class="badge ${d.safety?.level === 'dikkat' ? 'warn' : 'ok'}">${d.safety?.level === 'dikkat' ? 'Dikkatli gidin' : 'Güvenli'}</span>
+      ${advisoryHigh(d) ? '<span class="badge r-kotu">Resmî uyarı var</span>' : ''}
       ${m ? `<span class="badge r-${m.rating}">${MONTHS[st.month - 1]}: ${RATING[m.rating]}</span>` : ''}
     </div>
   </a>`;
@@ -691,6 +729,7 @@ function renderDetail(id) {
           <tbody>${climateRows}</tbody>
         </table>
       </div>
+      ${cl.source ? `<p class="muted small">İklim verisi: ${esc(cl.source)}</p>` : ''}
       <div id="forecast"></div>
     </section>
 
@@ -705,6 +744,7 @@ function renderDetail(id) {
         <p><span class="badge ${d.safety?.level === 'dikkat' ? 'warn' : 'ok'}">${d.safety?.level === 'dikkat' ? 'Dikkatli gidin' : 'Güvenli'}</span></p>
         <p>${esc(d.safety?.summary || '')}</p>
         <p class="muted small">Kontrol tarihi: ${esc(d.safety?.checkedOn || '')}${src(d.safety?.sources) ? ' · Kaynak: ' + src(d.safety?.sources) : ''}</p>
+        ${advisoryHTML(d)}
       </div>
     </section>
 
@@ -732,7 +772,7 @@ async function loadForecast(d) {
           <span class="fw">${WMO[j.daily.weather_code[i]] || ''}</span></li>`;
       })
       .join('');
-    box.innerHTML = `<h3>Önümüzdeki 7 gün (canlı)</h3><ul class="forecast">${days}</ul><p class="muted small">Kaynak: Open-Meteo</p>`;
+    box.innerHTML = `<h3>Önümüzdeki 7 gün (canlı)</h3><ul class="forecast">${days}</ul><p class="muted small">Kaynak: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></p>`;
   } catch {
     /* tahmin gelmezse bölüm boş kalır */
   }
@@ -862,6 +902,7 @@ async function init() {
     cfg = c;
     dests = data.destinations || [];
     excluded = data.excluded || [];
+    advisories = await fetch('data/advisories.json').then((r) => (r.ok ? r.json() : advisories)).catch(() => advisories);
   } catch (err) {
     $('#app').innerHTML = `<div class="empty"><p>Veriler yüklenemedi.</p><p class="muted small">${esc(err.message)}</p></div>`;
     return;

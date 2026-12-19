@@ -1,0 +1,518 @@
+{
+ "countries": {
+  "AL": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-11-30",
+    "url": "https://travel.gc.ca/destinations/albania"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-08-25",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.alb.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/albania"
+   }
+  },
+  "AT": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-11-30",
+    "url": "https://travel.gc.ca/destinations/austria"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-08-20",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aut.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/austria"
+   }
+  },
+  "AZ": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-11-30",
+    "url": "https://travel.gc.ca/destinations/azerbaijan"
+   },
+   "us": {
+    "level": 3,
+    "date": "2026-04-27",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aze.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_travel_to_parts",
+     "avoid_all_but_essential_travel_to_parts"
+    ],
+    "date": "2026-10-23",
+    "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+   }
+  },
+  "BA": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-10-26",
+    "url": "https://travel.gc.ca/destinations/bosnia-and-herzegovina"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-08-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bih.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina"
+   }
+  },
+  "BG": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-11-02",
+    "url": "https://travel.gc.ca/destinations/bulgaria"
+   },
+   "us": {
+    "level": 1,
+    "date": "2025-10-08",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/bulgaria"
+   }
+  },
+  "CY": {
+   "ca": {
+    "state": 0,
+    "regional": true,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/cyprus"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-05-31",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cyp.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/cyprus"
+   }
+  },
+  "CZ": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-12-02",
+    "url": "https://travel.gc.ca/destinations/czechia"
+   },
+   "uk": {
+    "status": [],
+    "date": "2025-07-10",
+    "url": "https://www.gov.uk/foreign-travel-advice/czech-republic"
+   }
+  },
+  "DE": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/germany"
+   },
+   "us": {
+    "level": 2,
+    "date": "2025-05-12",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/germany"
+   }
+  },
+  "EG": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/egypt"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-11-23",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_travel_to_parts",
+     "avoid_all_but_essential_travel_to_parts"
+    ],
+    "date": "2026-12-04",
+    "url": "https://www.gov.uk/foreign-travel-advice/egypt"
+   }
+  },
+  "ES": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/spain"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-07-31",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.esp.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/spain"
+   }
+  },
+  "FR": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-03",
+    "url": "https://travel.gc.ca/destinations/france"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-10-20",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/france"
+   }
+  },
+  "GE": {
+   "ca": {
+    "state": 0,
+    "regional": true,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/georgia"
+   },
+   "us": {
+    "level": 1,
+    "date": "2025-03-12",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.geo.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_travel_to_parts"
+    ],
+    "date": "2026-12-12",
+    "url": "https://www.gov.uk/foreign-travel-advice/georgia"
+   }
+  },
+  "GR": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-10-09",
+    "url": "https://travel.gc.ca/destinations/greece"
+   },
+   "us": {
+    "level": 1,
+    "date": "2025-10-22",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.grc.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/greece"
+   }
+  },
+  "HU": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/hungary"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-04-14",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hun.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/hungary"
+   }
+  },
+  "ID": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-12-04",
+    "url": "https://travel.gc.ca/destinations/indonesia"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-07-06",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.idn.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-07",
+    "url": "https://www.gov.uk/foreign-travel-advice/indonesia"
+   }
+  },
+  "IT": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/italy"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-09-09",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ita.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/italy"
+   }
+  },
+  "KZ": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-11-20",
+    "url": "https://travel.gc.ca/destinations/kazakhstan"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-08-17",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kaz.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-10-30",
+    "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan"
+   }
+  },
+  "LK": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-08",
+    "url": "https://travel.gc.ca/destinations/sri-lanka"
+   },
+   "us": {
+    "level": 2,
+    "date": "2025-10-13",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-09-21",
+    "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka"
+   }
+  },
+  "MA": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-11-30",
+    "url": "https://travel.gc.ca/destinations/morocco"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-09-03",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mar.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-08-19",
+    "url": "https://www.gov.uk/foreign-travel-advice/morocco"
+   }
+  },
+  "MK": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/north-macedonia"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-09-09",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mkd.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-01",
+    "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia"
+   }
+  },
+  "MV": {
+   "ca": {
+    "state": 1,
+    "regional": false,
+    "date": "2026-12-09",
+    "url": "https://travel.gc.ca/destinations/maldives"
+   },
+   "us": {
+    "level": 2,
+    "date": "2025-10-06",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdv.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-14",
+    "url": "https://www.gov.uk/foreign-travel-advice/maldives"
+   }
+  },
+  "PL": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/poland"
+   },
+   "us": {
+    "level": 1,
+    "date": "2025-06-04",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pol.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/poland"
+   }
+  },
+  "RO": {
+   "ca": {
+    "state": 0,
+    "regional": false,
+    "date": "2026-12-01",
+    "url": "https://travel.gc.ca/destinations/romania"
+   },
+   "us": {
+    "level": 1,
+    "date": "2025-10-13",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rou.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/romania"
+   }
+  },
+  "RS": {
+   "ca": {
+    "state": 0,
+    "regional": true,
+    "date": "2026-12-08",
+    "url": "https://travel.gc.ca/destinations/serbia"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-08-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-12-12",
+    "url": "https://www.gov.uk/foreign-travel-advice/serbia"
+   }
+  },
+  "TH": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-12-03",
+    "url": "https://travel.gc.ca/destinations/thailand"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-07-06",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_but_essential_travel_to_parts"
+    ],
+    "date": "2026-10-12",
+    "url": "https://www.gov.uk/foreign-travel-advice/thailand"
+   }
+  },
+  "TN": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-12-09",
+    "url": "https://travel.gc.ca/destinations/tunisia"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-05-20",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tun.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_travel_to_parts"
+    ],
+    "date": "2026-07-24",
+    "url": "https://www.gov.uk/foreign-travel-advice/tunisia"
+   }
+  },
+  "TR": {
+   "ca": {
+    "state": 1,
+    "regional": true,
+    "date": "2026-12-08",
+    "url": "https://travel.gc.ca/destinations/turkiye"
+   },
+   "us": {
+    "level": 2,
+    "date": "2026-06-08",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tur.html"
+   },
+   "uk": {
+    "status": [
+     "avoid_all_travel_to_parts"
+    ],
+    "date": "2026-11-18",
+    "url": "https://www.gov.uk/foreign-travel-advice/turkey"
+   }
+  },
+  "UZ": {
+   "ca": {
+    "state": 0,
+    "regional": true,
+    "date": "2026-10-14",
+    "url": "https://travel.gc.ca/destinations/uzbekistan"
+   },
+   "us": {
+    "level": 1,
+    "date": "2026-01-25",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.uzb.html"
+   },
+   "uk": {
+    "status": [],
+    "date": "2026-03-19",
+    "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan"
+   }
+  }
+ },
+ "fetchedOn": "2026-12-19"
+}

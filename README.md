@@ -18,7 +18,10 @@ Sonra tarayıcıda `http://localhost:8000` adresini açın.
 - `data/kaynak/*.json`: destinasyon verisi, grup grup. Elle düzenlenen dosyalar bunlar.
 - `data/destinations.json`: sitenin okuduğu birleşik dosya. Elle düzenlemeyin.
 - `data/config.json`: varsayılanlar, yedek kur, yakıt fiyatı, yurt dışı çıkış harcı.
+- `data/advisories.json`: Kanada, İngiltere ve ABD resmî seyahat uyarıları (otomatik çekilir).
 - `scripts/build_data.py`: kaynak dosyaları doğrular ve birleştirir.
+- `scripts/update_data.py`: anahtarsız API'lerden iklim, seyahat uyarısı, yakıt fiyatı ve yedek kur çeker.
+- `.github/workflows/veri-guncelle.yml`: uyarı, yakıt ve kuru haftada bir otomatik günceller (ana dalda çalışır).
 - `docs/veri-kaynaklari.md`: incelenen ücretsiz API'ler ve hangisinin neden kullanıldığı.
 
 ## Veri güncelleme
@@ -33,5 +36,18 @@ Sonra tarayıcıda `http://localhost:8000` adresini açın.
 - Yurt dışı fiyatları euro olarak saklanır, güncel kurla TL'ye çevrilir.
 - Oda hesabı çift kişilik oda fiyatından türetilir: üçüncü yetişkin yaklaşık %35, çocuk %12-25 ek. Bu bir tahmindir.
 - Araba: mesafe x tüketim x yakıt fiyatı + otoyol, sigorta gibi ek masraflar.
+
+## Otomatik ve elle tutulan veriler
+
+| Veri | Kaynak | Nasıl güncellenir |
+|---|---|---|
+| Döviz kuru | Frankfurter | Tarayıcıda canlı; yedeği haftalık |
+| 7 günlük hava | Open-Meteo | Tarayıcıda canlı |
+| Aylık iklim, deniz suyu | Open-Meteo (10 yıllık ortalama) | `python3 scripts/update_data.py iklim --hepsi`, yılda bir |
+| Seyahat uyarıları | Kanada, İngiltere, ABD | Haftalık otomatik |
+| Yakıt fiyatı | OpenVan.camp | Haftalık otomatik |
+| Uçak, otel, vize, ay notları, güvenlik özeti | Elle araştırma | `data/kaynak/` dosyaları |
+
+Ücretsiz ve güvenilir canlı uçak ya da otel fiyatı veren bir API yok; ayrıntı `docs/veri-kaynaklari.md` içinde.
 
 Fiyatlar tahmindir, canlı fiyat değildir.

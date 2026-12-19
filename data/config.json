@@ -16,9 +16,11 @@
     "USD": 51.42
   },
   "car": {
-    "fuelPricePerLiterTRY": 60,
+    "fuelPricePerLiterTRY": 74.84,
     "consumptionLPer100Km": 7,
-    "seats": 5
+    "seats": 5,
+    "fuelPriceDate": "2026-12-19",
+    "fuelPriceSource": "OpenVan.camp"
   },
   "exitFeePerPersonTRY": 1000,
   "ankaraIstanbulRoundTripPerPersonTRY": 2400,

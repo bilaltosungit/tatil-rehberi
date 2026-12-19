@@ -173,61 +173,62 @@
    ],
    "climate": {
     "avgHighC": [
-     10,
      11,
-     13,
-     17,
-     20,
-     25,
-     27,
-     28,
-     25,
+     11,
+     14,
+     18,
      21,
-     16,
-     12
+     24,
+     26,
+     27,
+     24,
+     21,
+     17,
+     13
     ],
     "avgLowC": [
-     4,
-     4,
-     6,
+     3,
+     3,
+     5,
      9,
      13,
      18,
      21,
      21,
-     17,
+     18,
      13,
      9,
-     6
+     5
     ],
     "rainyDays": [
+     15,
      14,
+     16,
+     11,
+     14,
+     16,
+     19,
+     17,
+     16,
      13,
-     13,
      11,
-     10,
-     11,
-     11,
-     11,
-     11,
-     12,
-     12,
-     14
+     13
     ],
     "seaTempC": [
+     11,
      10,
-     9,
-     9,
-     12,
-     16,
-     21,
-     25,
+     11,
+     13,
+     17,
+     23,
      26,
-     24,
-     20,
-     16,
-     12
-    ]
+     28,
+     26,
+     21,
+     17,
+     14
+    ],
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -432,45 +433,46 @@
      7,
      9,
      13,
-     19,
-     24,
+     18,
+     23,
      29,
+     31,
      32,
-     32,
-     27,
-     20,
+     26,
+     19,
      13,
      8
     ],
     "avgLowC": [
-     -1,
+     0,
      0,
      4,
      8,
      13,
-     17,
+     18,
      20,
-     20,
+     21,
      16,
-     10,
+     11,
      5,
      1
     ],
     "rainyDays": [
      5,
-     6,
-     8,
-     10,
+     5,
+     11,
      12,
+     14,
      10,
      7,
+     5,
+     8,
+     8,
      6,
-     6,
-     7,
-     6,
-     5
+     7
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "dikkat",
@@ -674,48 +676,49 @@
    ],
    "climate": {
     "avgHighC": [
-     -3,
-     -2,
-     1,
-     6,
-     11,
-     15,
-     18,
-     18,
+     -5,
+     -4,
+     -1,
+     4,
+     8,
      14,
-     9,
-     3,
-     -1
+     16,
+     17,
+     12,
+     7,
+     2,
+     -3
     ],
     "avgLowC": [
+     -15,
+     -13,
      -10,
-     -10,
-     -6,
+     -5,
      -1,
-     3,
-     7,
-     10,
-     10,
-     6,
-     1,
-     -4,
-     -8
+     5,
+     8,
+     8,
+     4,
+     -2,
+     -8,
+     -13
     ],
     "rainyDays": [
      10,
      10,
-     12,
-     13,
-     15,
-     13,
-     10,
-     9,
-     8,
-     8,
+     16,
+     14,
+     19,
+     22,
+     19,
+     14,
+     16,
+     11,
      8,
      9
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -736,252 +739,6 @@
     "https://sovanews.tv/en/2026/11/18/skiing-in-georgia-set-to-become-more-expensive/",
     "https://www.booking.com/city/ge/gudauri.html",
     "https://www.enuygun.com/ucak-bileti/ankara-tiflis-anka-tbsa/"
-   ],
-   "domestic": false,
-   "exitFeeApplies": true,
-   "updatedOn": "2026-12-19"
-  },
-  {
-   "id": "baku",
-   "name": "Bakü",
-   "country": "Azerbaycan",
-   "countryCode": "AZ",
-   "categories": [
-    "sehir",
-    "kultur"
-   ],
-   "summary": "Kimlikle girilen, dil sorunu olmayan Hazar kıyısı başkenti. Ankara'dan direkt uçuş var, şehir içi ulaşım ve yemek ucuz.",
-   "highlights": [
-    "İçerişehir ve Kız Kalesi",
-    "Alev Kuleleri ve Dağüstü Parkı",
-    "Haydar Aliyev Merkezi",
-    "Gobustan kaya resimleri ve çamur volkanları",
-    "Şeki veya Gebele uzatması"
-   ],
-   "lat": 40.41,
-   "lon": 49.87,
-   "airport": "GYD",
-   "transport": [
-    {
-     "mode": "direkt",
-     "note": "Ankara ESB-Bakü direkt: AJet, AZAL (ve dönemsel Pegasus). Yaklaşık 2 sa 15 dk. Tek yön 4.850 TL'den.",
-     "durationHours": 2.3,
-     "currency": "EUR",
-     "pricePerAdult": {
-      "low": 165,
-      "mid": 225,
-      "high": 320
-     }
-    },
-    {
-     "mode": "istanbul-cikisli",
-     "note": "Fiyata Ankara-İstanbul YHT/otobüs gidiş-dönüş (yaklaşık 35 EUR) dahil. Pegasus SAW-Bakü, AJet, AZAL, Buta.",
-     "durationHours": 3,
-     "currency": "EUR",
-     "pricePerAdult": {
-      "low": 150,
-      "mid": 200,
-      "high": 290
-     },
-     "includesAnkaraTransfer": true
-    }
-   ],
-   "lodging": {
-    "currency": "EUR",
-    "note": "3-4 yıldız, çift kişilik oda, gecelik. Formula 1 haftasında fiyatlar 2-3 katına çıkar. Fiyatlar tahmini.",
-    "doublePerNight": {
-     "herSeyDahil": null,
-     "tamPansiyon": null,
-     "yarimPansiyon": null,
-     "kahvalti": {
-      "low": 50,
-      "mid": 70,
-      "high": 110
-     },
-     "sadeceOda": {
-      "low": 35,
-      "mid": 50,
-      "high": 80
-     }
-    },
-    "sampleHotels": [
-     {
-      "name": "Ibis Baku City",
-      "stars": 3,
-      "board": "kahvalti",
-      "pricePerNight": 60,
-      "currency": "EUR",
-      "note": "çift kişilik, Mayıs, tahmini"
-     },
-     {
-      "name": "Central Park Hotel Baku",
-      "stars": 4,
-      "board": "kahvalti",
-      "pricePerNight": 75,
-      "currency": "EUR",
-      "note": "çift kişilik, Mayıs, tahmini"
-     },
-     {
-      "name": "Holiday Inn Baku",
-      "stars": 4,
-      "board": "kahvalti",
-      "pricePerNight": 85,
-      "currency": "EUR",
-      "note": "çift kişilik, Mayıs, tahmini"
-     }
-    ]
-   },
-   "dailyFoodPerPerson": {
-    "currency": "EUR",
-    "amount": 20,
-    "note": "Orta düzey, günde 2 öğün dışarıda"
-   },
-   "visa": {
-    "type": "kimlikle",
-    "costPerPerson": 0,
-    "currency": "EUR",
-    "note": "Türkiye'den direkt gidişte yeni çipli kimlik kartı veya pasaportla vizesiz, 90 güne kadar. Kimlikle girişte giriş-çıkış formu saklanmalı. 15 günden uzun kalışta kayıt gerekir. Kara sınırları yolcu girişine büyük ölçüde kapalı, havayolu kullanın."
-   },
-   "months": [
-    {
-     "rating": "orta",
-     "season": "low",
-     "note": "Soğuk ve rüzgarlı."
-    },
-    {
-     "rating": "orta",
-     "season": "low",
-     "note": "Soğuk ve rüzgarlı."
-    },
-    {
-     "rating": "orta",
-     "season": "mid",
-     "note": "Nevruz dönemi, serin."
-    },
-    {
-     "rating": "iyi",
-     "season": "mid",
-     "note": "Bahar, ideal."
-    },
-    {
-     "rating": "iyi",
-     "season": "high",
-     "note": "En iyi dönem."
-    },
-    {
-     "rating": "iyi",
-     "season": "high",
-     "note": "Sıcak, kuru."
-    },
-    {
-     "rating": "orta",
-     "season": "mid",
-     "note": "Çok sıcak (33+)."
-    },
-    {
-     "rating": "orta",
-     "season": "mid",
-     "note": "Çok sıcak."
-    },
-    {
-     "rating": "iyi",
-     "season": "high",
-     "note": "Formula 1 haftasında otel çok pahalı."
-    },
-    {
-     "rating": "iyi",
-     "season": "mid",
-     "note": "Ilık sonbahar."
-    },
-    {
-     "rating": "orta",
-     "season": "low",
-     "note": "Serin, yağış artar."
-    },
-    {
-     "rating": "orta",
-     "season": "low",
-     "note": "Soğuk ve rüzgarlı."
-    }
-   ],
-   "climate": {
-    "avgHighC": [
-     7,
-     7,
-     10,
-     16,
-     22,
-     27,
-     31,
-     30,
-     26,
-     19,
-     13,
-     9
-    ],
-    "avgLowC": [
-     2,
-     2,
-     4,
-     9,
-     14,
-     19,
-     22,
-     22,
-     18,
-     13,
-     8,
-     4
-    ],
-    "rainyDays": [
-     6,
-     6,
-     6,
-     4,
-     3,
-     2,
-     1,
-     2,
-     3,
-     6,
-     7,
-     6
-    ],
-    "seaTempC": [
-     8,
-     7,
-     8,
-     11,
-     16,
-     21,
-     25,
-     26,
-     23,
-     18,
-     13,
-     10
-    ]
-   },
-   "safety": {
-    "level": "guvenli",
-    "summary": "Bakü turistler için güvenli, suç oranı düşük. Ermenistan sınır hattı ve Karabağ çevresine gidilmemesi öneriliyor (mayın riski). Kara sınırları Covid döneminden beri yolcu girişine kısıtlı.",
-    "checkedOn": "2026-12-19",
-    "sources": [
-     "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-     "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html"
-    ]
-   },
-   "tips": [
-    "Formula 1 haftasından (2026'da Eylül sonu) kaçının, oteller çok pahalı.",
-    "Arabayla gitmek pratik değil: kara sınırından yolcu girişi kısıtlı.",
-    "Havalimanından merkeze Aeroexpress otobüsü çok ucuz."
-   ],
-   "confidence": "orta",
-   "sources": [
-    "https://www.enuygun.com/ucak-bileti/baku-ankara-baka-anka/",
-    "https://www.azal.az/az/flights-from-baku-to-ankara",
-    "https://www.allianz.com.tr/tr_TR/seninle-guzel/vize-rehberi/azerbaycan-vize-rehberi.html",
-    "https://oc-media.org/azerbaijan-extends-covid-land-border-closure-until-summer-2026"
    ],
    "domestic": false,
    "exitFeeApplies": true,
@@ -1189,61 +946,62 @@
    ],
    "climate": {
     "avgHighC": [
-     9,
-     11,
-     14,
-     19,
-     25,
+     10,
+     13,
+     16,
+     20,
+     24,
      30,
-     32,
+     33,
      32,
      28,
-     21,
-     15,
-     11
+     22,
+     17,
+     12
     ],
     "avgLowC": [
      2,
-     3,
-     5,
-     8,
-     13,
-     17,
-     20,
-     20,
-     16,
-     12,
-     7,
-     3
-    ],
-    "rainyDays": [
-     7,
-     7,
-     8,
-     7,
-     7,
-     5,
-     4,
-     3,
      4,
      6,
+     10,
+     15,
+     20,
+     22,
+     22,
+     18,
+     13,
+     9,
+     5
+    ],
+    "rainyDays": [
      8,
+     8,
+     11,
+     8,
+     10,
+     6,
+     4,
+     4,
+     5,
+     5,
+     10,
      8
     ],
     "seaTempC": [
-     13,
-     13,
-     13,
-     15,
-     19,
-     23,
-     25,
-     26,
-     24,
+     10,
+     9,
+     12,
+     16,
      20,
-     17,
-     14
-    ]
+     25,
+     29,
+     29,
+     27,
+     22,
+     18,
+     13
+    ],
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -1453,48 +1211,49 @@
    ],
    "climate": {
     "avgHighC": [
-     3,
-     5,
-     9,
-     14,
+     6,
+     8,
+     11,
+     15,
      19,
+     24,
+     27,
+     27,
      23,
-     26,
-     26,
-     22,
-     16,
-     9,
-     4
+     17,
+     12,
+     7
     ],
     "avgLowC": [
-     -5,
      -4,
-     -1,
+     -2,
+     0,
      3,
      7,
+     12,
+     14,
+     14,
      10,
-     12,
-     12,
-     9,
-     5,
-     0,
-     -4
+     6,
+     2,
+     -1
     ],
     "rainyDays": [
-     9,
-     9,
      10,
-     11,
+     9,
      13,
-     10,
-     7,
-     6,
-     6,
-     7,
+     12,
+     14,
      9,
+     6,
+     5,
+     5,
+     7,
+     11,
      10
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -1706,48 +1465,49 @@
    ],
    "climate": {
     "avgHighC": [
-     4,
-     6,
-     11,
-     16,
-     21,
+     5,
+     9,
+     12,
+     17,
+     20,
      25,
      28,
-     28,
-     23,
-     17,
-     10,
-     4
+     29,
+     24,
+     18,
+     12,
+     7
     ],
     "avgLowC": [
      -4,
-     -2,
+     -1,
      1,
      5,
      10,
+     15,
+     17,
+     16,
      13,
-     15,
-     15,
-     11,
      7,
-     2,
-     -2
+     3,
+     -1
     ],
     "rainyDays": [
-     10,
      9,
-     10,
+     7,
      11,
+     10,
      13,
      11,
-     8,
      6,
      6,
+     4,
      7,
-     9,
+     10,
      10
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -1954,61 +1714,62 @@
    ],
    "climate": {
     "avgHighC": [
-     6,
      8,
-     11,
-     16,
+     10,
+     13,
+     17,
      21,
      26,
      29,
-     29,
+     30,
      25,
-     19,
-     13,
-     8
+     20,
+     15,
+     10
     ],
     "avgLowC": [
-     -1,
-     0,
-     3,
+     1,
+     2,
+     4,
      7,
      12,
+     18,
+     20,
+     20,
      16,
-     18,
-     18,
-     14,
-     10,
-     5,
-     1
+     11,
+     7,
+     3
     ],
     "rainyDays": [
      8,
      7,
+     9,
+     9,
+     11,
+     11,
      7,
-     7,
-     8,
-     7,
-     5,
      4,
      5,
-     6,
-     8,
-     9
+     7,
+     9,
+     8
     ],
     "seaTempC": [
+     9,
      7,
-     6,
-     7,
-     10,
-     16,
-     21,
+     9,
+     12,
+     17,
      24,
-     25,
-     22,
-     18,
-     13,
-     9
-    ]
+     27,
+     27,
+     24,
+     20,
+     15,
+     11
+    ],
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -2201,48 +1962,49 @@
    ],
    "climate": {
     "avgHighC": [
-     4,
-     6,
+     5,
+     9,
      11,
      16,
-     21,
+     20,
      25,
      27,
-     28,
-     23,
-     17,
-     10,
-     4
+     27,
+     22,
+     18,
+     12,
+     8
     ],
     "avgLowC": [
      -4,
-     -3,
+     -1,
      1,
-     5,
+     4,
      9,
-     12,
      14,
-     14,
-     10,
-     6,
-     2,
-     -2
+     15,
+     15,
+     11,
+     7,
+     3,
+     0
     ],
     "rainyDays": [
-     10,
-     10,
-     10,
+     14,
      11,
+     13,
+     12,
+     16,
+     13,
      11,
      10,
-     8,
-     7,
-     8,
-     8,
-     10,
-     11
+     9,
+     9,
+     12,
+     12
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -2444,47 +2206,48 @@
    "climate": {
     "avgHighC": [
      5,
-     7,
+     10,
      13,
      18,
-     23,
+     22,
      27,
      29,
-     30,
+     29,
      24,
      18,
-     11,
-     6
+     12,
+     7
     ],
     "avgLowC": [
-     -1,
-     0,
-     4,
-     8,
-     13,
-     16,
-     18,
-     18,
+     -2,
+     1,
+     3,
+     7,
+     12,
+     17,
+     19,
+     19,
      14,
      9,
      5,
      1
     ],
     "rainyDays": [
-     8,
-     7,
-     8,
+     11,
      9,
      10,
-     9,
+     10,
+     13,
+     11,
+     10,
      7,
-     6,
-     7,
-     6,
      8,
-     9
+     7,
+     10,
+     10
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "dikkat",
@@ -2688,48 +2451,49 @@
    ],
    "climate": {
     "avgHighC": [
-     5,
-     9,
-     14,
-     19,
-     24,
-     29,
-     32,
-     32,
+     7,
+     10,
+     13,
+     17,
+     21,
      27,
-     20,
-     12,
-     6
+     30,
+     29,
+     25,
+     19,
+     13,
+     9
     ],
     "avgLowC": [
      -3,
      -1,
-     3,
-     6,
-     11,
+     2,
+     5,
+     9,
      14,
-     17,
-     17,
-     13,
-     8,
-     3,
-     -1
+     16,
+     16,
+     12,
+     7,
+     4,
+     0
     ],
     "rainyDays": [
-     9,
-     8,
-     9,
+     10,
+     7,
      10,
      11,
-     8,
-     6,
+     13,
+     9,
+     5,
      5,
      6,
-     7,
-     9,
-     10
+     8,
+     10,
+     9
     ],
-    "seaTempC": null
+    "seaTempC": null,
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -2922,61 +2686,62 @@
    ],
    "climate": {
     "avgHighC": [
-     14,
+     13,
      14,
      16,
      19,
-     24,
+     23,
      28,
-     31,
-     31,
-     28,
+     32,
+     32,
+     27,
      23,
      18,
      15
     ],
     "avgLowC": [
+     5,
      6,
-     6,
-     8,
+     7,
      10,
      14,
+     19,
+     22,
+     22,
      18,
-     20,
-     20,
-     17,
      14,
      10,
-     7
+     6
     ],
     "rainyDays": [
-     12,
-     11,
-     10,
-     9,
-     6,
-     3,
-     2,
-     2,
-     5,
-     9,
      13,
-     14
+     9,
+     11,
+     9,
+     10,
+     4,
+     2,
+     3,
+     8,
+     9,
+     14,
+     12
     ],
     "seaTempC": [
-     15,
-     14,
-     15,
+     17,
      16,
-     19,
-     23,
-     25,
-     26,
+     16,
+     17,
+     20,
      24,
+     26,
+     27,
+     26,
+     23,
      21,
-     18,
-     16
-    ]
+     18
+    ],
+    "source": "Open-Meteo (ERA5), 2016-2025 ortalaması"
    },
    "safety": {
     "level": "guvenli",
@@ -3013,6 +2778,15 @@
     "https://ntv.com.tr/dunya/karadaga-gidecekler-dikkat-vizesiz-seyahat-donemi-bitiyor-1743697",
     "https://tr.euronews.com/2026/09/26/karadag-ab-uyelik-sureci-kapsaminda-turk-vatandaslarina-1-kasimdan-itibaren-vize-uygulayac",
     "https://www.flypgs.com/basin-odasi/duyurular/karadaga-vizesiz-seyahat-askiya-alinmistir"
+   ]
+  },
+  {
+   "name": "Bakü (Azerbaycan)",
+   "reason": "ABD Dışişleri Azerbaycan için Seviye 3 (seyahati yeniden düşünün) uyarısı veriyor: Şubat 2026'da başlayan ABD-İran çatışması sonrası İran kaynaklı İHA ve füze tehdidi sürüyor, Mart 2026'da Nahçıvan havalimanına İHA saldırısı oldu, uçuşlar aksıyor. İngiltere de ülkenin bazı bölgelerine seyahat edilmemesini söylüyor. Vize gerekmiyor ve Ankara'dan direkt uçuş var; durum düzelince yeniden değerlendirilebilir.",
+   "checkedOn": "2026-12-19",
+   "sources": [
+    "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html",
+    "https://www.gov.uk/foreign-travel-advice/azerbaijan"
    ]
   }
  ]
