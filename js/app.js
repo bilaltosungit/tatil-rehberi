@@ -429,11 +429,10 @@ function renderList() {
 
   <section class="panel" aria-label="Seçimler">
     ${tripControls()}
-    <div class="chips" role="group" aria-label="Tatil türü">
-      ${[['all', 'Hepsi'], ['deniz', 'Deniz'], ['sehir', 'Şehir / kültür'], ['doga', 'Doğa'], ['kis', 'Kış']]
-        .map(([v, t]) => `<button type="button" class="chip ${st.cat === v ? 'on' : ''}" data-cat="${v}" aria-pressed="${st.cat === v}">${t}</button>`)
-        .join('')}
-    </div>
+    <label class="field cat"><span class="lbl">Tatil türü</span>
+      <select data-k="cat">${[['all', 'Hepsi'], ['deniz', 'Deniz'], ['sehir', 'Şehir / kültür'], ['doga', 'Doğa'], ['kis', 'Kış']]
+        .map(([v, t]) => opt(v, t, st.cat))
+        .join('')}</select></label>
 
     <details class="more" ${localStorage.getItem('tatil-rehberi-filtre-acik') === '1' ? 'open' : ''}>
       <summary>Diğer filtreler</summary>
@@ -624,8 +623,10 @@ function renderDetail(id) {
     .map(
       (h) => `<li><strong>${esc(h.name)}</strong>${h.stars ? ` <span class="muted">${h.stars} yıldız</span>` : ''}
         <span class="muted"> · ${BOARDS[h.board] || esc(h.board || '')}</span>
+        ${h.googleRating ? `<span class="rating" title="Google Haritalar puanı${h.ratingCheckedOn ? ', ' + esc(h.ratingCheckedOn) : ''}">★ ${Number(h.googleRating).toLocaleString('tr-TR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}${h.googleReviews ? ` <span class="muted">(${Number(h.googleReviews).toLocaleString('tr-TR')} yorum)</span>` : ''}</span>` : ''}
         ${h.pricePerNight ? `<span class="hotel-price">gecelik ${fmt(toTRY(h.pricePerNight, h.currency))}</span>` : ''}
-        ${h.note ? `<span class="opt-note">${esc(h.note)}</span>` : ''}</li>`
+        ${h.note ? `<span class="opt-note">${esc(h.note)}</span>` : ''}
+        <a class="maps" href="${esc(/^https:\/\//.test(h.googleMapsUrl || '') ? h.googleMapsUrl : 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(h.name + ', ' + d.name + ', ' + d.country))}" target="_blank" rel="noopener noreferrer">${h.googleRating ? 'Google Haritalar’da aç' : 'Google Haritalar’da puanına bak'}</a></li>`
     )
     .join('');
 
@@ -836,16 +837,6 @@ function bindEvents() {
       st[k] = Math.min(max, Math.max(min, st[k] + Number(step.dataset.d)));
       const out = step.parentElement.querySelector('output');
       if (out) out.textContent = st[k];
-      refresh();
-      return;
-    }
-    const cat = e.target.closest('[data-cat]');
-    if (cat) {
-      st.cat = cat.dataset.cat;
-      for (const b of app.querySelectorAll('[data-cat]')) {
-        b.classList.toggle('on', b === cat);
-        b.setAttribute('aria-pressed', b === cat);
-      }
       refresh();
       return;
     }

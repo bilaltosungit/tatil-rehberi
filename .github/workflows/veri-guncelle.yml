@@ -20,6 +20,10 @@ jobs:
           python-version: "3.12"
       - name: Verileri çek
         run: python3 scripts/update_data.py uyari yakit kur
+      - name: Otel puanlarını çek (anahtar tanımlıysa)
+        env:
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+        run: python3 scripts/update_ratings.py
       - name: Doğrula ve birleştir
         run: python3 scripts/build_data.py
       - name: Değişiklik varsa kaydet
@@ -28,6 +32,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/
-            git commit -m "Veri güncellemesi: seyahat uyarıları, yakıt, kur"
+            git commit -m "Veri güncellemesi: seyahat uyarıları, yakıt, kur, otel puanları"
             git push
           fi
