@@ -16,10 +16,10 @@
     "USD": 51.42
   },
   "car": {
-    "fuelPricePerLiterTRY": 74.84,
+    "fuelPricePerLiterTRY": 74.89,
     "consumptionLPer100Km": 7,
     "seats": 5,
-    "fuelPriceDate": "2026-12-19",
+    "fuelPriceDate": "2026-12-21",
     "fuelPriceSource": "OpenVan.camp"
   },
   "exitFeePerPersonTRY": 1000,
