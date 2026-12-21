@@ -46,6 +46,7 @@ Sonra tarayıcıda `http://localhost:8000` adresini açın.
 | Aylık iklim, deniz suyu | Open-Meteo (10 yıllık ortalama) | `python3 scripts/update_data.py iklim --hepsi`, yılda bir |
 | Seyahat uyarıları | Kanada, İngiltere, ABD | Haftalık otomatik |
 | Yakıt fiyatı | OpenVan.camp | Haftalık otomatik |
+| Otel Google Haritalar puanı | Google Places API | Haftalık otomatik, `GOOGLE_MAPS_API_KEY` gizli değişkeni tanımlıysa |
 | Uçak, otel, vize, ay notları, güvenlik özeti | Elle araştırma | `data/kaynak/` dosyaları |
 
 Ücretsiz ve güvenilir canlı uçak ya da otel fiyatı veren bir API yok; ayrıntı `docs/veri-kaynaklari.md` içinde.
